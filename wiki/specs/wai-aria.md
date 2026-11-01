@@ -2,8 +2,8 @@
 title: WAI-ARIA と AAM
 type: spec
 status: ED
-updated: 2026-10-25
-sources: [raw/2026-09-30, raw/2026-10-04, raw/2026-10-11, raw/2026-10-18, raw/2026-10-25]
+updated: 2026-11-01
+sources: [raw/2026-09-30, raw/2026-10-04, raw/2026-10-11, raw/2026-10-18, raw/2026-10-25, raw/2026-11-01]
 ---
 # WAI-ARIA と AAM
 
@@ -16,6 +16,18 @@ WAI-ARIA 1.3 と、HTML-AAM などのマッピング仕様。ARIA WG が担当�
 
 ## 最近の動き
 
+- 2026-10-26 ARIA WG (TPAC) ([議事録](https://www.w3.org/2026/10/26-aria-minutes.html))
+  - RESOLUTION (List View): interactive list を、parent と child の 2 つの新 role (名称は未決定) として進める。続きは、`ul` / `ol` に parent role を付けると子の `li` に child role が自動で付く、という内容 (全文は読めず、冒頭と要旨のみ)。smhigley が 3 件の Issue を起票するアクション。[w3c/aria#2951](https://github.com/w3c/aria/pull/2951) の `listview` との関係は（推測）名称の決定待ち。
+  - CSS-AAM は display property の mapping から着手する方針が報告された ([w3c/aria#2818](https://github.com/w3c/aria/pull/2818))。PDF-AAM の artifact と title の mapping、CSS による疑似要素への ARIA 属性の設定 ([#2921](https://github.com/w3c/aria/issues/2921)) は議論のみ。
+  - ARIA の evergreen 方式への移行 ([#2886](https://github.com/w3c/aria/issues/2886)、[#2947](https://github.com/w3c/aria/pull/2947))、ARIA 貢献者向けの AI ツール ([#2876](https://github.com/w3c/aria/issues/2876))、AT Driver の紹介も議題。
+- 2026-10-27 ARIA WG (TPAC) ([議事録](https://www.w3.org/2026/10/27-aria-minutes.html))。以下の RESOLUTION は引用が途中までで、全文は未確認。
+  - ARIA IDL ([#2922](https://github.com/w3c/aria/issues/2922)): 用語は「attribute」を使い、文脈が曖昧でないときに明確化する。未定義・欠落状態を指す用語を rahimabdi が「NO LEVEL STATE」のような名前で決める。
+  - AccName の name / label と contents の関係: 提示された分類と author intent の定義の大筋に同意する。
+  - aria-actions ([#2883](https://github.com/w3c/aria/issues/2883)): [PR #1805](https://github.com/w3c/aria/pull/1805) はそのまま出荷し、新しい属性 (aria-actionsfrom 等の名前を検討) を足す可能性がある、という方向 (RESOLUTION 文の後半は未確認)。
+  - 決議なし: filterable select の focus 設計 ([#2841](https://github.com/w3c/aria/issues/2841)、sarah が activedescendant の許可範囲の Issue を起票するアクション)、`<menu>` 要素の repair ([#2782](https://github.com/w3c/aria/issues/2782))、ACD の「supported」の定義 ([#2916](https://github.com/w3c/aria/issues/2916))、DevTools の改善 ([#2748](https://github.com/w3c/aria/issues/2748))。
+- 2026-10 (10-26〜11-01) merge: Core-AAM の Computed Accessibility Properties の節 ([w3c/aria#2800](https://github.com/w3c/aria/pull/2800)、[[people/spectranaut]])、`computedrole` を computed role に改める editorial ([#2955](https://github.com/w3c/aria/pull/2955)。cookiecrook が用語の markup を求める Issue [w3c/core-aam#274](https://github.com/w3c/core-aam/issues/274) を起票)、image map を `ATK_ROLE_IMAGE_MAP` に mapping ([#2945](https://github.com/w3c/aria/pull/2945)、[w3c/html-aam#614](https://github.com/w3c/html-aam/issues/614) 対応)。
+- 2026-11 新規 Issue: [[people/josepharhar]] が multi-select dropdown (`<select multiple size=1>`) の mapping ([#2956](https://github.com/w3c/aria/issues/2956))、multi-select listbox の mapping ([#2952](https://github.com/w3c/aria/issues/2952)) を起票。eeejay は EditableText interface を `aria-readonly` に関係なく付ける PR ([#2954](https://github.com/w3c/aria/pull/2954))。core-aam に IDL attribute 値の欄が必要かの Issue ([#273](https://github.com/w3c/core-aam/issues/273))、`<style>` と CSS-AAM の関係を問う Issue ([w3c/html-aam#621](https://github.com/w3c/html-aam/issues/621))。
+- 2026-11 APG: Carousel pattern に、画面外スライドの inert 化と reduced-motion 時の自動回転についての指針を足す提案 ([w3c/aria-practices#3476](https://github.com/w3c/aria-practices/issues/3476))。
 - 2026-10 (10-18〜10-25) smhigley が interactive list 用の `listview` role を追加する PR を出した ([w3c/aria#2951](https://github.com/w3c/aria/pull/2951)、[#2036](https://github.com/w3c/aria/issues/2036) 対応)。[[people/scottaohara]] は `th` の `scope=rowgroup` の mapping の PR ([#2950](https://github.com/w3c/aria/pull/2950)) と、main / banner / contentinfo の note を揃える editorial PR ([#2948](https://github.com/w3c/aria/pull/2948)) を出した。aria-hidden とフォーカスされた要素の期待を定める PR [#2181](https://github.com/w3c/aria/pull/2181) は 37 コメントで更新。
 - 2026-10 daniel-montalvo: ARIA 1.2 の notes の cleanup と respec validator の有効化が merge ([w3c/aria#2949](https://github.com/w3c/aria/pull/2949)、[#2928](https://github.com/w3c/aria/pull/2928))。ARIA Process を「evergreen」方式に向けて更新する PR ([#2947](https://github.com/w3c/aria/pull/2947))。
 - 2026-10 ARIA in HTML: scottaohara が `figcaption` の implicit role の更新 ([w3c/html-aria#611](https://github.com/w3c/html-aria/pull/611)、`caption` は許可するが非推奨)、`mark` の implicit role ([#613](https://github.com/w3c/html-aria/pull/613)、[#609](https://github.com/w3c/html-aria/issues/609) 対応)、video `poster` の allowances ([#615](https://github.com/w3c/html-aria/pull/615)、[#608](https://github.com/w3c/html-aria/issues/608) 対応) の PR を出した。冗長な暗黙 role の明示宣言に関する記述を簡素化する提案 ([#612](https://github.com/w3c/html-aria/issues/612))、`dd` / `dt` の許可 role ([#614](https://github.com/w3c/html-aria/issues/614))。hidden な `<label>` がフォームコントロールの名前になりうるかの Issue ([w3c/html-aam#370](https://github.com/w3c/html-aam/issues/370)、16 コメント) は close。結論は未確認。

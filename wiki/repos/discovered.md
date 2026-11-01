@@ -86,3 +86,18 @@ type: repo
 | 2026-10-25 | [Synapsr/Parler](https://github.com/Synapsr/Parler) | 6 | TypeScript | 入力 | 音声ディクテーション (macOS / Windows / Linux) |
 | 2026-10-25 | [OrchestraTech/BeethovenInterface](https://github.com/OrchestraTech/BeethovenInterface) | 3 | Python | 入力 | Mediapipe による視線のマウス操作 |
 | 2026-10-25 | [AyberkA0/oz-wm-macos](https://github.com/AyberkA0/oz-wm-macos) | 3 | Swift | ツール | Accessibility API 上の macOS 用タイリングウィンドウ管理 |
+| 2026-11-01 | [wangzan101/Mika](https://github.com/wangzan101/Mika) | 3803 | Kotlin | AI エージェント | 端末内で動く Android 用 AI agent ([[repos/wangzan101__Mika]]) |
+| 2026-11-01 | [johncassil/dontallow](https://github.com/johncassil/dontallow) | 93 | Swift | ツール | macOS の「ローカルネットワーク」許可ダイアログを自動で「許可しない」にする |
+| 2026-11-01 | [intelc/Apple-Watch-Cursor](https://github.com/intelc/Apple-Watch-Cursor) | 35 | Swift | 入力 | Apple Watch の手首の動きと指のタップで Mac のカーソルを操作 |
+| 2026-11-01 | [Noblereachdata/resocket-pixeljury](https://github.com/Noblereachdata/resocket-pixeljury) | 26 | 不明 | AI / QA | AI が作ったフロントエンドを描画して a11y を含む問題を検出する CLI。★25 の同系統リポジトリが 10 件前後あり、重複とみなした |
+| 2026-11-01 | [kevintngo/looseleaf](https://github.com/kevintngo/looseleaf) | 21 | TypeScript | UI ライブラリ | 手描き風の shadcn/ui 互換 React コンポーネント 123 個 |
+| 2026-11-01 | [PetriLahdelma/measured-type](https://github.com/PetriLahdelma/measured-type) | 17 | HTML | AI / デザイン | ブラウザで計測する Web タイポグラフィの agent skill |
+| 2026-11-01 | [wsp-labs/gpui-agent](https://github.com/wsp-labs/gpui-agent) | 13 | Rust | AI エージェント | GPUI アプリを CLI / MCP から見て操作する |
+| 2026-11-01 | [rorosaga/hoff-harness](https://github.com/rorosaga/hoff-harness) | 8 | Python | AI エージェント | Mac 上で指し示して説明する、Claude Code などのための「second cursor」 |
+| 2026-11-01 | [texjer/superlips](https://github.com/texjer/superlips) | 6 | Python | 入力 | Webcam の読唇による macOS の無音ディクテーション |
+| 2026-11-01 | [serrebidev/BlindFB](https://github.com/serrebidev/BlindFB) | 5 | Rust | AT / クライアント | screen reader ユーザー向けの Facebook / Messenger クライアント |
+| 2026-11-01 | [BowieMoonenTTV/miku-home](https://github.com/BowieMoonenTTV/miku-home) | 4 | JavaScript | 入力 | 全応答に字幕を付ける、端末内処理のアクセシブルな音声アシスタント |
+| 2026-11-01 | [Cordi919/hoverlight](https://github.com/Cordi919/hoverlight) | 3 | HTML | ブラウザ拡張 | ディスレクシア・ADHD 向けにマウス位置の文を強調する読書ガイド |
+| 2026-11-01 | [captian-cr/HandSolo](https://github.com/captian-cr/HandSolo) | 3 | Python | 入力 | 片手用に較正したカメラマウス (Windows) |
+| 2026-11-01 | [Rudrasamadhiya/android-agent-bridge](https://github.com/Rudrasamadhiya/android-agent-bridge) | 3 | Kotlin | AI エージェント | AI agent に Android の画面読み取り・タップ・入力を許す |
+| 2026-11-01 | [Daniyal2005-dh/sign-language-recognition](https://github.com/Daniyal2005-dh/sign-language-recognition) | 3 | Python | 入力 | Webcam と MediaPipe による手話認識 |

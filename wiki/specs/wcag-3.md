@@ -2,8 +2,8 @@
 title: WCAG 3.0
 type: spec
 status: WD
-updated: 2026-10-25
-sources: [raw/2026-09-30, raw/2026-10-04, raw/2026-10-11, raw/2026-10-18, raw/2026-10-25]
+updated: 2026-11-01
+sources: [raw/2026-09-30, raw/2026-10-04, raw/2026-10-11, raw/2026-10-18, raw/2026-10-25, raw/2026-11-01]
 ---
 # WCAG 3.0
 
@@ -18,6 +18,14 @@ W3C Accessibility Guidelines 3.0。AGWG が策定中の次世代ガイドライ�
 
 ## 最近の動き
 
+- 2026-11 (10-26〜11-01) TPAC 週の AGWG 会合。確認できた範囲に RESOLUTION 行なし。議事録は添付 PDF が大きく、本文の大半を読めていない。
+  - 10-26: Town hall、Core と Supplemental の cutoff、assertion を conformance に必須にできるか、が議題 ([議事録](https://www.w3.org/2026/10/26-ag-minutes.html)。議題の見出しのみ確認)。
+  - 10-27: Accessibility supported、Policy document、WCAG 2.2 から 3.0 への gap analysis、provision の working session ([議事録](https://www.w3.org/2026/10/27-ag-minutes.html)。見出しのみ確認)。
+  - 10-29: ACD (Accessibility Compat Data) を「accessibility supported」の判断にどう使うか。自動テストの必要性と資金が論点 ([議事録](https://www.w3.org/2026/10/29-ag-minutes.html)、[[topics/interop-and-aria-at]])。
+  - 10-30: background audio をいつ foreground とみなすか、Core か Supplemental か。「speech discernible」の言い方と背景音量の user control が案として出た。アクション項目は chairs が onboarding ramp の議論を設定すること ([議事録](https://www.w3.org/2026/10/30-ag-minutes.html))。
+- 2026-11 hohguy が音声に関する requirement の提案を 3 件起票: 背景音に対して speech を聞き分けられること ([w3c/wcag3#942](https://github.com/w3c/wcag3/issues/942))、speech の音量を他の音に対して調整できること ([#943](https://github.com/w3c/wcag3/issues/943))、stereo / spatial audio を mono でも使えること ([#944](https://github.com/w3c/wcag3/issues/944))。いずれも 2026-09-10 の WD を参照している。議論はこれから。
+- 2026-11 mraccess77 が video player の assertion を content provision に移す提案 ([#945](https://github.com/w3c/wcag3/issues/945))、実行時に非決定的に生成される UI の扱い ([#946](https://github.com/w3c/wcag3/issues/946)) を起票。fstrr は Navigating Content と Physical or cognitive effort when using keyboard の重複を指摘 ([#947](https://github.com/w3c/wcag3/issues/947))、「set of pages or views」の glossary 追加 PR ([#948](https://github.com/w3c/wcag3/pull/948))。iadawn は bypass blocks の requirement を追加する PR ([#949](https://github.com/w3c/wcag3/pull/949))。
+- 2026-11 更新のあった既存 Issue / PR: Label gaps ([#194](https://github.com/w3c/wcag3/issues/194)、34 コメント)、Functional Performance Statements ([#914](https://github.com/w3c/wcag3/issues/914))、scoping statement ([#880](https://github.com/w3c/wcag3/pull/880))、reporting tier ([#939](https://github.com/w3c/wcag3/pull/939))。
 - 2026-10-20 AGWG: 要件の categorization の続き。スケジュールとして 2028 年 1 月の CR、2027-11-27 の requirements freeze、CR 時点で refining に達しない要件は落とす、という説明があった。tier 定義の見直しでは、Matt King が「各 provision に conformance type (Core | Supplemental) と impact tag (Barrier | risk | harm | friction) を 1 つずつ」と提案したが、Rachael が supplemental に impact tag を付けることに反対し、採用されていない。「friction」の名称は「obstacle」支持と「friction」維持に分かれ、定義文には障害の重さに触れる表現への反対があり「some people」への変更案が出た。スライドの定義に対する合意は約 70% と報告された。maturity level の基準に関する survey と、provision survey (10-31 まで) も告知された。決議なし。議事録の約半分は本文として読めず、確認は一部 ([議事録](https://www.w3.org/2026/10/20-ag-minutes.html))。続けて alastc が tier の定義と構成を改める PR を出した ([w3c/wcag3#939](https://github.com/w3c/wcag3/pull/939))。
 - 2026-10-19 COGA TF: WCAG 3 の survey が分かりにくい (文書の行き来が多い) という声が出て、julierawe と LenB が TF への案内方法の計画を作る。決議なし ([議事録](https://www.w3.org/2026/10/19-coga-minutes.html))。同週、COGA は exploratory provision への支持コメントを多数起票した: Interactive element importance indicated ([w3c/wcag3#931](https://github.com/w3c/wcag3/issues/931))、Copying supported ([#937](https://github.com/w3c/wcag3/issues/937))、No artificial time limits ([#936](https://github.com/w3c/wcag3/issues/936))、Single flash ([#935](https://github.com/w3c/wcag3/issues/935))、Interactive elements distinguishable ([#933](https://github.com/w3c/wcag3/issues/933))、Numerical alternatives available ([#929](https://github.com/w3c/wcag3/issues/929))、そのほか Non-verbal cues 系・Captions consistent・Figure captions persistent ([#927](https://github.com/w3c/wcag3/issues/927)、[#928](https://github.com/w3c/wcag3/issues/928)、[#930](https://github.com/w3c/wcag3/issues/930)、[#932](https://github.com/w3c/wcag3/issues/932)、[#934](https://github.com/w3c/wcag3/issues/934))。
 - 2026-10 (10-18〜10-25) その他の Issue / PR: biometrics の provision を整理する PR ([w3c/wcag3#926](https://github.com/w3c/wcag3/pull/926)、fstrr。Multiple Biometrics Available と Voice Identification Not Relied Upon を削除、[#572](https://github.com/w3c/wcag3/issues/572) 対応)、Non-text content not relied on の core requirement に「accurate and important」を探る提案 ([#940](https://github.com/w3c/wcag3/issues/940)、mbgower)、contrast algorithm の言語非依存 test vector ([#924](https://github.com/w3c/wcag3/issues/924))、「Media alternatives controllable」は Captions / Audio descriptions controllable と重複するという指摘 ([#925](https://github.com/w3c/wcag3/issues/925))、WD の outcome 46 件に WCAG 2.2 の監査結果を再分類した experience report ([#941](https://github.com/w3c/wcag3/issues/941))。permalink を見出しの後ろに置く PR ([#938](https://github.com/w3c/wcag3/pull/938))。いずれも起票直後で議論はこれから。

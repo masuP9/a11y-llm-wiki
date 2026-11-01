@@ -8,3 +8,4 @@
 - 2026-10-11 weekly: raw/2026-10-11 → wiki/weekly/2026-W41.md (更新 10 ページ)
 - 2026-10-18 weekly: raw/2026-10-18 → wiki/weekly/2026-W42.md (更新 10 ページ)
 - 2026-10-25 weekly: raw/2026-10-25 → wiki/weekly/2026-W43.md (更新 13 ページ)
+- 2026-11-01 weekly: raw/2026-11-01 → wiki/weekly/2026-W44.md (更新 11 ページ)

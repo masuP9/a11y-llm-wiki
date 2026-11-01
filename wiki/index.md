@@ -1,6 +1,6 @@
 ---
 title: Index
-updated: 2026-10-25
+updated: 2026-11-01
 ---
 # a11y-llm-wiki
 
@@ -12,6 +12,7 @@ Web アクセシビリティの標準化動向と GitHub エコシステムの L
 - [[weekly/2026-W41]] — 2026-10-05 〜 2026-10-11
 - [[weekly/2026-W42]] — 2026-10-11 〜 2026-10-18
 - [[weekly/2026-W43]] — 2026-10-18 〜 2026-10-25
+- [[weekly/2026-W44]] — 2026-10-25 〜 2026-11-01 (TPAC 週)
 
 ## 仕様 (specs)
 
@@ -32,7 +33,9 @@ Web アクセシビリティの標準化動向と GitHub エコシステムの L
 - [[people/patrickhlauke]]
 - [[people/rachaelbradley]]
 - [[people/scottaohara]]
+- [[people/josepharhar]]
 
 ## リポジトリ (repos)
 
 - [[repos/discovered]] — 新規発見リポジトリの台帳
+- [[repos/wangzan101__Mika]] — 端末内で動く Android 用 AI agent (★3803)

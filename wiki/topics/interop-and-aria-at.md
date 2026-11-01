@@ -1,8 +1,8 @@
 ---
 title: Interop と ARIA-AT (支援技術の相互運用テスト)
 type: topic
-updated: 2026-10-25
-sources: [raw/2026-09-30, raw/2026-10-04, raw/2026-10-11, raw/2026-10-18, raw/2026-10-25]
+updated: 2026-11-01
+sources: [raw/2026-09-30, raw/2026-10-04, raw/2026-10-11, raw/2026-10-18, raw/2026-10-25, raw/2026-11-01]
 ---
 # Interop と ARIA-AT
 
@@ -17,6 +17,11 @@ sources: [raw/2026-09-30, raw/2026-10-04, raw/2026-10-11, raw/2026-10-18, raw/20
 
 ## 最近の動き
 
+- 2026-10-26 ARIA-AT CG の TPAC breakout ([議事録](https://www.w3.org/2026/10/26-aria-at-minutes.html)): RESOLUTION 行なし。ARIA-AT は screen reader 経由でユーザーに何が届くかを、WPT はブラウザをテストする、という位置づけの説明。Safari + VoiceOver が `mark` / `del` などの前のテキストを読まない問題と、関連する browser-compat-data の Issue が won't fix で close された件。ARIA の約 150 の semantics のうちカバーは約 41 (主に widget role)。Web Features の ID を共有して AT のサポートを BCD / Baseline / WPT と並べる案。必要なのは test writer、screen reader ユーザー、エンジニア、資金。
+- 2026-10-27 ARIA WG: ACD の「supported」を WPT と AT のテスト結果からどう決めるかを議論。決議なし ([w3c/aria#2916](https://github.com/w3c/aria/issues/2916)、[議事録](https://www.w3.org/2026/10/27-aria-minutes.html))。AGWG も 10-29 に ACD を「accessibility supported」の観点で扱った ([[specs/wcag-3]])。
+- 2026-10-26 ARIA WG: jcraig が accessibility の WPT を拡充する計画を示し、貢献者を募った。spectranaut_ は Python ベースの AAM テストがプラットフォームの accessibility API を直接照会する仕組みを説明。Mike Pennisi が AT Driver を紹介 ([議事録](https://www.w3.org/2026/10/26-aria-minutes.html)、[w3c/aria#2915](https://github.com/w3c/aria/issues/2915)、[[specs/wai-aria]])。
+- 2026-10-26 Safari 27.2: accessibility の修正として、`aria-labelledby` / `aria-describedby` が list・table・tree・canvas の内容を落とす問題、`aria-live` 領域の再描画で VoiceOver が読み上げを繰り返す問題、iOS で date / time / color の input が pop-up button として伝わらない問題が挙がっている ([WebKit Blog](https://webkit.org/blog/18515/webkit-features-for-safari-27-2/))。
+- 2026-10-26 NVDA 2026.3 が正式リリース ([release-2026.3](https://github.com/nvaccess/nvda/releases/tag/release-2026.3))。
 - 2026-10-21 ARIA-AT CG: 決議なし。TPAC breakout ([w3c-cg/aria-at#1402](https://github.com/w3c-cg/aria-at/issues/1402)) を、ARIA-AT を WPT・BCD・web-features に結びつける内容に組み替える案。ARIA-AT のデータに web-features key を持たせる案を挙げ、Matt King は WCAG の method のテスト自動化と、WCAG 3 の accessibility support set の定義への活用を目標に挙げた。Tri-State Checkbox は VoiceOver の結果が食い違い再確認、HTML Button は JAWS / NVDA の実行が割り当て済みで VoiceOver に 3 件の conflict、disabled button は NVDA の結果を final にできる状態。disabled button は reading cursor を JavaScript で置けない問題 ([w3c-cg/aria-at#1415](https://github.com/w3c-cg/aria-at/issues/1415)) があり、自動 setup が不可能な場合のテスト方法を設計する Issue が立った ([#1421](https://github.com/w3c-cg/aria-at/issues/1421))。AT Driver で出力を取る案も出た ([議事録](https://www.w3.org/2026/10/21-aria-at-minutes.html))。reusable test modules ([#1396](https://github.com/w3c-cg/aria-at/issues/1396)) も更新。
 - 2026-10 cookiecrook が、アクセシビリティ関連の WPT にラベルが付いていなかった問題を Claude で洗い出して修正した経緯を述べ、AI の skill / tool をリポジトリに置くかを問う Issue を起票 ([web-platform-tests/interop-accessibility#256](https://github.com/web-platform-tests/interop-accessibility/issues/256))。Interop 2026 accessibility investigation ([interop-accessibility#202](https://github.com/web-platform-tests/interop-accessibility/issues/202)) は 13 コメントで更新。10-07 の会合 Issue ([#246](https://github.com/web-platform-tests/interop-accessibility/issues/246)) は close。
 - 2026-10 [[people/spectranaut]] が Core-AAM の `aamtest` を API 別に書く Issue を起票: ATSPI ([web-platform-tests/interop-accessibility#254](https://github.com/web-platform-tests/interop-accessibility/issues/254))、UIA ([#251](https://github.com/web-platform-tests/interop-accessibility/issues/251)。hatheo が role テストに着手済み)、AX API ([#252](https://github.com/web-platform-tests/interop-accessibility/issues/252))、IA2 ([#253](https://github.com/web-platform-tests/interop-accessibility/issues/253))。HTML-AAM の概念を Core-AAM のテストにどう対応させるか ([#255](https://github.com/web-platform-tests/interop-accessibility/issues/255))。zcorpan は CSS 生成コンテンツの alt のテストを提案 ([#250](https://github.com/web-platform-tests/interop-accessibility/issues/250))。

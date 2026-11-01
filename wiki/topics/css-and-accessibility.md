@@ -1,8 +1,8 @@
 ---
 title: CSS とアクセシビリティ
 type: topic
-updated: 2026-10-25
-sources: [raw/2026-09-30, raw/2026-10-04, raw/2026-10-11, raw/2026-10-18, raw/2026-10-25]
+updated: 2026-11-01
+sources: [raw/2026-09-30, raw/2026-10-04, raw/2026-10-11, raw/2026-10-18, raw/2026-10-25, raw/2026-11-01]
 ---
 # CSS とアクセシビリティ
 
@@ -17,6 +17,10 @@ CSSWG の提案のうち、アクセシビリティに関わるもの (`a11y-tra
 
 ## 最近の動き
 
+- 2026-10-26 Safari 27.2 の Customizable Select: `::field-content` 疑似要素の追加と `appearance: base-select` の既定スタイルの調整 ([WebKit Blog](https://webkit.org/blog/18515/webkit-features-for-safari-27-2/))。
+- 2026-11 CSSWG の a11y-tracker 付き Issue: `prefers-bold-text` が 14 コメントで更新 ([w3c/csswg-drafts#14477](https://github.com/w3c/csswg-drafts/issues/14477))、`content` の alt と画像の読み込み失敗 ([#218](https://github.com/w3c/csswg-drafts/issues/218))、css-image-animation の role / state の AAPI への伝達 ([#13784](https://github.com/w3c/csswg-drafts/issues/13784))、broken image の表示 ([#2832](https://github.com/w3c/csswg-drafts/issues/2832) は close)。
+- 2026-11 WHATWG のフォーカス関連: [[people/josepharhar]] が「disabled になった要素はフォーカスを失うべきか」を起票 ([whatwg/html#13159](https://github.com/whatwg/html/issues/13159))、keithamus が disabled 設定時もフォーカスを保持する PR ([#13170](https://github.com/whatwg/html/pull/13170))、domenic が `blur()` と has focus steps の PR を 2 件 ([#13157](https://github.com/whatwg/html/pull/13157)、[#13163](https://github.com/whatwg/html/pull/13163))。
+- 2026-10-26〜10-30 APA WG: 会合は 5 回あったが ([議事録一覧](https://www.w3.org/2026/10/26-apa-minutes.html))、今回は内容を確認していない。水平レビューの新規依頼: SHACL 1.2 / SPARQL 1.2 の各文書 ([w3c/a11y-request#194](https://github.com/w3c/a11y-request/issues/194) 〜 [#200](https://github.com/w3c/a11y-request/issues/200)、期間 2026-10-26 〜 11-30) と Agentic Web Group の charter ([#201](https://github.com/w3c/a11y-request/issues/201))。
 - 2026-10-21 APA WG: 決議なし。TPAC の割り当てと会合の重複調整が中心。Digital Credentials のコメントは追跡 Issue ([w3c/a11y-tracking#325](https://github.com/w3c/a11y-tracking/issues/325)) に集める。Extended Image Descriptions は PR #19 が懸念に対応していると matatk らが確認し、spec 側が求める 2 つの role のうち 1 つで足りる可能性を指摘 ([w3c/a11y-tracking#311](https://github.com/w3c/a11y-tracking/issues/311))。次回の APA は 11-11 ([議事録](https://www.w3.org/2026/10/21-apa-minutes.html))。
 - 2026-10 水平レビュー: CSS Color Module Level 5 の依頼が新規 (LC、2026-10-20 〜 2026-12-20、svgeesus。次は 2026 年 12 月または 2027 年 1 月の CR Snapshot の予定。[w3c/a11y-request#193](https://github.com/w3c/a11y-request/issues/193))。Security IG charter の依頼は close ([#188](https://github.com/w3c/a11y-request/issues/188))。
 - 2026-10 `prefers-bold-text` ([w3c/csswg-drafts#14477](https://github.com/w3c/csswg-drafts/issues/14477)) は 13 コメントで更新 (Agenda+ TPAC)。HDR の明るさを制限する preference の提案 ([#14616](https://github.com/w3c/csswg-drafts/issues/14616)) が a11y-tracker 付きで更新。

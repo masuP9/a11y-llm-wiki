@@ -2,8 +2,8 @@
 title: WCAG 2.x
 type: spec
 status: REC
-updated: 2026-10-25
-sources: [raw/2026-09-30, raw/2026-10-04, raw/2026-10-11, raw/2026-10-18, raw/2026-10-25]
+updated: 2026-11-01
+sources: [raw/2026-09-30, raw/2026-10-04, raw/2026-10-11, raw/2026-10-18, raw/2026-10-25, raw/2026-11-01]
 ---
 # WCAG 2.x
 
@@ -15,6 +15,11 @@ Web Content Accessibility Guidelines 2.0 / 2.1 / 2.2。リポジトリは [w3c/w
 
 ## 最近の動き
 
+- 2026-11 (10-26〜11-01) [[people/patrickhlauke]] が audio description の「十分な gap がない」問題を normative に解決する WCAG 2.3 向け変更案を PR にした ([w3c/wcag#5432](https://github.com/w3c/wcag/pull/5432)、1.2.3・1.2.5 対象)。PR 本文によれば、先に Understanding の明確化で対処しようとしたが、現行の SC の解釈が 2 通りあり合意できなかったため、1 つの解釈に normative に寄せる。関連する古い PR [#2517](https://github.com/w3c/wcag/pull/2517) も更新。議論は始まったばかり (3 コメント)。
+- 2026-11 2.4.11 Focus Not Obscured の Understanding に、フォーカスを受けない status / toast メッセージが UI を覆う場合の扱いが乏しいという Issue ([w3c/wcag#5442](https://github.com/w3c/wcag/issues/5442)、detlevhfischer)。
+- 2026-11 G227 (Map Equivalent Purpose Framework) の technique 追加 PR が 20 コメントで更新 ([#5305](https://github.com/w3c/wcag/pull/5305))。3.2.4 の Understanding ([#4651](https://github.com/w3c/wcag/issues/4651))、2.5.8 の inline text ([#3500](https://github.com/w3c/wcag/issues/3500)) の Issue も更新。
+- 2026-11 kfranqueiro が Success Criterion の大文字・複数形の誤り ([#5436](https://github.com/w3c/wcag/pull/5436))、"Website" の大文字 ([#5437](https://github.com/w3c/wcag/pull/5437)) を直す editorial PR を出した。
+- 2026-10-30 ACT-Rules: TPAC の会合を受けて、WCAG Understanding の「Test Rules」節が「部分的なチェックである」ことを書いていないという Issue ([act-rules/act-rules.github.io#2472](https://github.com/act-rules/act-rules.github.io/issues/2472))。ARIA 1.3 対応の PR・Issue ([#2400](https://github.com/act-rules/act-rules.github.io/issues/2400)、[#2466](https://github.com/act-rules/act-rules.github.io/pull/2466)) も更新。
 - 2026-10 (10-18〜10-25) 3.3.2 の Understanding を明確化する PR ([w3c/wcag#4995](https://github.com/w3c/wcag/pull/4995)、[[people/scottaohara]]) が merge され、[#4977](https://github.com/w3c/wcag/issues/4977) が close。ラベル・説明の要否、radio / checkbox と select-only combobox の選択肢ラベルの扱いを段落に分けて書き直す内容 (PR 本文より)。CAV と 2.4.6 / 3.3.2 の Issue [#5373](https://github.com/w3c/wcag/issues/5373) (21 コメント) も close。結論は未確認。
 - 2026-10 [[people/patrickhlauke]] が Understanding の「Key Terms」を「Glossary」に改める PR を出した ([w3c/wcag#5413](https://github.com/w3c/wcag/pull/5413)、[#5409](https://github.com/w3c/wcag/issues/5409) 対応)。1.4.1 Use of Color の Understanding の note の contrast に関する表現を直す PR ([#5421](https://github.com/w3c/wcag/pull/5421))。きっかけは、色相が違わなくても明度差だけで例外を使えるかという質問 ([#5418](https://github.com/w3c/wcag/issues/5418))。Conformance 5.5 Statement of Partial Conformance - Language の文言が分かりにくいという Issue ([#5417](https://github.com/w3c/wcag/issues/5417)、ErratumRaised)。関連する PR [#5287](https://github.com/w3c/wcag/pull/5287) は close。
 - 2026-10 remibetin が relative-luminance.html の i18n の問題の修正を WCAG 2.1 ブランチに backport する PR ([w3c/wcag#5426](https://github.com/w3c/wcag/pull/5426)) と、古いスタイルシートを更新する Issue / PR ([#5424](https://github.com/w3c/wcag/issues/5424)、[#5425](https://github.com/w3c/wcag/pull/5425)) を出した。WCAG 2.2 の JSON に G101 の重複があるという報告 ([#5420](https://github.com/w3c/wcag/issues/5420)) は、報告者自身が自分のコードの不具合かもしれないとしている。

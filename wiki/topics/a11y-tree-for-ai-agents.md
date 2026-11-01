@@ -1,8 +1,8 @@
 ---
 title: AI エージェントとアクセシビリティツリー
 type: topic
-updated: 2026-10-25
-sources: [raw/2026-09-30, raw/2026-10-04, raw/2026-10-11, raw/2026-10-18, raw/2026-10-25]
+updated: 2026-11-01
+sources: [raw/2026-09-30, raw/2026-10-04, raw/2026-10-11, raw/2026-10-18, raw/2026-10-25, raw/2026-11-01]
 ---
 # AI エージェントとアクセシビリティツリー
 
@@ -19,6 +19,8 @@ AI エージェント (computer use、ブラウザ操作) が画面を読む手�
 
 ## 最近の動き
 
+- 2026-10-29 COGA TF の TPAC セッション「Integrating AI into W3C Work」: レビュー・文書作成・アクセシビリティ支援での AI 利用と、出力の誤り・入力の一部欠落・依存のリスクが共有された。RESOLUTION なし ([議事録](https://www.w3.org/2026/10/29-coga-minutes.html))。ARIA WG も 10-27 に貢献者向けの AI ツールを扱った ([[specs/wai-aria]])。
+- 2026-11 新規リポジトリ: 端末内で動く Android 用 AI agent の [[repos/wangzan101__Mika]] (★3803)、GPUI アプリを CLI / MCP から操作する [wsp-labs/gpui-agent](https://github.com/wsp-labs/gpui-agent)、Android を AI agent に操作させる [Rudrasamadhiya/android-agent-bridge](https://github.com/Rudrasamadhiya/android-agent-bridge)。既存では [vercel-labs/agent-desktop](https://github.com/vercel-labs/agent-desktop) (★6789、OS の accessibility tree で操作) が期間内に push。
 - 2026-10-25 の収集: [luckeyfaraday/phone-use](https://github.com/luckeyfaraday/phone-use) (★6、Android / iPhone の画面を読み操作する MCP サーバー + CLI)、[lahfir/agent-desktop](https://github.com/lahfir/agent-desktop) (★1821、OS のアクセシビリティツリーで操作。既存・期間内に push)、[AgentiLoop/Agent](https://github.com/AgentiLoop/Agent) (★649、macOS の Accessibility でアプリを操作)、[niki914/zafiro](https://github.com/niki914/zafiro) (★299、Android の BYOK エージェント) が目立つ。標準側では、cookiecrook が WPT のラベル付けに Claude を使った経緯から AI の skill / tool の置き場を問う Issue を起票 ([web-platform-tests/interop-accessibility#256](https://github.com/web-platform-tests/interop-accessibility/issues/256))。
 - 2026-10-18 の収集: accessibility API を使うエージェント向けの新規リポジトリが続いた。[Ar5en1c/youxpc](https://github.com/Ar5en1c/youxpc) (★3、Mac のウィンドウを番号付きテキストとして読む MCP サーバー)、[yales66/wispstage](https://github.com/yales66/wispstage) (★3、SwiftUI Mac アプリの E2E テスト)、[alphaparkinc/genpark-accessibility-tree-and-dom-action-selector-synthesizer-skill](https://github.com/alphaparkinc/genpark-accessibility-tree-and-dom-action-selector-synthesizer-skill) (★7、ARIA ノードから CSS/ARIA セレクタを生成。Alpha-Park 側にも同名あり)。既存では [openclaw/AXorcist](https://github.com/openclaw/AXorcist) (★327)、[iFurySt/open-computer-use](https://github.com/iFurySt/open-computer-use) (★2499) が期間内に push。詳細は [[repos/discovered]]。
 - 2026-10 ACT-Rules CG が AI の利用方針の策定を始めた ([act-rules/act-rules.github.io#2463](https://github.com/act-rules/act-rules.github.io/issues/2463))。W3C の標準化作業での AI 利用としては、COGA TF が TPAC で「W3C の作業で AI を使った教訓」を発表する予定 ([COGA 2026-10-12](https://www.w3.org/2026/10/12-coga-minutes.html))。
