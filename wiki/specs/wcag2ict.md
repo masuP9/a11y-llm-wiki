@@ -2,8 +2,8 @@
 title: WCAG2ICT
 type: spec
 status: Note
-updated: 2026-10-25
-sources: [raw/2026-09-30, raw/2026-10-04, raw/2026-10-11, raw/2026-10-18, raw/2026-10-25]
+updated: 2026-11-08
+sources: [raw/2026-09-30, raw/2026-10-04, raw/2026-10-11, raw/2026-10-18, raw/2026-10-25, raw/2026-11-08]
 ---
 # WCAG2ICT
 
@@ -15,6 +15,8 @@ WCAG 2 を Web 以外の ICT (文書・ソフトウェア) に当てはめるた
 - AAA を別の節に分ける文書構成の変更も AG WG レビュー中 ([w3c/wcag2ict#900](https://github.com/w3c/wcag2ict/issues/900))。
 
 ## 最近の動き
+
+- 2026-11 pday1 の PR [w3c/wcag2ict#1007](https://github.com/w3c/wcag2ict/pull/1007) が merge。ここ数週間の TF 会合で合意した AAA の AG WG レビューの反映 (1.3.6 の Note 2・3、1.4.6、2.1.3 Keyboard、2.4.13 Focus Appearance、3.1.6 など)。続いて 1.2.6 と 2.4.10 の変更 PR ([#1009](https://github.com/w3c/wcag2ict/pull/1009)、[TF 2026-11-05 の議事録](https://www.w3.org/2026/11/05-wcag2ict-minutes.html#9f25) の合意に基づく) と、残りの整理 Issue ([#1006](https://github.com/w3c/wcag2ict/issues/1006)) が開いた。レビュー Issue (`Please Review`) 約 10 件が引き続き更新。
 
 - 2026-10 AAA の AG WG レビューを受けた編集 PR [w3c/wcag2ict#1004](https://github.com/w3c/wcag2ict/pull/1004) が merge。GreggVan は「non-web documents and/or non-web software」の and / or が文書内で不統一だと指摘する Issue を起票 ([#1005](https://github.com/w3c/wcag2ict/issues/1005)。本文によれば Claude で出現箇所を数えた)。
 - 2026-10 pday1 の PR [w3c/wcag2ict#997](https://github.com/w3c/wcag2ict/pull/997) が merge。Level AAA の注の editor's note を通常の note にし、導入文を足した ([#989](https://github.com/w3c/wcag2ict/issues/989)、[TF 2026-09-17](https://www.w3.org/2026/09/17-wcag2ict-minutes.html#e098) に基づく)。AAA の AG WG レビューを受けた編集 PR [#1004](https://github.com/w3c/wcag2ict/pull/1004) と、2.4.13 Focus Appearance のレビュー Issue ([#978](https://github.com/w3c/wcag2ict/issues/978)) が更新。

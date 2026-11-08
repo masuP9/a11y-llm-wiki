@@ -2,8 +2,8 @@
 title: WCAG 2.x
 type: spec
 status: REC
-updated: 2026-11-01
-sources: [raw/2026-09-30, raw/2026-10-04, raw/2026-10-11, raw/2026-10-18, raw/2026-10-25, raw/2026-11-01]
+updated: 2026-11-08
+sources: [raw/2026-09-30, raw/2026-10-04, raw/2026-10-11, raw/2026-10-18, raw/2026-10-25, raw/2026-11-01, raw/2026-11-08]
 ---
 # WCAG 2.x
 
@@ -14,6 +14,11 @@ Web Content Accessibility Guidelines 2.0 / 2.1 / 2.2。リポジトリは [w3c/w
 - backlog task force が WCAG 2 の変更案を出しており、2026-09-29 時点でコメント期間は残り 1 週間。変更案の 1 つは「best practice」という語をやめるもの ([AGWG 2026-09-29 IRC](https://www.w3.org/2026/09/29-ag-irc))。
 
 ## 最近の動き
+
+- 2026-11 (11-01〜11-08) [[people/patrickhlauke]] が WCAG 2.3 向けの normative 変更案を 3 件出した: 2.2.1 Timing Adjustable の「extend」の文言を、規定値ずつ延長して既定の 10 倍まで、という本来の意図に沿って書き直す PR ([w3c/wcag#5448](https://github.com/w3c/wcag/pull/5448)、11 コメント。関連する古い errata PR [#1040](https://github.com/w3c/wcag/pull/1040)・[#2581](https://github.com/w3c/wcag/pull/2581) は close)、1.4.3 / 1.4.6 の contrast を、他の重要な視覚内容も含む画像の中の text にも適用する PR ([#5446](https://github.com/w3c/wcag/pull/5446)、関連 Issue [#5447](https://github.com/w3c/wcag/issues/5447))、1.4.9 Images of Text (No Exception) を (Enhanced) に改名する PR ([#5445](https://github.com/w3c/wcag/pull/5445)、[#1749](https://github.com/w3c/wcag/issues/1749) 対応)。いずれも議論の初期で、決定ではない。
+- 2026-11 merge (Understanding / Techniques): 1.4.13 の新しい Failure technique F114 ([#4934](https://github.com/w3c/wcag/pull/4934)。ARIA `role="tooltip"` の将来 technique への言及を削除)、F13 の拡充と 1.3.3 の failure 追加 ([#5386](https://github.com/w3c/wcag/pull/5386)、[#4784](https://github.com/w3c/wcag/issues/4784) を close)、2.5.8 に 24×24 の根拠の note ([#5402](https://github.com/w3c/wcag/pull/5402)、[#4178](https://github.com/w3c/wcag/issues/4178) を close)、3.3.9 Accessible Authentication (Enhanced) の Intent に、username の作成・アカウント開始は対象外とする段落 ([#5374](https://github.com/w3c/wcag/pull/5374)、[#3264](https://github.com/w3c/wcag/issues/3264) 関連)、4.1.2 の「in brief」の「correct」を「appropriate」に ([#5407](https://github.com/w3c/wcag/pull/5407))、3.3.2 の例 2 件の修正 ([#5408](https://github.com/w3c/wcag/pull/5408)、[#755](https://github.com/w3c/wcag/issues/755)・[#4913](https://github.com/w3c/wcag/issues/4913) が close)、H91 の更新 ([#4975](https://github.com/w3c/wcag/pull/4975))、Error identification に 1.3.1 への言及を追加し ARIA technique へのリンクを削除 ([#5375](https://github.com/w3c/wcag/pull/5375)、[#696](https://github.com/w3c/wcag/issues/696) を close)。
+- 2026-11 新規 Issue: pagination のリンク (1, 2, 3...) は named な nav region 内なら 2.4.4 を満たすか ([#5444](https://github.com/w3c/wcag/issues/5444)、mraccess77、4 コメント)。kfranqueiro は 1.4.5 の「images of text の定義」の文を言い換える PR を出した ([#5451](https://github.com/w3c/wcag/pull/5451)、[#5318](https://github.com/w3c/wcag/issues/5318) 対応。backlog TF の 2026-09-04 の議論に基づく)。
+- 2026-11 更新の多かった既存 PR: 1.4.11 の logo / UI component に関する Understanding の clarification ([#5113](https://github.com/w3c/wcag/pull/5113)、35 コメント)、3.3.8 / 3.3.9 の「authentication process」の定義 ([#3264](https://github.com/w3c/wcag/issues/3264)、42 コメント)。内容は未確認。
 
 - 2026-11 (10-26〜11-01) [[people/patrickhlauke]] が audio description の「十分な gap がない」問題を normative に解決する WCAG 2.3 向け変更案を PR にした ([w3c/wcag#5432](https://github.com/w3c/wcag/pull/5432)、1.2.3・1.2.5 対象)。PR 本文によれば、先に Understanding の明確化で対処しようとしたが、現行の SC の解釈が 2 通りあり合意できなかったため、1 つの解釈に normative に寄せる。関連する古い PR [#2517](https://github.com/w3c/wcag/pull/2517) も更新。議論は始まったばかり (3 コメント)。
 - 2026-11 2.4.11 Focus Not Obscured の Understanding に、フォーカスを受けない status / toast メッセージが UI を覆う場合の扱いが乏しいという Issue ([w3c/wcag#5442](https://github.com/w3c/wcag/issues/5442)、detlevhfischer)。

@@ -2,8 +2,8 @@
 title: WAI-ARIA と AAM
 type: spec
 status: ED
-updated: 2026-11-01
-sources: [raw/2026-09-30, raw/2026-10-04, raw/2026-10-11, raw/2026-10-18, raw/2026-10-25, raw/2026-11-01]
+updated: 2026-11-08
+sources: [raw/2026-09-30, raw/2026-10-04, raw/2026-10-11, raw/2026-10-18, raw/2026-10-25, raw/2026-11-01, raw/2026-11-08]
 ---
 # WAI-ARIA と AAM
 
@@ -15,6 +15,11 @@ WAI-ARIA 1.3 と、HTML-AAM などのマッピング仕様。ARIA WG が担当�
 - ARIA WG の新しい charter 案が出ており、APA が水平レビューした ([APA 2026-09-23](https://www.w3.org/2026/09/23-apa-minutes.html)、[w3c/strategy#571](https://github.com/w3c/strategy/issues/571))。
 
 ## 最近の動き
+
+- 2026-11-05 ARIA WG ([議事録](https://www.w3.org/2026/11/05-aria-minutes.html)): RESOLUTION なし。新規 PR 12 件を triage (多くは editorial)。[w3c/aria#2863](https://github.com/w3c/aria/pull/2863) (href の無い `a` を link role に mapping) では、ブラウザの repair を mapping 表に書くか note に留めるかが論点になり、jcraig が WPT でテストできるよう normative な UA 要件と、conformance checker にエラーを記録させる要件を主張。SHOULD か MAY か、click handler を持つ要素に限るかも案として出て、scottaohara に PR を作り直すか尋ねた段階で議論は継続。[w3c/aria#2838](https://github.com/w3c/aria/pull/2838) (role の大文字小文字) は、ACT のルールが小文字を要求し、ARIA は author への SHOULD、html-aria は以前 MUST だった、という整理で、Steven_Lambert が Wilco に確認する。css-aam#29 の `overflow:clip` / `line-clamp` で AT と視覚の体験が違う件は、CSS 向けの follow-up Issue を keithamus が起票するアクション。APA の依頼 `[css-forms-1]` の `::picker-icon` / `::checkmark` の空 alt は次回議題。radiogroup の deep dive は日程調整中。
+- 2026-11 新規 PR / Issue (w3c/aria): spectranaut が `option` で `aria-checked` と `aria-selected` を併用不可にする PR ([#2965](https://github.com/w3c/aria/pull/2965)、`needs ACT review`。関連 [w3c/core-aam#270](https://github.com/w3c/core-aam/issues/270))、shunguoy が `generic` のアクセシビリティツリーへの含有・除外の記述を明確化する ACT review Issue ([#2966](https://github.com/w3c/aria/issues/2966))、pkra の presentational role の conflict resolution の文言を絞る Issue ([#2969](https://github.com/w3c/aria/issues/2969))、aria.js を IDL の変更に対応させる Issue ([#2971](https://github.com/w3c/aria/issues/2971))、html-aria で UA が role / attribute の allowance を強制できるかの Issue ([w3c/html-aria#616](https://github.com/w3c/html-aria/issues/616))、svg-aam の accname 節が accname と同期していない Issue ([w3c/svg-aam#57](https://github.com/w3c/svg-aam/issues/57))。JinDX が仕様本文の誤りを直す小さな PR を 7 件出した (例: `aria-activedescendant` の型 [#2979](https://github.com/w3c/aria/pull/2979)、`aria-valuenow` の中間値 [#2976](https://github.com/w3c/aria/pull/2976)、`aria-errormessage` [#2973](https://github.com/w3c/aria/pull/2973)・[#2974](https://github.com/w3c/aria/pull/2974))。
+- 2026-11 daniel-montalvo の editorial / chore: WAI の方針として intro・abstract・status の見直し ([#2958](https://github.com/w3c/aria/pull/2958))、title case から sentence case への変更 ([#2962](https://github.com/w3c/aria/issues/2962)、[#2963](https://github.com/w3c/aria/pull/2963))、accname の change log 更新 ([#2964](https://github.com/w3c/aria/pull/2964)) など。aria-actions の focus 処理の Issue ([#2691](https://github.com/w3c/aria/issues/2691)、54 コメント) が close。close の理由は未確認。
+- 2026-11 APG: スライダーの rail を押した時点で thumb を動かす PR ([w3c/aria-practices#3477](https://github.com/w3c/aria-practices/pull/3477)、[#2446](https://github.com/w3c/aria-practices/issues/2446) 対応)。
 
 - 2026-10-26 ARIA WG (TPAC) ([議事録](https://www.w3.org/2026/10/26-aria-minutes.html))
   - RESOLUTION (List View): interactive list を、parent と child の 2 つの新 role (名称は未決定) として進める。続きは、`ul` / `ol` に parent role を付けると子の `li` に child role が自動で付く、という内容 (全文は読めず、冒頭と要旨のみ)。smhigley が 3 件の Issue を起票するアクション。[w3c/aria#2951](https://github.com/w3c/aria/pull/2951) の `listview` との関係は（推測）名称の決定待ち。

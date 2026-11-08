@@ -101,3 +101,21 @@ type: repo
 | 2026-11-01 | [captian-cr/HandSolo](https://github.com/captian-cr/HandSolo) | 3 | Python | 入力 | 片手用に較正したカメラマウス (Windows) |
 | 2026-11-01 | [Rudrasamadhiya/android-agent-bridge](https://github.com/Rudrasamadhiya/android-agent-bridge) | 3 | Kotlin | AI エージェント | AI agent に Android の画面読み取り・タップ・入力を許す |
 | 2026-11-01 | [Daniyal2005-dh/sign-language-recognition](https://github.com/Daniyal2005-dh/sign-language-recognition) | 3 | Python | 入力 | Webcam と MediaPipe による手話認識 |
+| 2026-11-08 | [starman-tech/mousepods](https://github.com/starman-tech/mousepods) | 278 | Python | 入力 | AirPods 3 の head tracking を Linux でマウス操作に使う。Apple RemoteHID (HID over AACP) の初の公開文書を含む |
+| 2026-11-08 | [smokeeaasd/flawless-ui-ux](https://github.com/smokeeaasd/flawless-ui-ux) | 139 | JavaScript | AI / 開発支援 | coding agent 向けの UI/UX skill |
+| 2026-11-08 | [AbuZar-Ansarii/Jarvis](https://github.com/AbuZar-Ansarii/Jarvis) | 90 | Dart | AI エージェント | Android の accessibility 制御を使う端末内の AI agent |
+| 2026-11-08 | [m-afham/AirCursor](https://github.com/m-afham/AirCursor) | 89 | Swift | 入力 | AirPods の頭の動きで macOS のマウスを操作 |
+| 2026-11-08 | [esdrassantos06/liftbox](https://github.com/esdrassantos06/liftbox) | 60 | TypeScript | UI ライブラリ | アクセシブルな React の lightbox / gallery |
+| 2026-11-08 | [hardwaresteam/BetterFrameKeyboard](https://github.com/hardwaresteam/BetterFrameKeyboard) | 32 | — | 入力 | Steam Frame 向けの a11y 機能付きキーボード |
+| 2026-11-08 | [lorenaedwin08-hub/melodymate](https://github.com/lorenaedwin08-hub/melodymate) | 24 | Python | 学習 | 視覚障害者向けの音声ガイド付き音楽学習アプリ |
+| 2026-11-08 | [LChouRepo/MotionCalm](https://github.com/LChouRepo/MotionCalm) | 22 | C++ | ゲーム | 一人称視点ゲームの 3D 酔いを減らす Windows overlay |
+| 2026-11-08 | [BeforeSamurai/oh-i-see-resocket](https://github.com/BeforeSamurai/oh-i-see-resocket) | 21 | HTML | AI / テスト | Playwright による視覚回帰と a11y の監査 |
+| 2026-11-08 | [PuzzleomJade/pursr-rpocket](https://github.com/PuzzleomJade/pursr-rpocket) | 20 | HTML | AI / テスト | coding agent 向けの visual QA・a11y 監査・MCP |
+| 2026-11-08 | [DeepWithinTotem/resocket-pixeljury](https://github.com/DeepWithinTotem/resocket-pixeljury) | 20 | HTML | AI / テスト | AI 製フロントエンドの視覚 QA CLI (resocket 系) |
+| 2026-11-08 | [gravityellestone/resp-polish](https://github.com/gravityellestone/resp-polish) | 19 | HTML | AI / テスト | UI レビューの CLI / MCP (a11y を含む) |
+| 2026-11-08 | [productdevbook/ui](https://github.com/productdevbook/ui) | 17 | — | UI ライブラリ | React / Vue / Svelte / Angular / Solid 向け headless components (WIP) |
+| 2026-11-08 | [dongcaodeliyu/dsh-independent-input](https://github.com/dongcaodeliyu/dsh-independent-input) | 10 | PowerShell | AI エージェント | UIA / ウィンドウメッセージ優先の AI cursor 入力プラグイン |
+| 2026-11-08 | [noxred-research/crawlx](https://github.com/noxred-research/crawlx) | 7 | Rust | AI / アクセシビリティツリー | accessibility tree を使う LLM 向けクローラー (認可されたセキュリティ調査向け) |
+| 2026-11-08 | [hridaya423/perry](https://github.com/hridaya423/perry) | 6 | Swift | AI エージェント | macOS の accessibility API で操作対象を指す / クリックする desktop agent |
+| 2026-11-08 | [zjw1918/WeiAssist](https://github.com/zjw1918/WeiAssist) | 6 | Kotlin | AI エージェント | Android を操作する AI assistant |
+| 2026-11-08 | [ldxm666/android-root-mcp](https://github.com/ldxm666/android-root-mcp) | 3 | Python | AI / アクセシビリティツリー | OS の報告するコントロールで root 化 Android を操作する MCP サーバー (OCR なし) |
