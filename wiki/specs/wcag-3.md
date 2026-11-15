@@ -2,8 +2,8 @@
 title: WCAG 3.0
 type: spec
 status: WD
-updated: 2026-11-08
-sources: [raw/2026-09-30, raw/2026-10-04, raw/2026-10-11, raw/2026-10-18, raw/2026-10-25, raw/2026-11-01, raw/2026-11-08]
+updated: 2026-11-15
+sources: [raw/2026-09-30, raw/2026-10-04, raw/2026-10-11, raw/2026-10-18, raw/2026-10-25, raw/2026-11-01, raw/2026-11-08, raw/2026-11-15]
 ---
 # WCAG 3.0
 
@@ -18,6 +18,8 @@ W3C Accessibility Guidelines 3.0。AGWG が策定中の次世代ガイドライ�
 
 ## 最近の動き
 
+- 2026-11-10 AGWG ([議事録](https://www.w3.org/2026/11/10-ag-minutes.html)): RESOLUTION 行なし (draft resolution は採択されず)。TPAC の続きとして、provision を core / supplemental に分類する原則を検討し、Matt King が判断基準の文書化を求めた。合意した原則は WCAG 3 の本文に追加する方針。authoring tool の reporting badge ([w3c/wcag3#967](https://github.com/w3c/wcag3/pull/967)) では、3.2.3 のユーザー生成コンテンツ (UGC) の扱いについて、straw poll の多数は text を reporting に移す案を支持し、conformance に残す案も一部あった。alastairc は UGC の節を conformance に残して作り直す draft resolution を出したが、Matt King が異議を述べた。badge の概念そのものも、多数が別の方式の検討を支持し、[[people/rachaelbradley]] が代替案を GitHub suggestion で起草する。ATAG との調整が強調された。最後の会合は 12-15、subgroup は 12-18 まで。
+- 2026-11 (11-08〜11-15) 新規: mcking65 が用語 "method" が一般語に特別な意味を与えている問題を起票 ([#971](https://github.com/w3c/wcag3/issues/971))。placeholder のままの用語定義に依存する provision がある件 ([#972](https://github.com/w3c/wcag3/issues/972))、未使用の `unusedDefinition` の整理 PR ([#974](https://github.com/w3c/wcag3/pull/974))、用語 status の check script ([#973](https://github.com/w3c/wcag3/pull/973)、close)。alastc は 9 月の provision survey で賛成コメントが無かったとして Virtual cursor supported の provision を削除する PR を出した ([#969](https://github.com/w3c/wcag3/pull/969))。CAV の PR ([#950](https://github.com/w3c/wcag3/pull/950))、Accessibility Supported を user agent supported として testing 節に移す PR ([#902](https://github.com/w3c/wcag3/pull/902)、mcking65)、reporting tier の定義 ([#939](https://github.com/w3c/wcag3/pull/939)) は更新が続く。multi-step process の Issue 群 ([#957](https://github.com/w3c/wcag3/issues/957) 〜) と PR ([#701](https://github.com/w3c/wcag3/pull/701)) も継続。いずれも議論中で決定ではない。
 - 2026-11-03 AGWG ([議事録](https://www.w3.org/2026/11/03-ag-minutes.html)): 確認できた範囲に RESOLUTION 行なし (議事録が長く、後半は要旨のみの確認)。alastairc が Accessibility Supported subgroup の参加者募集を告知。conforming alternative version (CAV) の survey を紹介し、WCAG 2 と同様に非適合版から到達可能であることを求めるか、「directed to」も含めるか、user settings は author 提供の版と別扱いにして techniques に移すか、複数の版を合わせて適合とする additive な版を探るか (straw poll の反応は割れた)、「alternate」か「alternative」か、が論点になった。maturity level の文書化 survey は更新版を約 2 週間後に結果が出る見込みと rachael が報告。Public review の周知方法、issue を閉じる基準 (30〜90 日の期限か標準の文言か)、Refining への移行条件 (主観的な語がなく客観的にテスト可能か、「significant」な変更で 2 回目の survey を行うか)、Mature への移行条件も議論された。
 - 2026-11 [[people/rachaelbradley]] が conforming alternative version の初稿 PR ([w3c/wcag3#950](https://github.com/w3c/wcag3/pull/950)) と、ユーザー生成コンテンツに対する報告用の「authoring tool badge」の節の初稿 ([#967](https://github.com/w3c/wcag3/pull/967)) を出した。alastc は、Accessibility Supported の requirement を削除して assertion に変換する PR ([#952](https://github.com/w3c/wcag3/pull/952)。9 月の provision survey で削除に合意があったと PR 本文にある)、Notifications Available を recommended practice にする PR ([#953](https://github.com/w3c/wcag3/pull/953))、Pointer accessible の名称への疑問 ([#968](https://github.com/w3c/wcag3/issues/968))、Progress saved / Order detectable / Summaries available の文言・スコープの Issue ([#966](https://github.com/w3c/wcag3/issues/966)、[#965](https://github.com/w3c/wcag3/issues/965)、[#964](https://github.com/w3c/wcag3/issues/964)) を起票。いずれも議論は始まったばかり。
 - 2026-11 giacomo-petri が 10-26 の provision survey (05) のコメントを multi-step process の provisions (All steps listed、Current step indicated) の Issue 8 件に分けて起票した ([#957](https://github.com/w3c/wcag3/issues/957)〜[#963](https://github.com/w3c/wcag3/issues/963)、ラベル整備の [#960](https://github.com/w3c/wcag3/issues/960))。内容は「step」の定義と Note 2 の不整合 (completion page)、current step の位置が不明な場合、2 つの provision の統合案など。

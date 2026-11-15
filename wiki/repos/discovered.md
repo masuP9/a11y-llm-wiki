@@ -119,3 +119,19 @@ type: repo
 | 2026-11-08 | [hridaya423/perry](https://github.com/hridaya423/perry) | 6 | Swift | AI エージェント | macOS の accessibility API で操作対象を指す / クリックする desktop agent |
 | 2026-11-08 | [zjw1918/WeiAssist](https://github.com/zjw1918/WeiAssist) | 6 | Kotlin | AI エージェント | Android を操作する AI assistant |
 | 2026-11-08 | [ldxm666/android-root-mcp](https://github.com/ldxm666/android-root-mcp) | 3 | Python | AI / アクセシビリティツリー | OS の報告するコントロールで root 化 Android を操作する MCP サーバー (OCR なし) |
+| 2026-11-15 | [erkamyaman/unslopovich](https://github.com/erkamyaman/unslopovich) | 126 | JavaScript | AI エージェント | AI 生成風の UI/UX を検出・修正する agent skill |
+| 2026-11-15 | [OrderogNebula/ai-resocket-test-architect](https://github.com/OrderogNebula/ai-resocket-test-architect) | 80 | HTML | AI エージェント / QA | Gemini と axe-core を使う視覚・機能 QA agent |
+| 2026-11-15 | [DjinnTheFairy/resocket-pixeljury](https://github.com/DjinnTheFairy/resocket-pixeljury) | 50 | HTML | AI エージェント / QA | AI 製フロントエンドの design / a11y 問題を検出する QA CLI |
+| 2026-11-15 | [HyunSeob/iphone-cli](https://github.com/HyunSeob/iphone-cli) | 25 | Rust | AI / アクセシビリティツリー | accessibility tree 経由で AI agent に実機 iPhone を操作させる CLI |
+| 2026-11-15 | [AbdullahNaveed/frontend-ux-motion-skills](https://github.com/AbdullahNaveed/frontend-ux-motion-skills) | 12 | HTML | AI エージェント | frontend / UI / animation 向け agent skill 28 件 |
+| 2026-11-15 | [SAOS-3624/see-on-phone](https://github.com/SAOS-3624/see-on-phone) | 9 | Java | AI エージェント / 支援 | Android で AI agent とカメラ画像を使う app (視覚障害者の誘導は用途の一つ) |
+| 2026-11-15 | [kenawak/clausper](https://github.com/kenawak/clausper) | 8 | TypeScript | AI エージェント / 支援 | Claude Code の音声入出力 mod |
+| 2026-11-15 | [ManojDevarajulu/PocketAgent](https://github.com/ManojDevarajulu/PocketAgent) | 5 | Kotlin | AI エージェント | accessibility overlay で Android アプリを操作する端末内 agent |
+| 2026-11-15 | [mirasim-ai/computer-use](https://github.com/mirasim-ai/computer-use) | 4 | TypeScript | AI / アクセシビリティツリー | accessibility tree でブラウザ・macOS・Electron を操作する MCP サーバー |
+| 2026-11-15 | [Itsgauravvv/Aperture](https://github.com/Itsgauravvv/Aperture) | 4 | TypeScript | ツール | 視覚・認知・運動の障害を DOM 上でシミュレートし WCAG 2.1 を監査するライブラリ |
+| 2026-11-15 | [rschuft/ai-frontend-skill-packs](https://github.com/rschuft/ai-frontend-skill-packs) | 4 | Python | AI エージェント | UX・WCAG・色彩・セキュリティの frontend agent skill |
+| 2026-11-15 | [tobiashaas/website-builder-toolkit](https://github.com/tobiashaas/website-builder-toolkit) | 4 | JavaScript | AI エージェント | WCAG 2.2 を含む web サイト制作の agent skill |
+| 2026-11-15 | [Nour-yahyaoui/ui-storm](https://github.com/Nour-yahyaoui/ui-storm) | 4 | Rust | UI ライブラリ | アクセシビリティ優先で RTL / アラビア語対応の React コンポーネント |
+| 2026-11-15 | [y0u-0/sadu-ui](https://github.com/y0u-0/sadu-ui) | 4 | TypeScript | UI ライブラリ | 英語・アラビア語対応の React コンポーネント |
+| 2026-11-15 | [renatorroliveira/terminal-remote-control](https://github.com/renatorroliveira/terminal-remote-control) | 3 | TypeScript | ツール | アクセシビリティ優先の terminal multiplexer / リモート操作 |
+| 2026-11-15 | [WovenUI/components](https://github.com/WovenUI/components) | 3 | SCSS | UI ライブラリ | native dialog / popover を使う JavaScript 不要中心の a11y コンポーネント |

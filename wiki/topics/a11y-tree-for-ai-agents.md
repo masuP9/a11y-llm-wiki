@@ -1,8 +1,8 @@
 ---
 title: AI エージェントとアクセシビリティツリー
 type: topic
-updated: 2026-11-01
-sources: [raw/2026-09-30, raw/2026-10-04, raw/2026-10-11, raw/2026-10-18, raw/2026-10-25, raw/2026-11-01]
+updated: 2026-11-15
+sources: [raw/2026-09-30, raw/2026-10-04, raw/2026-10-11, raw/2026-10-18, raw/2026-10-25, raw/2026-11-01, raw/2026-11-15]
 ---
 # AI エージェントとアクセシビリティツリー
 
@@ -19,6 +19,8 @@ AI エージェント (computer use、ブラウザ操作) が画面を読む手�
 
 ## 最近の動き
 
+- 2026-11-11 APA WG ([議事録](https://www.w3.org/2026/11/11-apa-minutes.html)): RESOLUTION なし。TPAC 後の報告で、APA が WebMCP グループと調整し、Matthew が立場を書いて call for consensus にかける。PaulG は、agent を起こす MCP の「events」に追加の保護が要るが未対応だと指摘した。
+- 2026-11 act-rules: WilcoFiers が ACT の実装を AI ベースのツールに適応させる議題 ([act-rules/act-rules.github.io#2473](https://github.com/act-rules/act-rules.github.io/issues/2473)。AI 生成を WilcoFiers が確認と Issue 本文にある)、AI の貢献ポリシー ([#2474](https://github.com/act-rules/act-rules.github.io/pull/2474))、WG 承認プロセスの文書化 ([#2476](https://github.com/act-rules/act-rules.github.io/pull/2476)) を提案。w3c/adapt では agentic AI の explainer と統合パターンの Note 案の更新 PR ([w3c/adapt#338](https://github.com/w3c/adapt/pull/338))。いずれも提案段階。
 - 2026-10-29 COGA TF の TPAC セッション「Integrating AI into W3C Work」: レビュー・文書作成・アクセシビリティ支援での AI 利用と、出力の誤り・入力の一部欠落・依存のリスクが共有された。RESOLUTION なし ([議事録](https://www.w3.org/2026/10/29-coga-minutes.html))。ARIA WG も 10-27 に貢献者向けの AI ツールを扱った ([[specs/wai-aria]])。
 - 2026-11 新規リポジトリ: 端末内で動く Android 用 AI agent の [[repos/wangzan101__Mika]] (★3803)、GPUI アプリを CLI / MCP から操作する [wsp-labs/gpui-agent](https://github.com/wsp-labs/gpui-agent)、Android を AI agent に操作させる [Rudrasamadhiya/android-agent-bridge](https://github.com/Rudrasamadhiya/android-agent-bridge)。既存では [vercel-labs/agent-desktop](https://github.com/vercel-labs/agent-desktop) (★6789、OS の accessibility tree で操作) が期間内に push。
 - 2026-10-25 の収集: [luckeyfaraday/phone-use](https://github.com/luckeyfaraday/phone-use) (★6、Android / iPhone の画面を読み操作する MCP サーバー + CLI)、[lahfir/agent-desktop](https://github.com/lahfir/agent-desktop) (★1821、OS のアクセシビリティツリーで操作。既存・期間内に push)、[AgentiLoop/Agent](https://github.com/AgentiLoop/Agent) (★649、macOS の Accessibility でアプリを操作)、[niki914/zafiro](https://github.com/niki914/zafiro) (★299、Android の BYOK エージェント) が目立つ。標準側では、cookiecrook が WPT のラベル付けに Claude を使った経緯から AI の skill / tool の置き場を問う Issue を起票 ([web-platform-tests/interop-accessibility#256](https://github.com/web-platform-tests/interop-accessibility/issues/256))。

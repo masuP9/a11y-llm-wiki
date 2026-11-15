@@ -2,8 +2,8 @@
 title: WCAG 2.x
 type: spec
 status: REC
-updated: 2026-11-08
-sources: [raw/2026-09-30, raw/2026-10-04, raw/2026-10-11, raw/2026-10-18, raw/2026-10-25, raw/2026-11-01, raw/2026-11-08]
+updated: 2026-11-15
+sources: [raw/2026-09-30, raw/2026-10-04, raw/2026-10-11, raw/2026-10-18, raw/2026-10-25, raw/2026-11-01, raw/2026-11-08, raw/2026-11-15]
 ---
 # WCAG 2.x
 
@@ -15,6 +15,9 @@ Web Content Accessibility Guidelines 2.0 / 2.1 / 2.2。リポジトリは [w3c/w
 
 ## 最近の動き
 
+- 2026-11-10 AGWG: patrickhlauke が、WCAG 2 backlog の taskforce が 3 件の変更案をメールで共有し、あと 1 週間レビューを受け付けると報告 ([議事録](https://www.w3.org/2026/11/10-ag-minutes.html))。
+- 2026-11 (11-08〜11-15) [[people/patrickhlauke]] の WCAG 2.3 向け normative 変更案が続いた。4.1.3 Status Messages の normative 文言と "status message" の定義の更新 ([w3c/wcag#4952](https://github.com/w3c/wcag/pull/4952)、24 コメント)、音声解説の挿入余地が無い場合を normative に扱う ([#5432](https://github.com/w3c/wcag/pull/5432))、notes を持つべき定義の修正 ([#5465](https://github.com/w3c/wcag/pull/5465)、新規)。2.2.1 ([#5448](https://github.com/w3c/wcag/pull/5448))、contrast ([#5446](https://github.com/w3c/wcag/pull/5446))、1.4.9 改名 ([#5445](https://github.com/w3c/wcag/pull/5445)) は更新のみ。いずれも決定ではない。
+- 2026-11 merge (Understanding): "Key Terms" を "Glossary" に改名し導入文を追加 ([#5413](https://github.com/w3c/wcag/pull/5413)、[#5409](https://github.com/w3c/wcag/issues/5409) を close)、1.4.1 の note の contrast に関する文言 ([#5421](https://github.com/w3c/wcag/pull/5421))、1.4.11 のボタンの境界に関する説明 ([#5411](https://github.com/w3c/wcag/pull/5411)、[#865](https://github.com/w3c/wcag/issues/865) を close)、2.5.5 の typo ([#5459](https://github.com/w3c/wcag/pull/5459))。2.5.7 Dragging Movements の Intent の拡充 PR が open ([#5464](https://github.com/w3c/wcag/pull/5464))。113 コメントの古い PR [#1790](https://github.com/w3c/wcag/pull/1790) (1.2.3 / 1.2.5 の Understanding) が close (理由は未確認)。
 - 2026-11 (11-01〜11-08) [[people/patrickhlauke]] が WCAG 2.3 向けの normative 変更案を 3 件出した: 2.2.1 Timing Adjustable の「extend」の文言を、規定値ずつ延長して既定の 10 倍まで、という本来の意図に沿って書き直す PR ([w3c/wcag#5448](https://github.com/w3c/wcag/pull/5448)、11 コメント。関連する古い errata PR [#1040](https://github.com/w3c/wcag/pull/1040)・[#2581](https://github.com/w3c/wcag/pull/2581) は close)、1.4.3 / 1.4.6 の contrast を、他の重要な視覚内容も含む画像の中の text にも適用する PR ([#5446](https://github.com/w3c/wcag/pull/5446)、関連 Issue [#5447](https://github.com/w3c/wcag/issues/5447))、1.4.9 Images of Text (No Exception) を (Enhanced) に改名する PR ([#5445](https://github.com/w3c/wcag/pull/5445)、[#1749](https://github.com/w3c/wcag/issues/1749) 対応)。いずれも議論の初期で、決定ではない。
 - 2026-11 merge (Understanding / Techniques): 1.4.13 の新しい Failure technique F114 ([#4934](https://github.com/w3c/wcag/pull/4934)。ARIA `role="tooltip"` の将来 technique への言及を削除)、F13 の拡充と 1.3.3 の failure 追加 ([#5386](https://github.com/w3c/wcag/pull/5386)、[#4784](https://github.com/w3c/wcag/issues/4784) を close)、2.5.8 に 24×24 の根拠の note ([#5402](https://github.com/w3c/wcag/pull/5402)、[#4178](https://github.com/w3c/wcag/issues/4178) を close)、3.3.9 Accessible Authentication (Enhanced) の Intent に、username の作成・アカウント開始は対象外とする段落 ([#5374](https://github.com/w3c/wcag/pull/5374)、[#3264](https://github.com/w3c/wcag/issues/3264) 関連)、4.1.2 の「in brief」の「correct」を「appropriate」に ([#5407](https://github.com/w3c/wcag/pull/5407))、3.3.2 の例 2 件の修正 ([#5408](https://github.com/w3c/wcag/pull/5408)、[#755](https://github.com/w3c/wcag/issues/755)・[#4913](https://github.com/w3c/wcag/issues/4913) が close)、H91 の更新 ([#4975](https://github.com/w3c/wcag/pull/4975))、Error identification に 1.3.1 への言及を追加し ARIA technique へのリンクを削除 ([#5375](https://github.com/w3c/wcag/pull/5375)、[#696](https://github.com/w3c/wcag/issues/696) を close)。
 - 2026-11 新規 Issue: pagination のリンク (1, 2, 3...) は named な nav region 内なら 2.4.4 を満たすか ([#5444](https://github.com/w3c/wcag/issues/5444)、mraccess77、4 コメント)。kfranqueiro は 1.4.5 の「images of text の定義」の文を言い換える PR を出した ([#5451](https://github.com/w3c/wcag/pull/5451)、[#5318](https://github.com/w3c/wcag/issues/5318) 対応。backlog TF の 2026-09-04 の議論に基づく)。
