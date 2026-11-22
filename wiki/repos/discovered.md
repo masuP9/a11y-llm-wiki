@@ -135,3 +135,17 @@ type: repo
 | 2026-11-15 | [y0u-0/sadu-ui](https://github.com/y0u-0/sadu-ui) | 4 | TypeScript | UI ライブラリ | 英語・アラビア語対応の React コンポーネント |
 | 2026-11-15 | [renatorroliveira/terminal-remote-control](https://github.com/renatorroliveira/terminal-remote-control) | 3 | TypeScript | ツール | アクセシビリティ優先の terminal multiplexer / リモート操作 |
 | 2026-11-15 | [WovenUI/components](https://github.com/WovenUI/components) | 3 | SCSS | UI ライブラリ | native dialog / popover を使う JavaScript 不要中心の a11y コンポーネント |
+| 2026-11-22 | [pierridotite/mobile-agent-testers](https://github.com/pierridotite/mobile-agent-testers) | 503 | Python | AI / テスト | GitHub の無料 runner 上で iOS Simulator / Android emulator 20 台に Claude Code agent を並列で走らせ、flow・翻訳・layout・a11y の不具合を探す ([[repos/pierridotite__mobile-agent-testers]]) |
+| 2026-11-22 | [Mudb0y/linda](https://github.com/Mudb0y/linda) | 37 | Python | AT | NVDA を Linux デスクトップに持ち込む試み (NV Access とは独立、AT-SPI) ([[repos/Mudb0y__linda]]) |
+| 2026-11-22 | [asimawdah/material-expressive-skill](https://github.com/asimawdah/material-expressive-skill) | 47 | Python | AI エージェント | Material 3 Expressive の UI を設計・レビューする agent skill |
+| 2026-11-22 | [Phz-06/agent-frontdesk](https://github.com/Phz-06/agent-frontdesk) | 30 | TypeScript | AI エージェント | デスクトップの複数 AI を 1 つの web ページから使う |
+| 2026-11-22 | [jakob-meyer/unaverage](https://github.com/jakob-meyer/unaverage) | 28 | JavaScript | AI エージェント | 汎用的な AI 風を避ける design skill |
+| 2026-11-22 | [TheVicky1/HandsFree](https://github.com/TheVicky1/HandsFree) | 18 | TypeScript | AT / 音声 | 音声から macOS の操作を実行する assistant |
+| 2026-11-22 | [mizchi/veriss](https://github.com/mizchi/veriss) | 7 | JavaScript | ツール | "verified accessible style sheet and prover" |
+| 2026-11-22 | [layer8labs8/EYRA](https://github.com/layer8labs8/EYRA) | 3 | Rust | AI / アクセシビリティツリー | UI Automation + OCR で Windows アプリをテキスト化する MCP サーバー |
+| 2026-11-22 | [racheleasen/iris_vision](https://github.com/racheleasen/iris_vision) | 3 | Python | AT / 支援技術 | webcam による視線追跡で意思伝達を支援する実験 |
+| 2026-11-22 | [1999luyi/mayoi-plus](https://github.com/1999luyi/mayoi-plus) | 3 | C# | ゲーム | 逆転裁判 123 のアクセシビリティ Mod |
+| 2026-11-22 | [nkzw-tech/typeahead](https://github.com/nkzw-tech/typeahead) | 4 | TypeScript | UI ライブラリ | アクセシブルな React typeahead |
+| 2026-11-22 | [tobi/shopify-storefront-ux-sdk](https://github.com/tobi/shopify-storefront-ux-sdk) | 4 | TypeScript | UI ライブラリ | accessible・agent-ready な Shopify storefront コンポーネント |
+| 2026-11-22 | [HGCollier/Blazix](https://github.com/HGCollier/Blazix) | 3 | C# | UI ライブラリ | headless・accessible な Blazor primitives |
+| 2026-11-22 | [Muratuzun0/qa-guardian](https://github.com/Muratuzun0/qa-guardian) | 5 | TypeScript | テスト | web テスト・a11y チェック・API smoke test の CLI |

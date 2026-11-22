@@ -2,8 +2,8 @@
 title: WCAG 2.x
 type: spec
 status: REC
-updated: 2026-11-15
-sources: [raw/2026-09-30, raw/2026-10-04, raw/2026-10-11, raw/2026-10-18, raw/2026-10-25, raw/2026-11-01, raw/2026-11-08, raw/2026-11-15]
+updated: 2026-11-22
+sources: [raw/2026-09-30, raw/2026-10-04, raw/2026-10-11, raw/2026-10-18, raw/2026-10-25, raw/2026-11-01, raw/2026-11-08, raw/2026-11-15, raw/2026-11-22]
 ---
 # WCAG 2.x
 
@@ -14,6 +14,8 @@ Web Content Accessibility Guidelines 2.0 / 2.1 / 2.2。リポジトリは [w3c/w
 - backlog task force が WCAG 2 の変更案を出しており、2026-09-29 時点でコメント期間は残り 1 週間。変更案の 1 つは「best practice」という語をやめるもの ([AGWG 2026-09-29 IRC](https://www.w3.org/2026/09/29-ag-irc))。
 
 ## 最近の動き
+
+- 2026-11-16〜11-22 (w3c/wcag): WCAG 2.3 向けの normative PR が継続: 2.2.1 Timing Adjustable の "extend" 句の書き換え ([#5448](https://github.com/w3c/wcag/pull/5448)、14 コメント)、音声解説の余地の問題 ([#5432](https://github.com/w3c/wcag/pull/5432))、定義への note 追加 ([#5465](https://github.com/w3c/wcag/pull/5465))、1.4.9 の名称を "(Enhanced)" に変更 ([#5445](https://github.com/w3c/wcag/pull/5445))。いずれも open で決定ではない。2.5.3 Label in Name の placeholder の扱いを明確化する PR が出た ([#5471](https://github.com/w3c/wcag/pull/5471)、[#855](https://github.com/w3c/wcag/issues/855) を close 予定)。Understanding の "Key Terms" の改名は [#5409](https://github.com/w3c/wcag/issues/5409) で議論。editorial の修正 3 件が merge ([#5457](https://github.com/w3c/wcag/pull/5457)、[#5437](https://github.com/w3c/wcag/pull/5437)、[#5436](https://github.com/w3c/wcag/pull/5436))。AGWG は WCAG 2 の backlog のレビューを呼びかけた ([議事録](https://www.w3.org/2026/11/17-ag-minutes.html))。
 
 - 2026-11-10 AGWG: patrickhlauke が、WCAG 2 backlog の taskforce が 3 件の変更案をメールで共有し、あと 1 週間レビューを受け付けると報告 ([議事録](https://www.w3.org/2026/11/10-ag-minutes.html))。
 - 2026-11 (11-08〜11-15) [[people/patrickhlauke]] の WCAG 2.3 向け normative 変更案が続いた。4.1.3 Status Messages の normative 文言と "status message" の定義の更新 ([w3c/wcag#4952](https://github.com/w3c/wcag/pull/4952)、24 コメント)、音声解説の挿入余地が無い場合を normative に扱う ([#5432](https://github.com/w3c/wcag/pull/5432))、notes を持つべき定義の修正 ([#5465](https://github.com/w3c/wcag/pull/5465)、新規)。2.2.1 ([#5448](https://github.com/w3c/wcag/pull/5448))、contrast ([#5446](https://github.com/w3c/wcag/pull/5446))、1.4.9 改名 ([#5445](https://github.com/w3c/wcag/pull/5445)) は更新のみ。いずれも決定ではない。

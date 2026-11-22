@@ -2,8 +2,8 @@
 title: WCAG2ICT
 type: spec
 status: Note
-updated: 2026-11-15
-sources: [raw/2026-09-30, raw/2026-10-04, raw/2026-10-11, raw/2026-10-18, raw/2026-10-25, raw/2026-11-08, raw/2026-11-15]
+updated: 2026-11-22
+sources: [raw/2026-09-30, raw/2026-10-04, raw/2026-10-11, raw/2026-10-18, raw/2026-10-25, raw/2026-11-08, raw/2026-11-15, raw/2026-11-22]
 ---
 # WCAG2ICT
 
@@ -15,6 +15,8 @@ WCAG 2 を Web 以外の ICT (文書・ソフトウェア) に当てはめるた
 - AAA を別の節に分ける文書構成の変更も AG WG レビュー中 ([w3c/wcag2ict#900](https://github.com/w3c/wcag2ict/issues/900))。
 
 ## 最近の動き
+
+- 2026-11-16〜11-22: AAA 達成基準の WCAG2ICT ガイダンスに関する AG WG Review Issue (約 40 件、例 [#892](https://github.com/w3c/wcag2ict/issues/892)、[#909](https://github.com/w3c/wcag2ict/issues/909)) と、コメント対応の Issue ([#988](https://github.com/w3c/wcag2ict/issues/988)、[#989](https://github.com/w3c/wcag2ict/issues/989)、[#993](https://github.com/w3c/wcag2ict/issues/993)) が一括で close された。editorial 修正 [#1011](https://github.com/w3c/wcag2ict/pull/1011) が merge。close の理由は収集結果からは未確認（推測: AAA 追加版のレビュー完了に伴う整理）。
 
 - 2026-11-12 TF 会合 ([議事録](https://www.w3.org/2026/11/12-wcag2ict-minutes.html)。本文は未確認、PR 本文の記述による): 2.4.10 の note 2 と SC problematic の関連コメントを削除、2.2.6 に note 3 を追加、3.3.5 の note 1・2 を編集することが合意され、[w3c/wcag2ict#1010](https://github.com/w3c/wcag2ict/pull/1010) が merge。[#1009](https://github.com/w3c/wcag2ict/pull/1009) (1.2.6 / 2.4.10) も merge。FPWD 準備の古い Project task Issue 群 (#568〜#587) が close。
 - 2026-11 pday1 の PR [w3c/wcag2ict#1007](https://github.com/w3c/wcag2ict/pull/1007) が merge。ここ数週間の TF 会合で合意した AAA の AG WG レビューの反映 (1.3.6 の Note 2・3、1.4.6、2.1.3 Keyboard、2.4.13 Focus Appearance、3.1.6 など)。続いて 1.2.6 と 2.4.10 の変更 PR ([#1009](https://github.com/w3c/wcag2ict/pull/1009)、[TF 2026-11-05 の議事録](https://www.w3.org/2026/11/05-wcag2ict-minutes.html#9f25) の合意に基づく) と、残りの整理 Issue ([#1006](https://github.com/w3c/wcag2ict/issues/1006)) が開いた。レビュー Issue (`Please Review`) 約 10 件が引き続き更新。

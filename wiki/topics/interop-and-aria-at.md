@@ -1,8 +1,8 @@
 ---
 title: Interop と ARIA-AT (支援技術の相互運用テスト)
 type: topic
-updated: 2026-11-15
-sources: [raw/2026-09-30, raw/2026-10-04, raw/2026-10-11, raw/2026-10-18, raw/2026-10-25, raw/2026-11-01, raw/2026-11-08, raw/2026-11-15]
+updated: 2026-11-22
+sources: [raw/2026-09-30, raw/2026-10-04, raw/2026-10-11, raw/2026-10-18, raw/2026-10-25, raw/2026-11-01, raw/2026-11-08, raw/2026-11-15, raw/2026-11-22]
 ---
 # Interop と ARIA-AT
 
@@ -16,6 +16,9 @@ sources: [raw/2026-09-30, raw/2026-10-04, raw/2026-10-11, raw/2026-10-18, raw/20
 - **ACD**: WPT と ARIA-AT の結果から、Baseline / BCD にアクセシビリティのサポート情報を載せる計画。「supported」をどう判定し、どう見せるかを ARIA WG に問うている ([w3c/aria#2916](https://github.com/w3c/aria/issues/2916))。
 
 ## 最近の動き
+
+- 2026-11-18 ARIA-AT CG ([議事録](https://www.w3.org/2026/11/18-aria-at-minutes.html)): RESOLUTION 行なし。button の test plan が candidate review に入り、Disabled HTML button の test plan は conflict が解消して finalize 可能。Tri-State Checkbox は VoiceOver の run で 4 件の conflict があり再実行予定。TPAC の breakout に Microsoft (Narrator の参加、AT Driver の実装支援が必要) と Web DX CG から関心が寄せられた。次回 CG は 12-02。ARIA-AT の Issue: VoiceOver の conflict 解消 ([w3c-cg/aria-at#1422](https://github.com/w3c-cg/aria-at/issues/1422))、レポートの percentage pill の見た目が誤解を招く指摘 ([#1423](https://github.com/w3c-cg/aria-at/issues/1423))。
+- 2026-11-16〜11-22 (interop-accessibility): 次回会合は 12-02 ([#265](https://github.com/web-platform-tests/interop-accessibility/issues/265))。複数 role token を持つ required accessibility parent の挙動の不一致を giacomo-petri が起票 ([#264](https://github.com/web-platform-tests/interop-accessibility/issues/264))。ReferenceTarget focus area に新しい test type が要るかの議論が継続 ([#259](https://github.com/web-platform-tests/interop-accessibility/issues/259))。
 
 - 2026-11 (11-08〜11-15) interop-accessibility: cookiecrook が、仕様が `accessibilityID` / `roleDescription` と書くのに実装 (Firefox・Chrome) と WPT は `accessibilityId` / `roledescription` を使うという不一致の追跡 Issue を起票 ([#263](https://github.com/web-platform-tests/interop-accessibility/issues/263)。zcorpan の AI review plan 由来と Issue 本文にある)。giacomo-petri は presentational role の conflict resolution ([w3c/aria#2237](https://github.com/w3c/aria/pull/2237)) に合わせたテストの網羅の Issue を起票 ([#262](https://github.com/web-platform-tests/interop-accessibility/issues/262))。ReferenceTarget の test type ([#259](https://github.com/web-platform-tests/interop-accessibility/issues/259))、Interop の focus area 提案 ([web-platform-tests/interop#1333](https://github.com/web-platform-tests/interop/issues/1333)) は更新のみ。
 - 2026-11-04 ARIA-AT CG ([議事録](https://www.w3.org/2026/11/04-aria-at-minutes.html)): RESOLUTION なし。TPAC の status 報告を受けて、議事録上「Mike」と記された発言者が user intents (「次のフォームフィールドへ」など) を中期的に最も影響が大きい機能とした。keystroke の模擬より再現性が高いという主張。cyns は過去に同種の提案が採用されなかったこと、W3C には screen reader の挙動を規定しない方針があることを指摘。Matt King は AT の種類 (voice recognition と screen reader) で intent の解釈が違うこと、Windows の screen reader には accessibility tree に基づく「next item」が無いことを挙げ、複数の intent を許すと interop テストが書きにくいと懸念した。AT 間の差の記録や OS 開発者の参加も話題。AT Driver の位置づけ (現状欄) に関わる議論。

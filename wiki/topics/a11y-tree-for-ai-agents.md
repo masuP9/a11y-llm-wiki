@@ -1,8 +1,8 @@
 ---
 title: AI エージェントとアクセシビリティツリー
 type: topic
-updated: 2026-11-15
-sources: [raw/2026-09-30, raw/2026-10-04, raw/2026-10-11, raw/2026-10-18, raw/2026-10-25, raw/2026-11-01, raw/2026-11-15]
+updated: 2026-11-22
+sources: [raw/2026-09-30, raw/2026-10-04, raw/2026-10-11, raw/2026-10-18, raw/2026-10-25, raw/2026-11-01, raw/2026-11-15, raw/2026-11-22]
 ---
 # AI エージェントとアクセシビリティツリー
 
@@ -18,6 +18,10 @@ AI エージェント (computer use、ブラウザ操作) が画面を読む手�
 - AI 向けに WCAG に沿ったルールを渡す: [fecarrico/A11Y.md](https://github.com/fecarrico/A11Y.md) (★415、既存リポジトリ)
 
 ## 最近の動き
+
+- 2026-11-18 APA WG ([議事録](https://www.w3.org/2026/11/18-apa-minutes.html)): WebMCP グループは safeguards について良好に連携しており、Agentic AI も順調とのこと。提案中の Agentic Web Group Charter (WebMCP を agent identity と delegation に拡張) を APA が review した。RESOLUTION 行なし。
+- 2026-11-17 (w3c/adapt): agentic AI の explainer と Note の整理 PR が merge ([#338](https://github.com/w3c/adapt/pull/338))、agent に必要になりうる Discoverable Destinations として account-settings / accessibility-preferences の Issue が起票 ([#340](https://github.com/w3c/adapt/issues/340)、[#341](https://github.com/w3c/adapt/issues/341))。WAI-Adapt TF の議事録 11-17 は未確認。
+- 新規リポジトリ: AT-SPI 経由の Linux 用 computer-use MCP の既存リポジトリ [agent-sh/computer-use-linux](https://github.com/agent-sh/computer-use-linux) (★920) が期間内に push、[layer8labs8/EYRA](https://github.com/layer8labs8/EYRA) (★3、UI Automation + OCR の Windows 用 MCP サーバー) が登場。
 
 - 2026-11-11 APA WG ([議事録](https://www.w3.org/2026/11/11-apa-minutes.html)): RESOLUTION なし。TPAC 後の報告で、APA が WebMCP グループと調整し、Matthew が立場を書いて call for consensus にかける。PaulG は、agent を起こす MCP の「events」に追加の保護が要るが未対応だと指摘した。
 - 2026-11 act-rules: WilcoFiers が ACT の実装を AI ベースのツールに適応させる議題 ([act-rules/act-rules.github.io#2473](https://github.com/act-rules/act-rules.github.io/issues/2473)。AI 生成を WilcoFiers が確認と Issue 本文にある)、AI の貢献ポリシー ([#2474](https://github.com/act-rules/act-rules.github.io/pull/2474))、WG 承認プロセスの文書化 ([#2476](https://github.com/act-rules/act-rules.github.io/pull/2476)) を提案。w3c/adapt では agentic AI の explainer と統合パターンの Note 案の更新 PR ([w3c/adapt#338](https://github.com/w3c/adapt/pull/338))。いずれも提案段階。

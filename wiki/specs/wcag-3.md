@@ -2,8 +2,8 @@
 title: WCAG 3.0
 type: spec
 status: WD
-updated: 2026-11-15
-sources: [raw/2026-09-30, raw/2026-10-04, raw/2026-10-11, raw/2026-10-18, raw/2026-10-25, raw/2026-11-01, raw/2026-11-08, raw/2026-11-15]
+updated: 2026-11-22
+sources: [raw/2026-09-30, raw/2026-10-04, raw/2026-10-11, raw/2026-10-18, raw/2026-10-25, raw/2026-11-01, raw/2026-11-08, raw/2026-11-15, raw/2026-11-22]
 ---
 # WCAG 3.0
 
@@ -17,6 +17,9 @@ W3C Accessibility Guidelines 3.0。AGWG が策定中の次世代ガイドライ�
 - 進捗: 要件 198、成熟度ステップ 765 のうち約 28%。最初の snapshot の見込みは 2028-08-31。WCAG 2 にあるものを WCAG 3 の下限とする ([AGWG 2026-09-29 IRC](https://www.w3.org/2026/09/29-ag-irc))。
 
 ## 最近の動き
+
+- 2026-11-17 AGWG ([議事録](https://www.w3.org/2026/11/17-ag-minutes.html)): RESOLUTION 行なし。進捗は残り約 291 ステップ (約 31%)、月次で確認を続け、velocity の評価は 2 月から。Conforming alternative version (CAV) の [w3c/wcag3#950](https://github.com/w3c/wcag3/pull/950) を検討し、CAV がすべての provision を満たす必要があるか、発見方法、equivalence の意味で議論が割れ、合意は記録されていない。reporting level の割り当てでは alastairc が "risk" と "physical harm" の統合と "barrier" / "obstacle" の "blocker" への改名を提案したが、"blocker" に異論が出た。core requirement の基準は explainer に置く方向で、[w3c/wcag3#980](https://github.com/w3c/wcag3/pull/980) が起票された。決議は未採択。
+- 2026-11-16〜11-22 (w3c/wcag3): [w3c/wcag3#978](https://github.com/w3c/wcag3/pull/978) (成熟度ステータスを ACT rules に拡張) と [#982](https://github.com/w3c/wcag3/pull/982) (Matt King による bypass blocks の提案、WIP) が merge。[w3c/wcag3#979](https://github.com/w3c/wcag3/pull/979) は "no or low background audio" を含む「images and media presentation」節の新設案、[#977](https://github.com/w3c/wcag3/issues/977) は "Captions unobstructed" という名称が内容と合わないという指摘 ([[people/scottaohara]])。[#976](https://github.com/w3c/wcag3/issues/976) は errors preventable の assertion を requirement にできるかを問う。いずれも議論中で決定ではない。
 
 - 2026-11-10 AGWG ([議事録](https://www.w3.org/2026/11/10-ag-minutes.html)): RESOLUTION 行なし (draft resolution は採択されず)。TPAC の続きとして、provision を core / supplemental に分類する原則を検討し、Matt King が判断基準の文書化を求めた。合意した原則は WCAG 3 の本文に追加する方針。authoring tool の reporting badge ([w3c/wcag3#967](https://github.com/w3c/wcag3/pull/967)) では、3.2.3 のユーザー生成コンテンツ (UGC) の扱いについて、straw poll の多数は text を reporting に移す案を支持し、conformance に残す案も一部あった。alastairc は UGC の節を conformance に残して作り直す draft resolution を出したが、Matt King が異議を述べた。badge の概念そのものも、多数が別の方式の検討を支持し、[[people/rachaelbradley]] が代替案を GitHub suggestion で起草する。ATAG との調整が強調された。最後の会合は 12-15、subgroup は 12-18 まで。
 - 2026-11 (11-08〜11-15) 新規: mcking65 が用語 "method" が一般語に特別な意味を与えている問題を起票 ([#971](https://github.com/w3c/wcag3/issues/971))。placeholder のままの用語定義に依存する provision がある件 ([#972](https://github.com/w3c/wcag3/issues/972))、未使用の `unusedDefinition` の整理 PR ([#974](https://github.com/w3c/wcag3/pull/974))、用語 status の check script ([#973](https://github.com/w3c/wcag3/pull/973)、close)。alastc は 9 月の provision survey で賛成コメントが無かったとして Virtual cursor supported の provision を削除する PR を出した ([#969](https://github.com/w3c/wcag3/pull/969))。CAV の PR ([#950](https://github.com/w3c/wcag3/pull/950))、Accessibility Supported を user agent supported として testing 節に移す PR ([#902](https://github.com/w3c/wcag3/pull/902)、mcking65)、reporting tier の定義 ([#939](https://github.com/w3c/wcag3/pull/939)) は更新が続く。multi-step process の Issue 群 ([#957](https://github.com/w3c/wcag3/issues/957) 〜) と PR ([#701](https://github.com/w3c/wcag3/pull/701)) も継続。いずれも議論中で決定ではない。
