@@ -1,0 +1,4694 @@
+{
+  "since": "2026-11-15T23:50:22Z",
+  "until": "2026-11-22T23:49:52Z",
+  "spec_items": [
+    {
+      "repo": "w3c/wcag",
+      "number": 5457,
+      "kind": "PR",
+      "event": "merged",
+      "title": "PDF1: remove duplicate images",
+      "url": "https://github.com/w3c/wcag/pull/5457",
+      "user": "momdo",
+      "labels": [
+        "Techniques",
+        "Bug Fixes"
+      ],
+      "comments": 2,
+      "created_at": "2026-11-07T12:06:10Z",
+      "updated_at": "2026-11-16T16:17:05Z",
+      "body": "The images have been loaded twice. Current: https://www.w3.org/WAI/WCAG22/Techniques/pdf/PDF1 Preview: https://deploy-preview-5457--wcag2.netlify.app/techniques/pdf/pdf1 Diff: https://services.w3.org/htmldiff?doc1=https%3A%2F%2Fwww.w3.org%2FWAI%2FWCAG22%2FTechniques%2Fpdf%2FPDF1&doc2=https%3A%2F%2Fdeploy-preview-5457--wcag2.netlify.app%2Ftechniques%2Fpdf%2Fpdf1 (but it doesn't actually show the di…",
+      "group": "AGWG / WCAG"
+    },
+    {
+      "repo": "w3c/wcag",
+      "number": 5437,
+      "kind": "PR",
+      "event": "merged",
+      "title": "Fix incorrectly-capitalized instances of \"Website\"",
+      "url": "https://github.com/w3c/wcag/pull/5437",
+      "user": "kfranqueiro",
+      "labels": [
+        "Techniques",
+        "Bug Fixes"
+      ],
+      "comments": 1,
+      "created_at": "2026-10-29T21:18:59Z",
+      "updated_at": "2026-11-16T16:24:37Z",
+      "body": "This changes a few capitalized instances of Website to lowercase, one or more of which were flagged a few months ago.",
+      "group": "AGWG / WCAG"
+    },
+    {
+      "repo": "w3c/wcag",
+      "number": 5436,
+      "kind": "PR",
+      "event": "merged",
+      "title": "Fix grammatical errors related to Success Criterion/a",
+      "url": "https://github.com/w3c/wcag/pull/5436",
+      "user": "kfranqueiro",
+      "labels": [
+        "Techniques",
+        "Understanding",
+        "Bug Fixes"
+      ],
+      "comments": 1,
+      "created_at": "2026-10-29T21:15:32Z",
+      "updated_at": "2026-11-16T16:19:46Z",
+      "body": "At some point a few months ago (possibly when reviewing #5241), a few more instances were noted where Success Criterion/a were incorrectly capitalized or pluralized. I performed a pass and this PR resolves the instances I found.",
+      "group": "AGWG / WCAG"
+    },
+    {
+      "repo": "w3c/wcag",
+      "number": 5471,
+      "kind": "PR",
+      "event": "opened",
+      "title": "update label in name to address issue 855",
+      "url": "https://github.com/w3c/wcag/pull/5471",
+      "user": "fstrr",
+      "labels": [
+        "2.5.3 Label in Name"
+      ],
+      "comments": 1,
+      "created_at": "2026-11-20T18:33:28Z",
+      "updated_at": "2026-11-20T19:12:41Z",
+      "body": "closes #855 1. Since the issue was created in 2019, the `placeholder` attribute now can create the accessible name for certain elements. This update clarifies situations involving the use of the `placeholder` with respect to accessible names and labels. 2. Update AAM link to point to spec rather than a github pages version 3. Added another couple of examples 4. Added a potential future failure tec…",
+      "group": "AGWG / WCAG"
+    },
+    {
+      "repo": "w3c/wcag",
+      "number": 5420,
+      "kind": "Issue",
+      "event": "closed",
+      "title": "WCAG 2.2 JSON Duplicate Technique G101 in JSON",
+      "url": "https://github.com/w3c/wcag/issues/5420",
+      "user": "airbr",
+      "labels": [],
+      "comments": 4,
+      "created_at": "2026-10-20T23:48:51Z",
+      "updated_at": "2026-11-20T18:51:57Z",
+      "body": "",
+      "group": "AGWG / WCAG"
+    },
+    {
+      "repo": "w3c/wcag",
+      "number": 5470,
+      "kind": "Issue",
+      "event": "closed",
+      "title": "Requesting standardize accessible QR code patterns in WCAG: Require programmatic/non-camera alternatives (e.g., send link via email/SMS, direct URL) for desktop QR flows",
+      "url": "https://github.com/w3c/wcag/issues/5470",
+      "user": "AmruthRaj-David",
+      "labels": [],
+      "comments": 1,
+      "created_at": "2026-11-20T17:43:59Z",
+      "updated_at": "2026-11-20T20:45:41Z",
+      "body": "",
+      "group": "AGWG / WCAG"
+    },
+    {
+      "repo": "w3c/wcag",
+      "number": 5468,
+      "kind": "Issue",
+      "event": "closed",
+      "title": "[spam]",
+      "url": "https://github.com/w3c/wcag/issues/5468",
+      "user": "faisealmoubark-prog",
+      "labels": [],
+      "comments": 1,
+      "created_at": "2026-11-17T20:02:07Z",
+      "updated_at": "2026-11-17T20:03:35Z",
+      "body": "",
+      "group": "AGWG / WCAG"
+    },
+    {
+      "repo": "w3c/wcag",
+      "number": 5472,
+      "kind": "Issue",
+      "event": "closed",
+      "title": "[spam]",
+      "url": "https://github.com/w3c/wcag/issues/5472",
+      "user": "carloscervantes56795-dot",
+      "labels": [],
+      "comments": 0,
+      "created_at": "2026-11-21T14:58:06Z",
+      "updated_at": "2026-11-21T17:03:49Z",
+      "body": "",
+      "group": "AGWG / WCAG"
+    },
+    {
+      "repo": "w3c/wcag",
+      "number": 4717,
+      "kind": "Issue",
+      "event": "updated",
+      "title": "Is iOS's three finger zoom defined as \"assistive technology\" on native mobile apps?",
+      "url": "https://github.com/w3c/wcag/issues/4717",
+      "user": "kylenowcrylater",
+      "labels": [
+        "Public Comment",
+        "Response-Only"
+      ],
+      "comments": 19,
+      "created_at": "2024-10-10T15:11:57Z",
+      "updated_at": "2026-11-17T06:43:51Z",
+      "body": "",
+      "group": "AGWG / WCAG"
+    },
+    {
+      "repo": "w3c/wcag",
+      "number": 855,
+      "kind": "Issue",
+      "event": "updated",
+      "title": "Applicability of 2.5.3 Label in Name when no label is present (or just placeholder)",
+      "url": "https://github.com/w3c/wcag/issues/855",
+      "user": "detlevhfischer",
+      "labels": [
+        "Discussion",
+        "WCAG 2.1",
+        "2.5.3 Label in Name"
+      ],
+      "comments": 15,
+      "created_at": "2019-08-12T11:09:22Z",
+      "updated_at": "2026-11-20T17:22:11Z",
+      "body": "",
+      "group": "AGWG / WCAG"
+    },
+    {
+      "repo": "w3c/wcag",
+      "number": 5448,
+      "kind": "PR",
+      "event": "updated",
+      "title": "Reword \"extend\" clause for Timing Adjustable",
+      "url": "https://github.com/w3c/wcag/pull/5448",
+      "user": "patrickhlauke",
+      "labels": [
+        "Normative",
+        "2.2.1 Timing Adjustable",
+        "WCAG 2.3"
+      ],
+      "comments": 14,
+      "created_at": "2026-11-04T00:29:40Z",
+      "updated_at": "2026-11-20T15:16:47Z",
+      "body": "",
+      "group": "AGWG / WCAG"
+    },
+    {
+      "repo": "w3c/wcag",
+      "number": 5409,
+      "kind": "Issue",
+      "event": "updated",
+      "title": "In Understanding, replace heading “Key Terms” with “Relevant Glossary Entries” or similar",
+      "url": "https://github.com/w3c/wcag/issues/5409",
+      "user": "yatil",
+      "labels": [],
+      "comments": 11,
+      "created_at": "2026-10-15T15:04:18Z",
+      "updated_at": "2026-11-16T09:55:45Z",
+      "body": "",
+      "group": "AGWG / WCAG"
+    },
+    {
+      "repo": "w3c/wcag",
+      "number": 5432,
+      "kind": "PR",
+      "event": "updated",
+      "title": "Normatively address audio description/no sufficient gaps problem",
+      "url": "https://github.com/w3c/wcag/pull/5432",
+      "user": "patrickhlauke",
+      "labels": [
+        "WCAG.next",
+        "Normative",
+        "WCAG 2.3",
+        "1.2.3 Audio Description or Media Alternative",
+        "1.2.5 Audio Description",
+        "Substantive"
+      ],
+      "comments": 10,
+      "created_at": "2026-10-29T11:38:21Z",
+      "updated_at": "2026-11-20T20:16:21Z",
+      "body": "",
+      "group": "AGWG / WCAG"
+    },
+    {
+      "repo": "w3c/wcag",
+      "number": 5362,
+      "kind": "PR",
+      "event": "updated",
+      "title": "Update 1.4.11 Non-text Contrast with additional boundary examples",
+      "url": "https://github.com/w3c/wcag/pull/5362",
+      "user": "Blackbaud-MattGregg",
+      "labels": [
+        "1.4.11 Non-text contrast"
+      ],
+      "comments": 9,
+      "created_at": "2026-09-10T19:00:10Z",
+      "updated_at": "2026-11-16T14:22:45Z",
+      "body": "",
+      "group": "AGWG / WCAG"
+    },
+    {
+      "repo": "w3c/wcag",
+      "number": 5465,
+      "kind": "PR",
+      "event": "updated",
+      "title": "Fix definitions that should have notes",
+      "url": "https://github.com/w3c/wcag/pull/5465",
+      "user": "patrickhlauke",
+      "labels": [
+        "ErratumRaised",
+        "Normative",
+        "WCAG 2.3"
+      ],
+      "comments": 5,
+      "created_at": "2026-11-15T22:26:41Z",
+      "updated_at": "2026-11-20T16:31:21Z",
+      "body": "",
+      "group": "AGWG / WCAG"
+    },
+    {
+      "repo": "w3c/wcag",
+      "number": 5450,
+      "kind": "PR",
+      "event": "updated",
+      "title": "Update the base stylesheet used in relative-luminance.html",
+      "url": "https://github.com/w3c/wcag/pull/5450",
+      "user": "remibetin",
+      "labels": [
+        "Bug Fixes"
+      ],
+      "comments": 4,
+      "created_at": "2026-11-04T13:47:48Z",
+      "updated_at": "2026-11-20T16:08:39Z",
+      "body": "",
+      "group": "AGWG / WCAG"
+    },
+    {
+      "repo": "w3c/wcag",
+      "number": 5445,
+      "kind": "PR",
+      "event": "updated",
+      "title": "Rename 1.4.9 Images of Text (No Exception) to (Enhanced)",
+      "url": "https://github.com/w3c/wcag/pull/5445",
+      "user": "patrickhlauke",
+      "labels": [
+        "ErratumRaised",
+        "Normative",
+        "WCAG 2.3"
+      ],
+      "comments": 3,
+      "created_at": "2026-11-03T20:14:40Z",
+      "updated_at": "2026-11-20T20:48:56Z",
+      "body": "",
+      "group": "AGWG / WCAG"
+    },
+    {
+      "repo": "w3c/wcag",
+      "number": 5464,
+      "kind": "PR",
+      "event": "updated",
+      "title": "Expand dragging movement intent bit about on-screen keyboard/entry",
+      "url": "https://github.com/w3c/wcag/pull/5464",
+      "user": "patrickhlauke",
+      "labels": [
+        "Understanding",
+        "2.5.7 Dragging Movements"
+      ],
+      "comments": 1,
+      "created_at": "2026-11-15T22:09:06Z",
+      "updated_at": "2026-11-20T15:44:18Z",
+      "body": "",
+      "group": "AGWG / WCAG"
+    },
+    {
+      "repo": "w3c/wcag3",
+      "number": 978,
+      "kind": "PR",
+      "event": "merged",
+      "title": "Extend maturity status levels to ACT rules",
+      "url": "https://github.com/w3c/wcag3/pull/978",
+      "user": "adampage",
+      "labels": [],
+      "comments": 3,
+      "created_at": "2026-11-17T01:41:45Z",
+      "updated_at": "2026-11-20T15:12:02Z",
+      "body": "Extends the `exploratory` / `developing` / `refining` / `mature` maturity status levels to ACT rules.",
+      "group": "AGWG / WCAG"
+    },
+    {
+      "repo": "w3c/wcag3",
+      "number": 982,
+      "kind": "PR",
+      "event": "merged",
+      "title": "Suggestions for modern version of bypass blocks",
+      "url": "https://github.com/w3c/wcag3/pull/982",
+      "user": "mcking65",
+      "labels": [],
+      "comments": 1,
+      "created_at": "2026-11-18T22:43:00Z",
+      "updated_at": "2026-11-18T23:20:22Z",
+      "body": "still WIP ... replaces #981 ... had some branch naming confusion. New target time 3:20 pacific",
+      "group": "AGWG / WCAG"
+    },
+    {
+      "repo": "w3c/wcag3",
+      "number": 974,
+      "kind": "PR",
+      "event": "merged",
+      "title": "Remove unusedDefinition where it is no longer needed",
+      "url": "https://github.com/w3c/wcag3/pull/974",
+      "user": "kfranqueiro",
+      "labels": [],
+      "comments": 1,
+      "created_at": "2026-11-13T13:50:51Z",
+      "updated_at": "2026-11-17T16:32:38Z",
+      "body": "This cleans up stale usage of `unusedDefinition`, which was flagged in #972. (I went through all instances myself and checked each one's references popover manually.) ReSpec does not produce any warnings with these changes.",
+      "group": "AGWG / WCAG"
+    },
+    {
+      "repo": "w3c/wcag3",
+      "number": 979,
+      "kind": "PR",
+      "event": "opened",
+      "title": "no or low background audio",
+      "url": "https://github.com/w3c/wcag3/pull/979",
+      "user": "rachaelbradley",
+      "labels": [],
+      "comments": 1,
+      "created_at": "2026-11-17T02:39:38Z",
+      "updated_at": "2026-11-22T18:28:47Z",
+      "body": "Added provision and restructured to include this, figure captions, and graphical contrast under a new section \"images and media presentation\"",
+      "group": "AGWG / WCAG"
+    },
+    {
+      "repo": "w3c/wcag3",
+      "number": 980,
+      "kind": "PR",
+      "event": "opened",
+      "title": "Adding the criteria for requirements",
+      "url": "https://github.com/w3c/wcag3/pull/980",
+      "user": "alastc",
+      "labels": [],
+      "comments": 1,
+      "created_at": "2026-11-17T21:58:47Z",
+      "updated_at": "2026-11-17T22:08:28Z",
+      "body": "Adjusting the tags / tiers, and adding the criteria for requirements. From the draft in [this doc](https://docs.google.com/document/d/1-928xvVwWh-_bIt7FaRcSBllabgwLWXErdNDa4dZIUE/edit?tab=t.0), and discussion from [these minutes](https://www.w3.org/2026/11/17-ag-minutes.html). The main section added to the explainer is the [Criteria for core requirements - preview](https://deploy-preview-980--wcag…",
+      "group": "AGWG / WCAG"
+    },
+    {
+      "repo": "w3c/wcag3",
+      "number": 977,
+      "kind": "Issue",
+      "event": "opened",
+      "title": "Captions unobstructed appears to be a misnomer",
+      "url": "https://github.com/w3c/wcag3/issues/977",
+      "user": "scottaohara",
+      "labels": [
+        "Path: Image and media alternatives",
+        "P - Captions unobstructed"
+      ],
+      "comments": 1,
+      "created_at": "2026-11-16T23:30:11Z",
+      "updated_at": "2026-11-17T00:44:47Z",
+      "body": "At face value, I would have anticipated the supplemental requirement \"captions unobstructed\" to mean that the captions were not obstructed. But, [per the requirement's text](https://www.w3.org/TR/wcag-3.0/#captions-unobstructed) - it's not the caption that needs to be unobstructed - but that the captions themselves are not to obstruct other information. Seems that should instead be \"Captions are n…",
+      "group": "AGWG / WCAG"
+    },
+    {
+      "repo": "w3c/wcag3",
+      "number": 975,
+      "kind": "PR",
+      "event": "opened",
+      "title": "Update text-reflow-supported.md",
+      "url": "https://github.com/w3c/wcag3/pull/975",
+      "user": "HelenBurge",
+      "labels": [],
+      "comments": 1,
+      "created_at": "2026-11-16T15:10:16Z",
+      "updated_at": "2026-11-16T15:12:56Z",
+      "body": "Updates due to feedback from the [survey.](https://www.w3.org/wbs/35422/wcag3-provision-survey-04/results/#xq8) **Wendy Reid:** The scope of the provision is blocks of text, so tables as a whole are not in scope, although chunks of text within a table cell would be in scope. I’m not sure what needs accounting for in regards to mobile? E.g. Most UI components containing text don’t include blocks of…",
+      "group": "AGWG / WCAG"
+    },
+    {
+      "repo": "w3c/wcag3",
+      "number": 976,
+      "kind": "Issue",
+      "event": "opened",
+      "title": "why are these in the assertion and not requirements?",
+      "url": "https://github.com/w3c/wcag3/issues/976",
+      "user": "lbeaze",
+      "labels": [
+        "coga",
+        "P - Errors preventable"
+      ],
+      "comments": 0,
+      "created_at": "2026-11-16T15:52:36Z",
+      "updated_at": "2026-11-16T15:52:36Z",
+      "body": "A lot of these assertions could be reworked to be requirements and conventionally testable. At least part of them could be reworked as a requirement, even if some have a slightly reduced scope. For example: - Make the user enter as little information as possible. Maybe we could add some qualifier such as: the user is not required to provide information that is not necessary for the process that th…",
+      "group": "AGWG / WCAG"
+    },
+    {
+      "repo": "w3c/wcag3",
+      "number": 981,
+      "kind": "PR",
+      "event": "closed",
+      "title": "[WIP] suggestions for new bypass blocks",
+      "url": "https://github.com/w3c/wcag3/pull/981",
+      "user": "mcking65",
+      "labels": [],
+      "comments": 1,
+      "created_at": "2026-11-18T21:44:46Z",
+      "updated_at": "2026-11-18T23:27:20Z",
+      "body": "",
+      "group": "AGWG / WCAG"
+    },
+    {
+      "repo": "w3c/wcag3",
+      "number": 494,
+      "kind": "Issue",
+      "event": "updated",
+      "title": "What does \"detectable\" mean in \"Non-decorative images are detectable\"",
+      "url": "https://github.com/w3c/wcag3/issues/494",
+      "user": "WilcoFiers",
+      "labels": [
+        "Path: Image and media alternatives",
+        "Other: Definitions & Terminology",
+        "P - Images detectable"
+      ],
+      "comments": 8,
+      "created_at": "2026-01-06T09:50:20Z",
+      "updated_at": "2026-11-17T04:33:32Z",
+      "body": "",
+      "group": "AGWG / WCAG"
+    },
+    {
+      "repo": "w3c/wcag3",
+      "number": 923,
+      "kind": "PR",
+      "event": "updated",
+      "title": "Refactors glossary to use headings instead of definition list",
+      "url": "https://github.com/w3c/wcag3/pull/923",
+      "user": "adampage",
+      "labels": [],
+      "comments": 5,
+      "created_at": "2026-10-18T19:29:32Z",
+      "updated_at": "2026-11-22T22:50:32Z",
+      "body": "",
+      "group": "AGWG / WCAG"
+    },
+    {
+      "repo": "w3c/wcag3",
+      "number": 971,
+      "kind": "Issue",
+      "event": "updated",
+      "title": "Change term \"method\" to facilitate other ways of using the common word \"method\"",
+      "url": "https://github.com/w3c/wcag3/issues/971",
+      "user": "mcking65",
+      "labels": [
+        "Other: Definitions & Terminology"
+      ],
+      "comments": 5,
+      "created_at": "2026-11-11T20:15:02Z",
+      "updated_at": "2026-11-17T22:44:18Z",
+      "body": "",
+      "group": "AGWG / WCAG"
+    },
+    {
+      "repo": "w3c/wcag3",
+      "number": 605,
+      "kind": "Issue",
+      "event": "updated",
+      "title": "2.1.1 - Core requirement: Images detectable: \"Detectable\" is ambiguous and requires a definition.",
+      "url": "https://github.com/w3c/wcag3/issues/605",
+      "user": "JasonAment",
+      "labels": [
+        "Path: Image and media alternatives",
+        "P - Images detectable"
+      ],
+      "comments": 4,
+      "created_at": "2026-03-03T19:31:40Z",
+      "updated_at": "2026-11-16T18:09:45Z",
+      "body": "",
+      "group": "AGWG / WCAG"
+    },
+    {
+      "repo": "w3c/wcag3",
+      "number": 962,
+      "kind": "Issue",
+      "event": "updated",
+      "title": "Consider merging the \"Current step indicated\" and \"Current step position indicated\" provisions",
+      "url": "https://github.com/w3c/wcag3/issues/962",
+      "user": "giacomo-petri",
+      "labels": [
+        "Path: User orientation⹁ layout and structure",
+        "P - All steps listed",
+        "P - Current step indicated"
+      ],
+      "comments": 3,
+      "created_at": "2026-11-06T11:04:44Z",
+      "updated_at": "2026-11-20T09:13:12Z",
+      "body": "",
+      "group": "AGWG / WCAG"
+    },
+    {
+      "repo": "w3c/wcag3",
+      "number": 949,
+      "kind": "PR",
+      "event": "updated",
+      "title": "Adding bypass blocks requirement",
+      "url": "https://github.com/w3c/wcag3/pull/949",
+      "user": "iadawn",
+      "labels": [
+        "P - Bypass Blocks"
+      ],
+      "comments": 3,
+      "created_at": "2026-10-29T16:34:52Z",
+      "updated_at": "2026-11-19T20:16:26Z",
+      "body": "",
+      "group": "AGWG / WCAG"
+    },
+    {
+      "repo": "w3c/wcag3",
+      "number": 950,
+      "kind": "PR",
+      "event": "updated",
+      "title": "conforming alternative version",
+      "url": "https://github.com/w3c/wcag3/pull/950",
+      "user": "rachaelbradley",
+      "labels": [],
+      "comments": 3,
+      "created_at": "2026-11-03T12:32:34Z",
+      "updated_at": "2026-11-17T15:24:44Z",
+      "body": "",
+      "group": "AGWG / WCAG"
+    },
+    {
+      "repo": "w3c/wcag3",
+      "number": 775,
+      "kind": "Issue",
+      "event": "updated",
+      "title": "Consider unbundling “Pointer contrast sufficient” so pointer size gets its own provision",
+      "url": "https://github.com/w3c/wcag3/issues/775",
+      "user": "julierawe",
+      "labels": [
+        "P - Pointer contrast sufficient"
+      ],
+      "comments": 1,
+      "created_at": "2026-07-24T17:21:16Z",
+      "updated_at": "2026-11-20T23:23:10Z",
+      "body": "",
+      "group": "AGWG / WCAG"
+    },
+    {
+      "repo": "w3c/wcag2ict",
+      "number": 1011,
+      "kind": "PR",
+      "event": "merged",
+      "title": "Editorial - fix 3.3.9 NOTE 4 markdown issue",
+      "url": "https://github.com/w3c/wcag2ict/pull/1011",
+      "user": "pday1",
+      "labels": [],
+      "comments": 1,
+      "created_at": "2026-11-16T10:58:05Z",
+      "updated_at": "2026-11-16T12:54:32Z",
+      "body": "markdown not rendering added newline after div class to fix it. As per https://github.com/w3c/wcag2ict/issues/930",
+      "group": "AGWG / WCAG"
+    },
+    {
+      "repo": "w3c/wcag2ict",
+      "number": 892,
+      "kind": "Issue",
+      "event": "closed",
+      "title": "AG WG Review: 1.4.6 Contrast (Enhanced) (Level AAA) WCAG2ICT Guidance",
+      "url": "https://github.com/w3c/wcag2ict/issues/892",
+      "user": "pday1",
+      "labels": [
+        "Please Review"
+      ],
+      "comments": 9,
+      "created_at": "2026-04-16T12:52:44Z",
+      "updated_at": "2026-11-18T14:17:02Z",
+      "body": "",
+      "group": "AGWG / WCAG"
+    },
+    {
+      "repo": "w3c/wcag2ict",
+      "number": 909,
+      "kind": "Issue",
+      "event": "closed",
+      "title": "AG WG Review: 2.2.6 Timeouts (Level AAA) WCAG2ICT Guidance",
+      "url": "https://github.com/w3c/wcag2ict/issues/909",
+      "user": "pday1",
+      "labels": [
+        "Please Review"
+      ],
+      "comments": 9,
+      "created_at": "2026-04-29T09:12:31Z",
+      "updated_at": "2026-11-16T10:49:18Z",
+      "body": "",
+      "group": "AGWG / WCAG"
+    },
+    {
+      "repo": "w3c/wcag2ict",
+      "number": 903,
+      "kind": "Issue",
+      "event": "closed",
+      "title": "AG WG Review: 1.3.6 Identify Purpose (Level AAA) WCAG2ICT Guidance",
+      "url": "https://github.com/w3c/wcag2ict/issues/903",
+      "user": "pday1",
+      "labels": [
+        "Please Review"
+      ],
+      "comments": 8,
+      "created_at": "2026-04-17T07:16:36Z",
+      "updated_at": "2026-11-18T14:15:13Z",
+      "body": "",
+      "group": "AGWG / WCAG"
+    },
+    {
+      "repo": "w3c/wcag2ict",
+      "number": 1000,
+      "kind": "Issue",
+      "event": "closed",
+      "title": "AG WG Review: 3.1.6 Pronunciation (Level AAA) WCAG2ICT Guidance",
+      "url": "https://github.com/w3c/wcag2ict/issues/1000",
+      "user": "maryjom",
+      "labels": [
+        "Editorial",
+        "Please Review"
+      ],
+      "comments": 8,
+      "created_at": "2026-09-18T14:35:31Z",
+      "updated_at": "2026-11-18T14:08:12Z",
+      "body": "",
+      "group": "AGWG / WCAG"
+    },
+    {
+      "repo": "w3c/wcag2ict",
+      "number": 944,
+      "kind": "Issue",
+      "event": "closed",
+      "title": "AG WG Review: 3.1.5 Reading Level (Level AAA) WCAG2ICT Guidance",
+      "url": "https://github.com/w3c/wcag2ict/issues/944",
+      "user": "pday1",
+      "labels": [
+        "Please Review"
+      ],
+      "comments": 8,
+      "created_at": "2026-06-02T13:43:00Z",
+      "updated_at": "2026-11-16T10:49:27Z",
+      "body": "",
+      "group": "AGWG / WCAG"
+    },
+    {
+      "repo": "w3c/wcag2ict",
+      "number": 917,
+      "kind": "Issue",
+      "event": "closed",
+      "title": "AG WG Review: 2.4.10 Section Headings (Level AAA) WCAG2ICT Guidance",
+      "url": "https://github.com/w3c/wcag2ict/issues/917",
+      "user": "pday1",
+      "labels": [
+        "Please Review"
+      ],
+      "comments": 8,
+      "created_at": "2026-05-04T13:46:12Z",
+      "updated_at": "2026-11-16T10:49:04Z",
+      "body": "",
+      "group": "AGWG / WCAG"
+    },
+    {
+      "repo": "w3c/wcag2ict",
+      "number": 896,
+      "kind": "Issue",
+      "event": "closed",
+      "title": "AG WG Review: 2.1.3 Keyboard (No Exception) (Level AAA) WCAG2ICT Guidance",
+      "url": "https://github.com/w3c/wcag2ict/issues/896",
+      "user": "pday1",
+      "labels": [
+        "Please Review"
+      ],
+      "comments": 7,
+      "created_at": "2026-04-16T15:35:37Z",
+      "updated_at": "2026-11-18T14:16:13Z",
+      "body": "",
+      "group": "AGWG / WCAG"
+    },
+    {
+      "repo": "w3c/wcag2ict",
+      "number": 894,
+      "kind": "Issue",
+      "event": "closed",
+      "title": "AG WG Review: 1.4.8 Visual Presentation (Level AAA) WCAG2ICT Guidance",
+      "url": "https://github.com/w3c/wcag2ict/issues/894",
+      "user": "pday1",
+      "labels": [
+        "Editorial",
+        "Please Review"
+      ],
+      "comments": 6,
+      "created_at": "2026-04-16T13:03:35Z",
+      "updated_at": "2026-11-18T14:16:39Z",
+      "body": "",
+      "group": "AGWG / WCAG"
+    },
+    {
+      "repo": "w3c/wcag2ict",
+      "number": 995,
+      "kind": "Issue",
+      "event": "closed",
+      "title": "AG WG Review: SC problematic for closed functionality, new content for level AAA - WCAG2ICT guidance",
+      "url": "https://github.com/w3c/wcag2ict/issues/995",
+      "user": "pday1",
+      "labels": [
+        "Editorial",
+        "Please Review"
+      ],
+      "comments": 6,
+      "created_at": "2026-09-16T08:51:23Z",
+      "updated_at": "2026-11-18T11:30:49Z",
+      "body": "",
+      "group": "AGWG / WCAG"
+    },
+    {
+      "repo": "w3c/wcag2ict",
+      "number": 978,
+      "kind": "Issue",
+      "event": "closed",
+      "title": "AG WG Review: 2.4.13 Focus Appearance (Level AAA) WCAG2ICT Guidance",
+      "url": "https://github.com/w3c/wcag2ict/issues/978",
+      "user": "pday1",
+      "labels": [
+        "Please Review"
+      ],
+      "comments": 6,
+      "created_at": "2026-08-04T07:52:15Z",
+      "updated_at": "2026-11-18T11:30:29Z",
+      "body": "",
+      "group": "AGWG / WCAG"
+    },
+    {
+      "repo": "w3c/wcag2ict",
+      "number": 953,
+      "kind": "Issue",
+      "event": "closed",
+      "title": "AG WG Review: 3.3.5 Help (Level AAA) WCAG2ICT Guidance",
+      "url": "https://github.com/w3c/wcag2ict/issues/953",
+      "user": "pday1",
+      "labels": [
+        "Please Review"
+      ],
+      "comments": 6,
+      "created_at": "2026-06-17T08:07:51Z",
+      "updated_at": "2026-11-16T10:50:45Z",
+      "body": "",
+      "group": "AGWG / WCAG"
+    },
+    {
+      "repo": "w3c/wcag2ict",
+      "number": 912,
+      "kind": "Issue",
+      "event": "closed",
+      "title": "AG WG Review: WCAG2ICT adding level AAA success criteria",
+      "url": "https://github.com/w3c/wcag2ict/issues/912",
+      "user": "pday1",
+      "labels": [
+        "Please Review"
+      ],
+      "comments": 5,
+      "created_at": "2026-04-30T10:49:59Z",
+      "updated_at": "2026-11-16T10:52:48Z",
+      "body": "",
+      "group": "AGWG / WCAG"
+    },
+    {
+      "repo": "w3c/wcag2ict",
+      "number": 889,
+      "kind": "Issue",
+      "event": "closed",
+      "title": "AG WG Review: 1.2.7 Extended Audio Description (Prerecorded) (Level AAA) WCAG2ICT Guidance",
+      "url": "https://github.com/w3c/wcag2ict/issues/889",
+      "user": "pday1",
+      "labels": [
+        "Please Review"
+      ],
+      "comments": 4,
+      "created_at": "2026-04-16T12:29:04Z",
+      "updated_at": "2026-11-18T14:17:36Z",
+      "body": "",
+      "group": "AGWG / WCAG"
+    },
+    {
+      "repo": "w3c/wcag2ict",
+      "number": 899,
+      "kind": "Issue",
+      "event": "closed",
+      "title": "AG WG Review: 2.2.5 Re-authenticating (Level AAA) WCAG2ICT Guidance",
+      "url": "https://github.com/w3c/wcag2ict/issues/899",
+      "user": "pday1",
+      "labels": [
+        "Please Review"
+      ],
+      "comments": 4,
+      "created_at": "2026-04-16T15:45:30Z",
+      "updated_at": "2026-11-18T14:15:37Z",
+      "body": "",
+      "group": "AGWG / WCAG"
+    },
+    {
+      "repo": "w3c/wcag2ict",
+      "number": 915,
+      "kind": "Issue",
+      "event": "closed",
+      "title": "AG WG Review: 2.4.8 Location (Level AAA) WCAG2ICT Guidance",
+      "url": "https://github.com/w3c/wcag2ict/issues/915",
+      "user": "pday1",
+      "labels": [
+        "Editorial",
+        "Please Review"
+      ],
+      "comments": 4,
+      "created_at": "2026-05-04T13:41:04Z",
+      "updated_at": "2026-11-18T14:14:32Z",
+      "body": "",
+      "group": "AGWG / WCAG"
+    },
+    {
+      "repo": "w3c/wcag2ict",
+      "number": 927,
+      "kind": "Issue",
+      "event": "closed",
+      "title": "AG WG Review: 2.4.12 Focus Not Obscured (Enhanced) (Level AAA) WCAG2ICT Guidance",
+      "url": "https://github.com/w3c/wcag2ict/issues/927",
+      "user": "pday1",
+      "labels": [
+        "Editorial",
+        "Please Review"
+      ],
+      "comments": 4,
+      "created_at": "2026-05-20T13:26:50Z",
+      "updated_at": "2026-11-18T14:13:57Z",
+      "body": "",
+      "group": "AGWG / WCAG"
+    },
+    {
+      "repo": "w3c/wcag2ict",
+      "number": 929,
+      "kind": "Issue",
+      "event": "closed",
+      "title": "AG WG Review: 3.3.6 Error Prevention (All) (Level AAA) WCAG2ICT Guidance",
+      "url": "https://github.com/w3c/wcag2ict/issues/929",
+      "user": "pday1",
+      "labels": [
+        "Editorial",
+        "Please Review"
+      ],
+      "comments": 4,
+      "created_at": "2026-05-20T13:33:47Z",
+      "updated_at": "2026-11-18T14:13:30Z",
+      "body": "",
+      "group": "AGWG / WCAG"
+    },
+    {
+      "repo": "w3c/wcag2ict",
+      "number": 951,
+      "kind": "Issue",
+      "event": "closed",
+      "title": "AG WG Review: 2.5.5 Target Size (Enhanced) (Level AAA) WCAG2ICT Guidance",
+      "url": "https://github.com/w3c/wcag2ict/issues/951",
+      "user": "pday1",
+      "labels": [
+        "Editorial",
+        "Please Review"
+      ],
+      "comments": 4,
+      "created_at": "2026-06-17T08:02:23Z",
+      "updated_at": "2026-11-18T14:13:04Z",
+      "body": "",
+      "group": "AGWG / WCAG"
+    },
+    {
+      "repo": "w3c/wcag2ict",
+      "number": 989,
+      "kind": "Issue",
+      "event": "closed",
+      "title": "Comments on Level AAA success criteria: Introductory content contains an editor's note rather than a regular note",
+      "url": "https://github.com/w3c/wcag2ict/issues/989",
+      "user": "maryjom",
+      "labels": [],
+      "comments": 4,
+      "created_at": "2026-09-10T19:18:11Z",
+      "updated_at": "2026-11-18T14:10:24Z",
+      "body": "",
+      "group": "AGWG / WCAG"
+    },
+    {
+      "repo": "w3c/wcag2ict",
+      "number": 993,
+      "kind": "Issue",
+      "event": "closed",
+      "title": "Interpretation of web terminology in an non-web context: 2nd paragraph after Note 2 is not correct for the new EN 301 549 version",
+      "url": "https://github.com/w3c/wcag2ict/issues/993",
+      "user": "maryjom",
+      "labels": [],
+      "comments": 3,
+      "created_at": "2026-09-14T13:38:47Z",
+      "updated_at": "2026-11-18T14:10:59Z",
+      "body": "",
+      "group": "AGWG / WCAG"
+    },
+    {
+      "repo": "w3c/wcag2ict",
+      "number": 988,
+      "kind": "Issue",
+      "event": "closed",
+      "title": "Recommend adding a \"Comparison with the December 2025 Note\" section",
+      "url": "https://github.com/w3c/wcag2ict/issues/988",
+      "user": "maryjom",
+      "labels": [],
+      "comments": 3,
+      "created_at": "2026-09-10T18:57:29Z",
+      "updated_at": "2026-11-18T11:30:16Z",
+      "body": "",
+      "group": "AGWG / WCAG"
+    },
+    {
+      "repo": "w3c/wcag2ict",
+      "number": 1003,
+      "kind": "Issue",
+      "event": "closed",
+      "title": "1.2.6 Sign Language (Prerecorded): the comment should acknowledge Deaf signers",
+      "url": "https://github.com/w3c/wcag2ict/issues/1003",
+      "user": "mitchellevan",
+      "labels": [],
+      "comments": 3,
+      "created_at": "2026-10-06T19:59:30Z",
+      "updated_at": "2026-11-16T10:50:52Z",
+      "body": "",
+      "group": "AGWG / WCAG"
+    },
+    {
+      "repo": "w3c/wcag2ict",
+      "number": 890,
+      "kind": "Issue",
+      "event": "closed",
+      "title": "AG WG Review: 1.2.8 Media Alternative (Prerecorded) (Level AAA) WCAG2ICT Guidance",
+      "url": "https://github.com/w3c/wcag2ict/issues/890",
+      "user": "pday1",
+      "labels": [
+        "Editorial",
+        "Please Review"
+      ],
+      "comments": 2,
+      "created_at": "2026-04-16T12:39:11Z",
+      "updated_at": "2026-11-18T14:16:50Z",
+      "body": "",
+      "group": "AGWG / WCAG"
+    },
+    {
+      "repo": "w3c/wcag2ict",
+      "number": 990,
+      "kind": "Issue",
+      "event": "closed",
+      "title": "1.2.6 Sign Language (Prerecorded) - Suggest a few edits to Note 1",
+      "url": "https://github.com/w3c/wcag2ict/issues/990",
+      "user": "maryjom",
+      "labels": [],
+      "comments": 2,
+      "created_at": "2026-09-10T19:39:20Z",
+      "updated_at": "2026-11-18T11:29:51Z",
+      "body": "",
+      "group": "AGWG / WCAG"
+    },
+    {
+      "repo": "w3c/wcag2ict",
+      "number": 930,
+      "kind": "Issue",
+      "event": "closed",
+      "title": "AG WG Review: 3.3.9 Accessible Authentication (Enhanced) (Level AAA) WCAG2ICT Guidance",
+      "url": "https://github.com/w3c/wcag2ict/issues/930",
+      "user": "pday1",
+      "labels": [
+        "Please Review"
+      ],
+      "comments": 2,
+      "created_at": "2026-05-20T13:37:59Z",
+      "updated_at": "2026-11-16T12:59:07Z",
+      "body": "",
+      "group": "AGWG / WCAG"
+    },
+    {
+      "repo": "w3c/wcag2ict",
+      "number": 943,
+      "kind": "Issue",
+      "event": "closed",
+      "title": "AG WG Review: 3.1.4 Abbreviations (Level AAA) WCAG2ICT Guidance",
+      "url": "https://github.com/w3c/wcag2ict/issues/943",
+      "user": "pday1",
+      "labels": [
+        "Please Review"
+      ],
+      "comments": 2,
+      "created_at": "2026-06-02T13:37:41Z",
+      "updated_at": "2026-11-16T10:54:05Z",
+      "body": "",
+      "group": "AGWG / WCAG"
+    },
+    {
+      "repo": "w3c/wcag2ict",
+      "number": 910,
+      "kind": "Issue",
+      "event": "closed",
+      "title": "AG WG Review: 2.3.2 Three Flashes (Level AAA) WCAG2ICT Guidance",
+      "url": "https://github.com/w3c/wcag2ict/issues/910",
+      "user": "pday1",
+      "labels": [
+        "Editorial",
+        "Please Review"
+      ],
+      "comments": 1,
+      "created_at": "2026-04-29T09:18:11Z",
+      "updated_at": "2026-11-18T14:14:52Z",
+      "body": "",
+      "group": "AGWG / WCAG"
+    },
+    {
+      "repo": "w3c/wcag2ict",
+      "number": 1001,
+      "kind": "Issue",
+      "event": "closed",
+      "title": "General editorial comments on the WCAG2ICT draft",
+      "url": "https://github.com/w3c/wcag2ict/issues/1001",
+      "user": "maryjom",
+      "labels": [
+        "Editorial"
+      ],
+      "comments": 1,
+      "created_at": "2026-09-18T21:54:19Z",
+      "updated_at": "2026-11-18T11:31:07Z",
+      "body": "",
+      "group": "AGWG / WCAG"
+    },
+    {
+      "repo": "w3c/wcag2ict",
+      "number": 1002,
+      "kind": "Issue",
+      "event": "closed",
+      "title": "Key Terms: Comments on changes to this section",
+      "url": "https://github.com/w3c/wcag2ict/issues/1002",
+      "user": "maryjom",
+      "labels": [
+        "Editorial"
+      ],
+      "comments": 1,
+      "created_at": "2026-09-24T20:51:00Z",
+      "updated_at": "2026-11-18T11:30:59Z",
+      "body": "",
+      "group": "AGWG / WCAG"
+    },
+    {
+      "repo": "w3c/wcag2ict",
+      "number": 1005,
+      "kind": "Issue",
+      "event": "closed",
+      "title": "non-web documents AND/OR non-web software",
+      "url": "https://github.com/w3c/wcag2ict/issues/1005",
+      "user": "GreggVan",
+      "labels": [],
+      "comments": 1,
+      "created_at": "2026-10-22T16:03:34Z",
+      "updated_at": "2026-11-16T13:44:17Z",
+      "body": "",
+      "group": "AGWG / WCAG"
+    },
+    {
+      "repo": "w3c/wcag2ict",
+      "number": 891,
+      "kind": "Issue",
+      "event": "closed",
+      "title": "AG WG Review: 1.2.9 Audio-only (Live) (Level AAA) WCAG2ICT Guidance",
+      "url": "https://github.com/w3c/wcag2ict/issues/891",
+      "user": "pday1",
+      "labels": [
+        "Please Review"
+      ],
+      "comments": 1,
+      "created_at": "2026-04-16T12:46:15Z",
+      "updated_at": "2026-11-16T10:53:03Z",
+      "body": "",
+      "group": "AGWG / WCAG"
+    },
+    {
+      "repo": "w3c/wcag2ict",
+      "number": 888,
+      "kind": "Issue",
+      "event": "closed",
+      "title": "AG WG Review: 1.2.6 Sign Language (Prerecorded) (Level AAA) WCAG2ICT Guidance",
+      "url": "https://github.com/w3c/wcag2ict/issues/888",
+      "user": "pday1",
+      "labels": [
+        "Please Review"
+      ],
+      "comments": 1,
+      "created_at": "2026-04-16T10:56:57Z",
+      "updated_at": "2026-11-16T10:52:56Z",
+      "body": "",
+      "group": "AGWG / WCAG"
+    },
+    {
+      "repo": "w3c/wcag2ict",
+      "number": 901,
+      "kind": "Issue",
+      "event": "closed",
+      "title": "AG WG Review: Brief overview at start of comments on level AAA section - WCAG2ICT guidance",
+      "url": "https://github.com/w3c/wcag2ict/issues/901",
+      "user": "pday1",
+      "labels": [
+        "Please Review"
+      ],
+      "comments": 1,
+      "created_at": "2026-04-16T16:09:40Z",
+      "updated_at": "2026-11-16T10:52:32Z",
+      "body": "",
+      "group": "AGWG / WCAG"
+    },
+    {
+      "repo": "w3c/wcag2ict",
+      "number": 1006,
+      "kind": "Issue",
+      "event": "closed",
+      "title": "AG WG Review - tidy up",
+      "url": "https://github.com/w3c/wcag2ict/issues/1006",
+      "user": "pday1",
+      "labels": [],
+      "comments": 1,
+      "created_at": "2026-11-03T08:22:05Z",
+      "updated_at": "2026-11-16T10:52:12Z",
+      "body": "",
+      "group": "AGWG / WCAG"
+    },
+    {
+      "repo": "w3c/wcag2ict",
+      "number": 574,
+      "kind": "Issue",
+      "event": "closed",
+      "title": "Add editor's notes for FPWD AAA publication",
+      "url": "https://github.com/w3c/wcag2ict/issues/574",
+      "user": "maryjom",
+      "labels": [
+        "Project task",
+        "AAA"
+      ],
+      "comments": 0,
+      "created_at": "2024-10-25T20:21:39Z",
+      "updated_at": "2026-11-18T14:44:19Z",
+      "body": "",
+      "group": "AGWG / WCAG"
+    },
+    {
+      "repo": "w3c/wcag2ict",
+      "number": 575,
+      "kind": "Issue",
+      "event": "closed",
+      "title": "Add/update editor's notes for publication adding AAA criteria",
+      "url": "https://github.com/w3c/wcag2ict/issues/575",
+      "user": "maryjom",
+      "labels": [
+        "Project task",
+        "AAA"
+      ],
+      "comments": 0,
+      "created_at": "2024-10-25T20:23:25Z",
+      "updated_at": "2026-11-16T13:55:28Z",
+      "body": "",
+      "group": "AGWG / WCAG"
+    },
+    {
+      "repo": "w3c/wcag2ict",
+      "number": 928,
+      "kind": "Issue",
+      "event": "closed",
+      "title": "AG WG Review: 3.2.5 Change on Request (Level AAA) WCAG2ICT Guidance",
+      "url": "https://github.com/w3c/wcag2ict/issues/928",
+      "user": "pday1",
+      "labels": [
+        "Please Review"
+      ],
+      "comments": 0,
+      "created_at": "2026-05-20T13:30:29Z",
+      "updated_at": "2026-11-16T10:54:09Z",
+      "body": "",
+      "group": "AGWG / WCAG"
+    },
+    {
+      "repo": "w3c/wcag2ict",
+      "number": 942,
+      "kind": "Issue",
+      "event": "closed",
+      "title": "AG WG Review: 3.1.3 Unusual Words (Level AAA)  WCAG2ICT Guidance",
+      "url": "https://github.com/w3c/wcag2ict/issues/942",
+      "user": "pday1",
+      "labels": [
+        "Please Review"
+      ],
+      "comments": 0,
+      "created_at": "2026-06-02T13:33:22Z",
+      "updated_at": "2026-11-16T10:53:55Z",
+      "body": "",
+      "group": "AGWG / WCAG"
+    },
+    {
+      "repo": "w3c/wcag2ict",
+      "number": 952,
+      "kind": "Issue",
+      "event": "closed",
+      "title": "AG WG Review: 2.5.6 Concurrent Input Mechanisms (Level AAA) WCAG2ICT Guidance",
+      "url": "https://github.com/w3c/wcag2ict/issues/952",
+      "user": "pday1",
+      "labels": [
+        "Please Review"
+      ],
+      "comments": 0,
+      "created_at": "2026-06-17T08:05:24Z",
+      "updated_at": "2026-11-16T10:53:51Z",
+      "body": "",
+      "group": "AGWG / WCAG"
+    },
+    {
+      "repo": "w3c/wcag2ict",
+      "number": 916,
+      "kind": "Issue",
+      "event": "closed",
+      "title": "AG WG Review: 2.4.9 Link Purpose (Link Only) (Level AAA) WCAG2ICT Guidance",
+      "url": "https://github.com/w3c/wcag2ict/issues/916",
+      "user": "pday1",
+      "labels": [
+        "Please Review"
+      ],
+      "comments": 0,
+      "created_at": "2026-05-04T13:44:05Z",
+      "updated_at": "2026-11-16T10:53:42Z",
+      "body": "",
+      "group": "AGWG / WCAG"
+    },
+    {
+      "repo": "w3c/wcag2ict",
+      "number": 911,
+      "kind": "Issue",
+      "event": "closed",
+      "title": "AG WG Review: 2.3.3 Animation from Interactions (Level AAA) WCAG2ICT Guidance",
+      "url": "https://github.com/w3c/wcag2ict/issues/911",
+      "user": "pday1",
+      "labels": [
+        "Please Review"
+      ],
+      "comments": 0,
+      "created_at": "2026-04-29T09:20:58Z",
+      "updated_at": "2026-11-16T10:53:37Z",
+      "body": "",
+      "group": "AGWG / WCAG"
+    },
+    {
+      "repo": "w3c/wcag2ict",
+      "number": 898,
+      "kind": "Issue",
+      "event": "closed",
+      "title": "AG WG Review: 2.2.4 Interruptions (Level AAA) WCAG2ICT Guidance",
+      "url": "https://github.com/w3c/wcag2ict/issues/898",
+      "user": "pday1",
+      "labels": [
+        "Please Review"
+      ],
+      "comments": 0,
+      "created_at": "2026-04-16T15:42:42Z",
+      "updated_at": "2026-11-16T10:53:28Z",
+      "body": "",
+      "group": "AGWG / WCAG"
+    },
+    {
+      "repo": "w3c/wcag2ict",
+      "number": 897,
+      "kind": "Issue",
+      "event": "closed",
+      "title": "AG WG Review: 2.2.3 No Timing (Level AAA) WCAG2ICT Guidance",
+      "url": "https://github.com/w3c/wcag2ict/issues/897",
+      "user": "pday1",
+      "labels": [
+        "Please Review"
+      ],
+      "comments": 0,
+      "created_at": "2026-04-16T15:38:42Z",
+      "updated_at": "2026-11-16T10:53:23Z",
+      "body": "",
+      "group": "AGWG / WCAG"
+    },
+    {
+      "repo": "w3c/wcag2ict",
+      "number": 895,
+      "kind": "Issue",
+      "event": "closed",
+      "title": "AG WG Review: 1.4.9 Images of Text (No Exception) (Level AAA) WCAG2ICT Guidance",
+      "url": "https://github.com/w3c/wcag2ict/issues/895",
+      "user": "pday1",
+      "labels": [
+        "Please Review"
+      ],
+      "comments": 0,
+      "created_at": "2026-04-16T13:21:35Z",
+      "updated_at": "2026-11-16T10:53:13Z",
+      "body": "",
+      "group": "AGWG / WCAG"
+    },
+    {
+      "repo": "w3c/wcag2ict",
+      "number": 893,
+      "kind": "Issue",
+      "event": "closed",
+      "title": "AG WG Review: 1.4.7 Low or No Background Audio (Level AAA) WCAG2ICT Guidance",
+      "url": "https://github.com/w3c/wcag2ict/issues/893",
+      "user": "pday1",
+      "labels": [
+        "Please Review"
+      ],
+      "comments": 0,
+      "created_at": "2026-04-16T13:00:26Z",
+      "updated_at": "2026-11-16T10:53:08Z",
+      "body": "",
+      "group": "AGWG / WCAG"
+    },
+    {
+      "repo": "act-rules/act-rules.github.io",
+      "number": 2472,
+      "kind": "Issue",
+      "event": "updated",
+      "title": "WCAG Understanding docs, \"Test Rules\" section, \"Test Rules are Partial Checks\"",
+      "url": "https://github.com/act-rules/act-rules.github.io/issues/2472",
+      "user": "dan-tripp-siteimprove",
+      "labels": [
+        "Agenda item"
+      ],
+      "comments": 4,
+      "created_at": "2026-10-30T15:12:40Z",
+      "updated_at": "2026-11-19T00:23:07Z",
+      "body": "",
+      "group": "AGWG / WCAG"
+    },
+    {
+      "repo": "act-rules/act-rules.github.io",
+      "number": 2466,
+      "kind": "PR",
+      "event": "updated",
+      "title": "Update role-required-states-and-properties per ARIA 1.3",
+      "url": "https://github.com/act-rules/act-rules.github.io/pull/2466",
+      "user": "shunguoy",
+      "labels": [
+        "Rule",
+        "WAI-ARIA 1.3"
+      ],
+      "comments": 3,
+      "created_at": "2026-10-21T17:25:42Z",
+      "updated_at": "2026-11-20T03:25:32Z",
+      "body": "",
+      "group": "AGWG / WCAG"
+    },
+    {
+      "repo": "act-rules/act-rules.github.io",
+      "number": 2445,
+      "kind": "PR",
+      "event": "updated",
+      "title": "Create content-present-reflow-sc9kkf",
+      "url": "https://github.com/act-rules/act-rules.github.io/pull/2445",
+      "user": "WilcoFiers",
+      "labels": [
+        "Rule"
+      ],
+      "comments": 3,
+      "created_at": "2026-08-31T10:14:08Z",
+      "updated_at": "2026-11-19T10:55:27Z",
+      "body": "",
+      "group": "AGWG / WCAG"
+    },
+    {
+      "repo": "act-rules/act-rules.github.io",
+      "number": 2450,
+      "kind": "PR",
+      "event": "updated",
+      "title": "[rule]update to Aria 1.3: ARIA allowed accessibility child roles",
+      "url": "https://github.com/act-rules/act-rules.github.io/pull/2450",
+      "user": "shunguoy",
+      "labels": [
+        "WAI-ARIA 1.3"
+      ],
+      "comments": 3,
+      "created_at": "2026-09-03T00:38:33Z",
+      "updated_at": "2026-11-18T23:01:08Z",
+      "body": "",
+      "group": "AGWG / WCAG"
+    },
+    {
+      "repo": "act-rules/act-rules.github.io",
+      "number": 2455,
+      "kind": "PR",
+      "event": "updated",
+      "title": "Update rule ff89c9 (AKA the \"context role rule\" AKA the \"parent role rule\") to ARIA 1.3 ",
+      "url": "https://github.com/act-rules/act-rules.github.io/pull/2455",
+      "user": "dan-tripp-siteimprove",
+      "labels": [
+        "WAI-ARIA 1.3"
+      ],
+      "comments": 2,
+      "created_at": "2026-09-30T18:13:57Z",
+      "updated_at": "2026-11-19T00:03:35Z",
+      "body": "",
+      "group": "AGWG / WCAG"
+    },
+    {
+      "repo": "w3c/aria",
+      "number": 2986,
+      "kind": "PR",
+      "event": "merged",
+      "title": "editorial: removes img related content from role=none definition",
+      "url": "https://github.com/w3c/aria/pull/2986",
+      "user": "pkra",
+      "labels": [
+        "editorial",
+        "spec:aria"
+      ],
+      "comments": 2,
+      "created_at": "2026-11-13T12:10:10Z",
+      "updated_at": "2026-11-17T07:24:24Z",
+      "body": "🚀 **Netlify Preview**: 🔄 **this PR updates the following specs**: - [ARIA preview](https://deploy-preview-2986--wai-aria.netlify.app/index.html) &mdash; [ARIA diff](https://services.w3.org/htmldiff?doc1=https%3A%2F%2Fw3c.github.io%2Faria%2F&doc2=https%3A%2F%2Fdeploy-preview-2986--wai-aria.netlify.app%2Findex.html) Replaces #2983 and resolves #2982 - Removes text about images in HTML which seems be…",
+      "group": "ARIA WG"
+    },
+    {
+      "repo": "w3c/aria",
+      "number": 2979,
+      "kind": "PR",
+      "event": "merged",
+      "title": "editorial: Correct the aria-activedescendant value type in the correspondence table",
+      "url": "https://github.com/w3c/aria/pull/2979",
+      "user": "JinDX",
+      "labels": [
+        "editorial",
+        "spec:aria"
+      ],
+      "comments": 2,
+      "created_at": "2026-11-08T01:58:41Z",
+      "updated_at": "2026-11-16T16:40:59Z",
+      "body": "Change the `aria-activedescendant` row in the ARIA Attribute Correspondence table to `ID reference` to match the property's definition.",
+      "group": "ARIA WG"
+    },
+    {
+      "repo": "w3c/aria",
+      "number": 2974,
+      "kind": "PR",
+      "event": "merged",
+      "title": "editorial: Describe the content change in the aria-errormessage example",
+      "url": "https://github.com/w3c/aria/pull/2974",
+      "user": "JinDX",
+      "labels": [
+        "editorial",
+        "spec:aria"
+      ],
+      "comments": 2,
+      "created_at": "2026-11-08T01:51:43Z",
+      "updated_at": "2026-11-16T16:33:56Z",
+      "body": "Update the `aria-errormessage` example introduction to describe the text added to the alert.",
+      "group": "ARIA WG"
+    },
+    {
+      "repo": "w3c/aria",
+      "number": 2977,
+      "kind": "PR",
+      "event": "merged",
+      "title": "editorial: Correct the aria-busy removal comment in the IDL example",
+      "url": "https://github.com/w3c/aria/pull/2977",
+      "user": "JinDX",
+      "labels": [
+        "editorial",
+        "spec:aria"
+      ],
+      "comments": 2,
+      "created_at": "2026-11-08T01:55:21Z",
+      "updated_at": "2026-11-16T16:30:06Z",
+      "body": "Correct the example comment to say that removing `aria-busy` makes `el.ariaBusy` return `null`.",
+      "group": "ARIA WG"
+    },
+    {
+      "repo": "w3c/aria",
+      "number": 2978,
+      "kind": "PR",
+      "event": "merged",
+      "title": "editorial: Fix the closing tag in the braille role description example",
+      "url": "https://github.com/w3c/aria/pull/2978",
+      "user": "JinDX",
+      "labels": [
+        "spec:aria"
+      ],
+      "comments": 2,
+      "created_at": "2026-11-08T01:57:25Z",
+      "updated_at": "2026-11-16T16:03:40Z",
+      "body": "Replace `</div>` with `</article>` to match the opening tag in the second `aria-brailleroledescription` example.",
+      "group": "ARIA WG"
+    },
+    {
+      "repo": "w3c/aria",
+      "number": 2990,
+      "kind": "PR",
+      "event": "opened",
+      "title": "clarification: role none prohibits global ARIA attributes",
+      "url": "https://github.com/w3c/aria/pull/2990",
+      "user": "pkra",
+      "labels": [
+        "clarification",
+        "spec:aria"
+      ],
+      "comments": 3,
+      "created_at": "2026-11-20T15:40:16Z",
+      "updated_at": "2026-11-22T11:36:03Z",
+      "body": "🚀 **Netlify Preview**: 🔄 **this PR updates the following specs**: - [ARIA preview](https://deploy-preview-2990--wai-aria.netlify.app/index.html) &mdash; [ARIA diff](https://services.w3.org/htmldiff?doc1=https%3A%2F%2Fw3c.github.io%2Faria%2F&doc2=https%3A%2F%2Fdeploy-preview-2990--wai-aria.netlify.app%2Findex.html) - /index.html - clear list of prohibited ARIA attributes (cf. below) - add comment t…",
+      "group": "ARIA WG"
+    },
+    {
+      "repo": "w3c/aria",
+      "number": 2988,
+      "kind": "PR",
+      "event": "opened",
+      "title": "Editorial: HTML-AAM: fill 'Use WAI-ARIA mapping' cells from Core AAM",
+      "url": "https://github.com/w3c/aria/pull/2988",
+      "user": "jnurthen",
+      "labels": [
+        "spec:html-aam"
+      ],
+      "comments": 2,
+      "created_at": "2026-11-19T20:52:45Z",
+      "updated_at": "2026-11-20T21:37:54Z",
+      "body": "🚀 **Netlify Preview**: 🔄 **this PR updates the following specs**: - [ARIA preview](https://deploy-preview-2988--wai-aria.netlify.app/index.html) &mdash; [ARIA diff](https://services.w3.org/htmldiff?doc1=https%3A%2F%2Fw3c.github.io%2Faria%2F&doc2=https%3A%2F%2Fdeploy-preview-2988--wai-aria.netlify.app%2Findex.html) - [html-aam preview](https://deploy-preview-2988--wai-aria.netlify.app/html-aam/inde…",
+      "group": "ARIA WG"
+    },
+    {
+      "repo": "w3c/aria",
+      "number": 2989,
+      "kind": "Issue",
+      "event": "opened",
+      "title": "Consider revising allowed accessibility children of role=\"menu\"",
+      "url": "https://github.com/w3c/aria/issues/2989",
+      "user": "HadleyLuker",
+      "labels": [],
+      "comments": 0,
+      "created_at": "2026-11-20T02:00:11Z",
+      "updated_at": "2026-11-20T02:00:11Z",
+      "body": "# Describe your concern The current allowed accessibility child roles for `role=\"menu\"` make it awkward to provide a visible name for a group of menu items. I'm not sure if that was intentional. I think either of these implementations would be reasonable: ``` <div role=\"menu\"> <div role=\"group\" aria-labelledby=\"example-group-name-id\"> <div id=\"example-group-name-id\">Lorem</div> <div role=\"menuitem…",
+      "group": "ARIA WG"
+    },
+    {
+      "repo": "w3c/aria",
+      "number": 2987,
+      "kind": "Issue",
+      "event": "opened",
+      "title": "Clarify allowed accessibility children of group within listbox",
+      "url": "https://github.com/w3c/aria/issues/2987",
+      "user": "giacomo-petri",
+      "labels": [],
+      "comments": 0,
+      "created_at": "2026-11-19T09:24:34Z",
+      "updated_at": "2026-11-19T09:24:34Z",
+      "body": "According to [this comment](https://github.com/w3c/aria/pull/2929#issuecomment-7003262609) there seems to be some ambiguity about how the group role is intended to be used in the context of a listbox. If you interpret it as \"group with allowed accessibility child options\", then the [WAI-ARIA APG grouped listbox example](https://www.w3.org/WAI/ARIA/apg/patterns/listbox/examples/listbox-grouped/) wo…",
+      "group": "ARIA WG"
+    },
+    {
+      "repo": "w3c/aria",
+      "number": 2929,
+      "kind": "PR",
+      "event": "closed",
+      "title": "clarification: text nodes and allowed accessibility child roles",
+      "url": "https://github.com/w3c/aria/pull/2929",
+      "user": "pkra",
+      "labels": [
+        "Agenda",
+        "clarification",
+        "spec:aria",
+        "needs ACT review"
+      ],
+      "comments": 16,
+      "created_at": "2026-10-08T16:24:21Z",
+      "updated_at": "2026-11-20T07:42:47Z",
+      "body": "",
+      "group": "ARIA WG"
+    },
+    {
+      "repo": "w3c/aria",
+      "number": 2217,
+      "kind": "PR",
+      "event": "closed",
+      "title": "[html-aam PR 510] switch attribute for checkbox inputs",
+      "url": "https://github.com/w3c/aria/pull/2217",
+      "user": "pkra",
+      "labels": [
+        "do not merge",
+        "spec:html-aam"
+      ],
+      "comments": 11,
+      "created_at": "2024-05-23T16:44:43Z",
+      "updated_at": "2026-11-18T19:54:52Z",
+      "body": "",
+      "group": "ARIA WG"
+    },
+    {
+      "repo": "w3c/aria",
+      "number": 2983,
+      "kind": "PR",
+      "event": "closed",
+      "title": "Editorial: Remove redundant \"and\" and clarify the role=\"none\" example for images",
+      "url": "https://github.com/w3c/aria/pull/2983",
+      "user": "giacomo-petri",
+      "labels": [
+        "editorial",
+        "spec:aria"
+      ],
+      "comments": 4,
+      "created_at": "2026-11-12T08:16:29Z",
+      "updated_at": "2026-11-16T07:50:09Z",
+      "body": "",
+      "group": "ARIA WG"
+    },
+    {
+      "repo": "w3c/aria",
+      "number": 2969,
+      "kind": "Issue",
+      "event": "closed",
+      "title": "Refine language on presentational role conflict resolution",
+      "url": "https://github.com/w3c/aria/issues/2969",
+      "user": "pkra",
+      "labels": [
+        "editorial"
+      ],
+      "comments": 1,
+      "created_at": "2026-11-06T09:09:28Z",
+      "updated_at": "2026-11-22T15:56:20Z",
+      "body": "",
+      "group": "ARIA WG"
+    },
+    {
+      "repo": "w3c/aria",
+      "number": 2982,
+      "kind": "Issue",
+      "event": "closed",
+      "title": "Editorial: Remove redundant \"and\" in role=\"none\" example for images",
+      "url": "https://github.com/w3c/aria/issues/2982",
+      "user": "giacomo-petri",
+      "labels": [
+        "editorial"
+      ],
+      "comments": 0,
+      "created_at": "2026-11-12T08:16:07Z",
+      "updated_at": "2026-11-17T07:24:21Z",
+      "body": "",
+      "group": "ARIA WG"
+    },
+    {
+      "repo": "w3c/aria",
+      "number": 1805,
+      "kind": "PR",
+      "event": "updated",
+      "title": "feat: aria-actions addition to the ARIA spec",
+      "url": "https://github.com/w3c/aria/pull/1805",
+      "user": "smhigley",
+      "labels": [
+        "ARIA 1.3",
+        "Agenda",
+        "waiting for implementations",
+        "spec:core-aam",
+        "spec:aria"
+      ],
+      "comments": 44,
+      "created_at": "2022-09-16T22:30:26Z",
+      "updated_at": "2026-11-17T10:49:29Z",
+      "body": "",
+      "group": "ARIA WG"
+    },
+    {
+      "repo": "w3c/aria",
+      "number": 2237,
+      "kind": "PR",
+      "event": "updated",
+      "title": "Presentational Roles Conflict Resolution - global WAI-ARIA states or properties on inherited presentational roles",
+      "url": "https://github.com/w3c/aria/pull/2237",
+      "user": "giacomo-petri",
+      "labels": [
+        "Agenda",
+        "User Agent Tests",
+        "spec:aria"
+      ],
+      "comments": 23,
+      "created_at": "2024-06-07T07:41:53Z",
+      "updated_at": "2026-11-18T08:06:33Z",
+      "body": "",
+      "group": "ARIA WG"
+    },
+    {
+      "repo": "w3c/aria",
+      "number": 2863,
+      "kind": "PR",
+      "event": "updated",
+      "title": "Update a:not([href]) to map to link role",
+      "url": "https://github.com/w3c/aria/pull/2863",
+      "user": "lolaodelola",
+      "labels": [
+        "Agenda",
+        "spec:html-aam"
+      ],
+      "comments": 20,
+      "created_at": "2026-08-04T14:23:40Z",
+      "updated_at": "2026-11-20T00:45:11Z",
+      "body": "",
+      "group": "ARIA WG"
+    },
+    {
+      "repo": "w3c/aria",
+      "number": 2483,
+      "kind": "PR",
+      "event": "updated",
+      "title": "Clarify Accessibility Parent-Child Relationships for menu, group, and menuitem",
+      "url": "https://github.com/w3c/aria/pull/2483",
+      "user": "giacomo-petri",
+      "labels": [
+        "Agenda",
+        "clarification",
+        "spec:aria"
+      ],
+      "comments": 17,
+      "created_at": "2025-03-21T14:55:02Z",
+      "updated_at": "2026-11-20T13:29:48Z",
+      "body": "",
+      "group": "ARIA WG"
+    },
+    {
+      "repo": "w3c/aria",
+      "number": 2210,
+      "kind": "PR",
+      "event": "updated",
+      "title": "[accname PR 183] Step \"Embedded Control\" includes controls with value that are directly referenced by labelledby or describedby",
+      "url": "https://github.com/w3c/aria/pull/2210",
+      "user": "pkra",
+      "labels": [
+        "needs-automated-test",
+        "spec:accname"
+      ],
+      "comments": 11,
+      "created_at": "2024-05-23T14:20:47Z",
+      "updated_at": "2026-11-18T20:09:03Z",
+      "body": "",
+      "group": "ARIA WG"
+    },
+    {
+      "repo": "w3c/aria",
+      "number": 2221,
+      "kind": "PR",
+      "event": "updated",
+      "title": "[html-aam PR 451] clarify img mappings",
+      "url": "https://github.com/w3c/aria/pull/2221",
+      "user": "pkra",
+      "labels": [
+        "spec:html-aam",
+        "needs-issues-on-browsers"
+      ],
+      "comments": 9,
+      "created_at": "2024-05-24T13:41:17Z",
+      "updated_at": "2026-11-18T19:59:43Z",
+      "body": "",
+      "group": "ARIA WG"
+    },
+    {
+      "repo": "w3c/aria",
+      "number": 2200,
+      "kind": "PR",
+      "event": "updated",
+      "title": "[core-aam PR 221]  Update: UIA mappings for elements that had control type text",
+      "url": "https://github.com/w3c/aria/pull/2200",
+      "user": "pkra",
+      "labels": [
+        "waiting for implementations",
+        "spec:core-aam"
+      ],
+      "comments": 9,
+      "created_at": "2024-05-22T20:56:23Z",
+      "updated_at": "2026-11-18T19:57:24Z",
+      "body": "",
+      "group": "ARIA WG"
+    },
+    {
+      "repo": "w3c/aria",
+      "number": 2423,
+      "kind": "Issue",
+      "event": "updated",
+      "title": "A generic element (with aria-live) intervening with the parent/descendant relationship.",
+      "url": "https://github.com/w3c/aria/issues/2423",
+      "user": "giacomo-petri",
+      "labels": [
+        "Agenda"
+      ],
+      "comments": 7,
+      "created_at": "2025-01-31T20:40:26Z",
+      "updated_at": "2026-11-19T16:44:02Z",
+      "body": "",
+      "group": "ARIA WG"
+    },
+    {
+      "repo": "w3c/aria",
+      "number": 2976,
+      "kind": "PR",
+      "event": "updated",
+      "title": "Include the minimum in aria-valuenow midpoint fallbacks",
+      "url": "https://github.com/w3c/aria/pull/2976",
+      "user": "JinDX",
+      "labels": [
+        "Agenda",
+        "spec:aria"
+      ],
+      "comments": 4,
+      "created_at": "2026-11-08T01:54:25Z",
+      "updated_at": "2026-11-16T16:24:38Z",
+      "body": "",
+      "group": "ARIA WG"
+    },
+    {
+      "repo": "w3c/aria",
+      "number": 2836,
+      "kind": "Issue",
+      "event": "updated",
+      "title": "Text nodes and Allowed Accessibility Child Roles",
+      "url": "https://github.com/w3c/aria/issues/2836",
+      "user": "giacomo-petri",
+      "labels": [
+        "needs champion!"
+      ],
+      "comments": 3,
+      "created_at": "2026-07-02T14:15:54Z",
+      "updated_at": "2026-11-20T08:43:48Z",
+      "body": "",
+      "group": "ARIA WG"
+    },
+    {
+      "repo": "w3c/aria",
+      "number": 2205,
+      "kind": "PR",
+      "event": "updated",
+      "title": "[core-aam PR 153] core-aam: aria-haspopup at button should not change role except for menu and true",
+      "url": "https://github.com/w3c/aria/pull/2205",
+      "user": "pkra",
+      "labels": [
+        "waiting for implementations",
+        "spec:core-aam",
+        "Has consensus"
+      ],
+      "comments": 3,
+      "created_at": "2024-05-23T11:50:47Z",
+      "updated_at": "2026-11-18T19:58:15Z",
+      "body": "",
+      "group": "ARIA WG"
+    },
+    {
+      "repo": "w3c/aria",
+      "number": 2938,
+      "kind": "Issue",
+      "event": "updated",
+      "title": "updating the language in Section 7 (Accessibility Tree) beyond DOM nodes",
+      "url": "https://github.com/w3c/aria/issues/2938",
+      "user": "pkra",
+      "labels": [],
+      "comments": 2,
+      "created_at": "2026-10-15T07:53:16Z",
+      "updated_at": "2026-11-19T18:22:33Z",
+      "body": "",
+      "group": "ARIA WG"
+    },
+    {
+      "repo": "w3c/aria",
+      "number": 2984,
+      "kind": "PR",
+      "event": "updated",
+      "title": "HTML-AAM: map target attribute to link-target object attribute for IA2 and ATK",
+      "url": "https://github.com/w3c/aria/pull/2984",
+      "user": "KateZhaoTR",
+      "labels": [
+        "Agenda",
+        "spec:html-aam"
+      ],
+      "comments": 2,
+      "created_at": "2026-11-12T17:49:22Z",
+      "updated_at": "2026-11-19T18:10:27Z",
+      "body": "",
+      "group": "ARIA WG"
+    },
+    {
+      "repo": "w3c/aria",
+      "number": 2203,
+      "kind": "PR",
+      "event": "updated",
+      "title": "[core-aam PR 117] Generic Role Section",
+      "url": "https://github.com/w3c/aria/pull/2203",
+      "user": "pkra",
+      "labels": [
+        "spec:core-aam"
+      ],
+      "comments": 2,
+      "created_at": "2024-05-22T21:22:15Z",
+      "updated_at": "2026-11-18T19:56:27Z",
+      "body": "",
+      "group": "ARIA WG"
+    },
+    {
+      "repo": "w3c/aria",
+      "number": 2966,
+      "kind": "Issue",
+      "event": "updated",
+      "title": "ACT review: Further clarify `generic` inclusion/exclusion in accessibility tree",
+      "url": "https://github.com/w3c/aria/issues/2966",
+      "user": "shunguoy",
+      "labels": [
+        "Agenda",
+        "needs ACT review"
+      ],
+      "comments": 2,
+      "created_at": "2026-11-05T15:50:09Z",
+      "updated_at": "2026-11-17T18:27:22Z",
+      "body": "",
+      "group": "ARIA WG"
+    },
+    {
+      "repo": "w3c/aria",
+      "number": 2975,
+      "kind": "PR",
+      "event": "updated",
+      "title": "Correct the completeness condition for implicit aria-setsize",
+      "url": "https://github.com/w3c/aria/pull/2975",
+      "user": "JinDX",
+      "labels": [
+        "Agenda",
+        "spec:aria"
+      ],
+      "comments": 2,
+      "created_at": "2026-11-08T01:52:33Z",
+      "updated_at": "2026-11-16T16:28:11Z",
+      "body": "",
+      "group": "ARIA WG"
+    },
+    {
+      "repo": "w3c/aria",
+      "number": 2973,
+      "kind": "PR",
+      "event": "updated",
+      "title": "Remove the live-region-only restriction from the aria-errormessage note",
+      "url": "https://github.com/w3c/aria/pull/2973",
+      "user": "JinDX",
+      "labels": [
+        "Agenda",
+        "spec:aria"
+      ],
+      "comments": 2,
+      "created_at": "2026-11-08T01:50:54Z",
+      "updated_at": "2026-11-16T16:21:23Z",
+      "body": "",
+      "group": "ARIA WG"
+    },
+    {
+      "repo": "w3c/aria",
+      "number": 2980,
+      "kind": "PR",
+      "event": "updated",
+      "title": "chore: Resolve ARIA and AccName links in Core AAM CRD builds",
+      "url": "https://github.com/w3c/aria/pull/2980",
+      "user": "JinDX",
+      "labels": [
+        "spec:core-aam"
+      ],
+      "comments": 2,
+      "created_at": "2026-11-09T05:18:27Z",
+      "updated_at": "2026-11-16T16:41:24Z",
+      "body": "",
+      "group": "ARIA WG"
+    },
+    {
+      "repo": "w3c/aria",
+      "number": 2985,
+      "kind": "Issue",
+      "event": "updated",
+      "title": "Consider marking role=link as a feature not generally meant for authors",
+      "url": "https://github.com/w3c/aria/issues/2985",
+      "user": "scottaohara",
+      "labels": [
+        "Agenda"
+      ],
+      "comments": 1,
+      "created_at": "2026-11-12T22:10:55Z",
+      "updated_at": "2026-11-17T18:26:20Z",
+      "body": "",
+      "group": "ARIA WG"
+    },
+    {
+      "repo": "w3c/aria-practices",
+      "number": 3490,
+      "kind": "PR",
+      "event": "opened",
+      "title": "Preview 3477 - Do Not Review or Merge",
+      "url": "https://github.com/w3c/aria-practices/pull/3490",
+      "user": "mcking65",
+      "labels": [],
+      "comments": 2,
+      "created_at": "2026-11-17T06:32:37Z",
+      "updated_at": "2026-11-18T14:31:48Z",
+      "body": "## Do not Review or Merge For security reasons, this repo currently cannot automatically generate previews of pull requests made from forks. This PR is a manual alternative that provides a Netlify Preview for #3477. Please provide all feedback on the PR in #3477. ## Editor Instructions for Updating the Preview If new commits are pushed to the contributor's fork, this preview has to be updated manu…",
+      "group": "ARIA WG"
+    },
+    {
+      "repo": "w3c/aria-practices",
+      "number": 3492,
+      "kind": "PR",
+      "event": "opened",
+      "title": "Table Example: Remove rowgroup wrappers from the table",
+      "url": "https://github.com/w3c/aria-practices/pull/3492",
+      "user": "jsabutis",
+      "labels": [],
+      "comments": 0,
+      "created_at": "2026-11-18T20:53:32Z",
+      "updated_at": "2026-11-18T20:53:32Z",
+      "body": "## What Removes the two `<div role=\"rowgroup\">` wrappers from the table example, as agreed in the [2025-02-25 APG meeting](https://www.w3.org/2025/02/25-aria-apg-minutes.html): they serve no purpose in the example and only add code that people copy. - `table.html`: the header row and the body rows are now direct children of the `table` element. The `rowgroup` row is removed from the Role, Property…",
+      "group": "ARIA WG"
+    },
+    {
+      "repo": "w3c/aria-practices",
+      "number": 3491,
+      "kind": "PR",
+      "event": "opened",
+      "title": "Explain aria-current in the navigation tree example",
+      "url": "https://github.com/w3c/aria-practices/pull/3491",
+      "user": "emmjaymedia",
+      "labels": [],
+      "comments": 0,
+      "created_at": "2026-11-18T10:55:59Z",
+      "updated_at": "2026-11-18T10:59:40Z",
+      "body": "Add a note to the Navigation Treeview Example explaining how `aria-current=\"page\"` identifies the displayed page and why the example omits `aria-selected`. Closes #3371",
+      "group": "ARIA WG"
+    },
+    {
+      "repo": "w3c/aria-practices",
+      "number": 3488,
+      "kind": "PR",
+      "event": "opened",
+      "title": "[Preview for PR 3477 - Do Not Review or Merge] Slider Examples: Move the thumb on pointer down when the rail is pressed",
+      "url": "https://github.com/w3c/aria-practices/pull/3488",
+      "user": "mcking65",
+      "labels": [],
+      "comments": 0,
+      "created_at": "2026-11-17T05:55:06Z",
+      "updated_at": "2026-11-17T05:55:47Z",
+      "body": "",
+      "group": "ARIA WG"
+    },
+    {
+      "repo": "w3c/aria-practices",
+      "number": 3489,
+      "kind": "PR",
+      "event": "closed",
+      "title": "Preview for Slider Examples: Move the thumb on pointer down when the rail is pressed",
+      "url": "https://github.com/w3c/aria-practices/pull/3489",
+      "user": "mcking65",
+      "labels": [],
+      "comments": 1,
+      "created_at": "2026-11-17T06:16:22Z",
+      "updated_at": "2026-11-17T06:24:30Z",
+      "body": "",
+      "group": "ARIA WG"
+    },
+    {
+      "repo": "w3c/aria-practices",
+      "number": 3487,
+      "kind": "PR",
+      "event": "closed",
+      "title": "[Preview for 3477 - Do Not Review or Merge] Slider Examples: Move the thumb on pointer down when the rail is pressed",
+      "url": "https://github.com/w3c/aria-practices/pull/3487",
+      "user": "mcking65",
+      "labels": [],
+      "comments": 1,
+      "created_at": "2026-11-16T23:21:02Z",
+      "updated_at": "2026-11-17T05:51:40Z",
+      "body": "",
+      "group": "ARIA WG"
+    },
+    {
+      "repo": "w3c/aria-practices",
+      "number": 3462,
+      "kind": "PR",
+      "event": "updated",
+      "title": "Update workflows",
+      "url": "https://github.com/w3c/aria-practices/pull/3462",
+      "user": "remibetin",
+      "labels": [],
+      "comments": 7,
+      "created_at": "2026-08-14T17:50:16Z",
+      "updated_at": "2026-11-18T16:07:41Z",
+      "body": "",
+      "group": "ARIA WG"
+    },
+    {
+      "repo": "w3c/aria-practices",
+      "number": 3353,
+      "kind": "Issue",
+      "event": "updated",
+      "title": "Select-Only Combobox example: list popup not operable with arrows when Voice Over is on (on Chrome)",
+      "url": "https://github.com/w3c/aria-practices/issues/3353",
+      "user": "claurennt",
+      "labels": [
+        "Feedback"
+      ],
+      "comments": 6,
+      "created_at": "2025-08-13T14:14:53Z",
+      "updated_at": "2026-11-18T17:02:13Z",
+      "body": "",
+      "group": "ARIA WG"
+    },
+    {
+      "repo": "w3c/aria-practices",
+      "number": 3371,
+      "kind": "Issue",
+      "event": "updated",
+      "title": "Navigation Tree View Sets State not in Tree View Pattern",
+      "url": "https://github.com/w3c/aria-practices/issues/3371",
+      "user": "jonahShaf",
+      "labels": [
+        "enhancement",
+        "editorial",
+        "good first issue"
+      ],
+      "comments": 3,
+      "created_at": "2025-10-03T20:08:03Z",
+      "updated_at": "2026-11-18T10:27:56Z",
+      "body": "",
+      "group": "ARIA WG"
+    },
+    {
+      "repo": "w3c/aria-practices",
+      "number": 3477,
+      "kind": "PR",
+      "event": "updated",
+      "title": "Slider Examples: Move the thumb on pointer down when the rail is pressed",
+      "url": "https://github.com/w3c/aria-practices/pull/3477",
+      "user": "Ritesh7202",
+      "labels": [],
+      "comments": 2,
+      "created_at": "2026-11-04T07:37:11Z",
+      "updated_at": "2026-11-17T19:23:38Z",
+      "body": "",
+      "group": "ARIA WG"
+    },
+    {
+      "repo": "w3c/html-aam",
+      "number": 620,
+      "kind": "Issue",
+      "event": "closed",
+      "title": "Add AXRoleDescription mapping for <output>",
+      "url": "https://github.com/w3c/html-aam/issues/620",
+      "user": "neet",
+      "labels": [
+        "Agenda"
+      ],
+      "comments": 11,
+      "created_at": "2026-10-17T17:09:35Z",
+      "updated_at": "2026-11-16T18:11:49Z",
+      "body": "",
+      "group": "ARIA WG"
+    },
+    {
+      "repo": "w3c/html-aam",
+      "number": 122,
+      "kind": "Issue",
+      "event": "updated",
+      "title": "'Use WAI-ARIA mapping' is not descriptive",
+      "url": "https://github.com/w3c/html-aam/issues/122",
+      "user": "asurkov",
+      "labels": [
+        "editorial",
+        "spec chore",
+        "Clarification"
+      ],
+      "comments": 10,
+      "created_at": "2018-02-09T16:21:45Z",
+      "updated_at": "2026-11-18T19:55:48Z",
+      "body": "",
+      "group": "ARIA WG"
+    },
+    {
+      "repo": "w3c/aria-at",
+      "number": 1422,
+      "kind": "Issue",
+      "event": "opened",
+      "title": "Resolving conflicting VoiceOver results: \"Request information about a disabled button\" (Disabled HTML Button Element, Test 3, V26.10.07)",
+      "url": "https://github.com/w3c-cg/aria-at/issues/1422",
+      "user": "mcking65",
+      "labels": [
+        "feedback",
+        "vo"
+      ],
+      "comments": 1,
+      "created_at": "2026-11-17T22:12:54Z",
+      "updated_at": "2026-11-18T10:32:00Z",
+      "body": "## Description of Behavior Amruth didn't get output whereas Joe observed expected output. Open question for @AmruthRaj-David: Are you sure your function keys were operating as functions keys? Please repeat the test, but before executing it, ensure the function keys are operating as function keys by pressing ctrl-opt-F8. If the VoiceOver utility does not open, check your keyboard settings: [Change …",
+      "group": "ARIA WG"
+    },
+    {
+      "repo": "w3c/aria-at",
+      "number": 1423,
+      "kind": "Issue",
+      "event": "opened",
+      "title": "The relative visual weights of percentage pills are misleading",
+      "url": "https://github.com/w3c-cg/aria-at/issues/1423",
+      "user": "mitchellevan",
+      "labels": [],
+      "comments": 0,
+      "created_at": "2026-11-18T16:38:02Z",
+      "updated_at": "2026-11-18T16:41:17Z",
+      "body": "### Currently The table of percentages has a usability issue. The table gives the false impression that column 4 (the rightmost one) has higher relative support levels than it actually does. This is because column 4 is wider than columns 2 and 3, and the percentage pills expand to fill the width of the column. https://aria-at.w3.org/reports, Firefox screenshot: <img width=\"1307\" height=\"152\" alt=\"…",
+      "group": "ARIA WG"
+    },
+    {
+      "repo": "w3c/a11y-request",
+      "number": 202,
+      "kind": "Issue",
+      "event": "opened",
+      "title": "Web Application Manifest 2026-11-18 > 2027-01-18",
+      "url": "https://github.com/w3c/a11y-request/issues/202",
+      "user": "siusin",
+      "labels": [
+        "LC",
+        "REVIEW REQUESTED",
+        "pending",
+        "s:appmanifest"
+      ],
+      "comments": 0,
+      "created_at": "2026-11-18T08:42:55Z",
+      "updated_at": "2026-11-18T08:43:04Z",
+      "body": "In the issue title above add the document name followed by the date of this request, then the date of your proposed deadline for comments. - name of spec to be reviewed: Web Application Manifest - shortname: appmanifest - URL of spec: https://www.w3.org/TR/2026/WD-appmanifest-20261118/ - What and when is your next expected transition? CR - What has changed since any previous review? - Please point…",
+      "group": "APA / 水平レビュー"
+    },
+    {
+      "repo": "w3c/a11y-request",
+      "number": 153,
+      "kind": "Issue",
+      "event": "closed",
+      "title": "rdf12-n-quads 2026-03-22 > 2026-04-24",
+      "url": "https://github.com/w3c/a11y-request/issues/153",
+      "user": "ktk",
+      "labels": [
+        "LC",
+        "REVIEW REQUESTED",
+        "s:rdf12-n-quads"
+      ],
+      "comments": 1,
+      "created_at": "2026-03-22T10:10:06Z",
+      "updated_at": "2026-11-18T14:56:39Z",
+      "body": "",
+      "group": "APA / 水平レビュー"
+    },
+    {
+      "repo": "w3c/a11y-request",
+      "number": 152,
+      "kind": "Issue",
+      "event": "closed",
+      "title": "rdf12-turtle 2026-03-22 > 2026-04-24",
+      "url": "https://github.com/w3c/a11y-request/issues/152",
+      "user": "ktk",
+      "labels": [
+        "LC",
+        "REVIEW REQUESTED",
+        "s:rdf12-turtle"
+      ],
+      "comments": 0,
+      "created_at": "2026-03-22T10:09:23Z",
+      "updated_at": "2026-11-18T14:55:51Z",
+      "body": "",
+      "group": "APA / 水平レビュー"
+    },
+    {
+      "repo": "w3c/a11y-request",
+      "number": 154,
+      "kind": "Issue",
+      "event": "updated",
+      "title": "rdf12-trig 2026-03-22 > 2026-04-24",
+      "url": "https://github.com/w3c/a11y-request/issues/154",
+      "user": "ktk",
+      "labels": [
+        "LC",
+        "REVIEW REQUESTED",
+        "s:rdf12-trig"
+      ],
+      "comments": 1,
+      "created_at": "2026-03-22T10:10:27Z",
+      "updated_at": "2026-11-18T14:57:05Z",
+      "body": "",
+      "group": "APA / 水平レビュー"
+    },
+    {
+      "repo": "w3c/adapt",
+      "number": 338,
+      "kind": "PR",
+      "event": "merged",
+      "title": "Refine agentic AI explainer and Proposed W3C Note for integration patterns",
+      "url": "https://github.com/w3c/adapt/pull/338",
+      "user": "abhina-kumar",
+      "labels": [],
+      "comments": 0,
+      "created_at": "2026-11-09T07:49:23Z",
+      "updated_at": "2026-11-17T15:27:24Z",
+      "body": "Refine agentic AI explainer and Proposed W3C Note for integration patterns",
+      "group": "APA / 水平レビュー"
+    },
+    {
+      "repo": "w3c/adapt",
+      "number": 340,
+      "kind": "Issue",
+      "event": "opened",
+      "title": "account-settings",
+      "url": "https://github.com/w3c/adapt/issues/340",
+      "user": "abhina-kumar",
+      "labels": [
+        "Discoverable Destinations"
+      ],
+      "comments": 2,
+      "created_at": "2026-11-20T10:54:02Z",
+      "updated_at": "2026-11-20T12:57:41Z",
+      "body": "It may be required for Agents",
+      "group": "APA / 水平レビュー"
+    },
+    {
+      "repo": "w3c/adapt",
+      "number": 341,
+      "kind": "Issue",
+      "event": "opened",
+      "title": "accessibility-preferences",
+      "url": "https://github.com/w3c/adapt/issues/341",
+      "user": "abhina-kumar",
+      "labels": [
+        "Discoverable Destinations"
+      ],
+      "comments": 2,
+      "created_at": "2026-11-20T10:54:39Z",
+      "updated_at": "2026-11-20T12:57:27Z",
+      "body": "This may be required by Agents",
+      "group": "APA / 水平レビュー"
+    },
+    {
+      "repo": "w3c/adapt",
+      "number": 339,
+      "kind": "PR",
+      "event": "opened",
+      "title": "Separate Note and explainer content, remove duplication, editorial cleanup",
+      "url": "https://github.com/w3c/adapt/pull/339",
+      "user": "abhina-kumar",
+      "labels": [],
+      "comments": 0,
+      "created_at": "2026-11-20T10:15:00Z",
+      "updated_at": "2026-11-20T18:04:14Z",
+      "body": "",
+      "group": "APA / 水平レビュー"
+    },
+    {
+      "repo": "w3c/csswg-drafts",
+      "number": 5038,
+      "kind": "Issue",
+      "event": "updated",
+      "title": "[css-color-adjust] Properties to control backplates?",
+      "url": "https://github.com/w3c/csswg-drafts/issues/5038",
+      "user": "chrishtr",
+      "labels": [
+        "Agenda+",
+        "a11y-tracker",
+        "css-color-adjust-1",
+        "css-color-adjust-2"
+      ],
+      "comments": 8,
+      "created_at": "2020-05-01T23:16:54Z",
+      "updated_at": "2026-11-16T18:37:56Z",
+      "body": "",
+      "group": "APA / 水平レビュー"
+    },
+    {
+      "repo": "whatwg/html",
+      "number": 13286,
+      "kind": "PR",
+      "event": "merged",
+      "title": "Editorial: use the navigable variable when creating a Document",
+      "url": "https://github.com/whatwg/html/pull/13286",
+      "user": "annevk",
+      "labels": [],
+      "comments": 0,
+      "created_at": "2026-11-19T10:19:46Z",
+      "updated_at": "2026-11-19T11:14:16Z",
+      "body": "\"Create and initialize a Document object\" binds navigable to navigationParams's navigable, but two steps still spelled out the latter. *** <a href=\"https://whatpr.org/html/13286/document-lifecycle.html\" title=\"Last updated on Nov 19, 2026, 10:22 AM UTC (ae1e60c)\">/document-lifecycle.html</a> ( <a href=\"https://whatpr.org/html/13286/94e4f34...ae1e60c/document-lifecycle.html\" title=\"Last updated on …",
+      "group": "WHATWG"
+    },
+    {
+      "repo": "whatwg/html",
+      "number": 13268,
+      "kind": "PR",
+      "event": "opened",
+      "title": "Resolve the focused area’s document during a focus update",
+      "url": "https://github.com/whatwg/html/pull/13268",
+      "user": "JinDX",
+      "labels": [],
+      "comments": 11,
+      "created_at": "2026-11-16T02:23:09Z",
+      "updated_at": "2026-11-18T23:48:26Z",
+      "body": "Derive the document from the current focusable area’s DOM anchor, then use that document when checking and updating its focused area and ongoing-navigation flag. *** <a href=\"https://whatpr.org/html/13268/interaction.html\" title=\"Last updated on Nov 18, 2026, 11:48 PM UTC (a4f442d)\">/interaction.html</a> ( <a href=\"https://whatpr.org/html/13268/985d443...a4f442d/interaction.html\" title=\"Last updat…",
+      "group": "WHATWG"
+    },
+    {
+      "repo": "whatwg/html",
+      "number": 13281,
+      "kind": "PR",
+      "event": "opened",
+      "title": "Don't scroll in focus() when the focus doesn't move",
+      "url": "https://github.com/whatwg/html/pull/13281",
+      "user": "mrego",
+      "labels": [],
+      "comments": 5,
+      "created_at": "2026-11-18T12:51:34Z",
+      "updated_at": "2026-11-19T16:38:48Z",
+      "body": "focus() now only scrolls the element into view and indicates focus when the focus actually moves. This matches implementations, which neither scroll nor change the focus indication (e.g., :focus-visible) when focus() is called on the element that already has focus, whatever the preventScroll and focusVisible options are. For a shadow host that delegates focus, \"get the focusable area\" now returns …",
+      "group": "WHATWG"
+    },
+    {
+      "repo": "whatwg/html",
+      "number": 13299,
+      "kind": "Issue",
+      "event": "opened",
+      "title": "\"topmost clicked popover\" doesn't handle targetPopover or clickedPopover being null",
+      "url": "https://github.com/whatwg/html/issues/13299",
+      "user": "skyz1",
+      "labels": [],
+      "comments": 3,
+      "created_at": "2026-11-20T11:05:59Z",
+      "updated_at": "2026-11-20T16:28:42Z",
+      "body": "### What is the issue with the HTML Standard? While implementing servo/servo#50044, I noticed that [topmost clicked popover](https://html.spec.whatwg.org/multipage/#topmost-clicked-popover) doesn't handle targetPopover or clickedPopover being null. Steps 1 sets clickedPopover to the result [nearest inclusive open popover](https://html.spec.whatwg.org/multipage/#nearest-inclusive-open-popover). Tha…",
+      "group": "WHATWG"
+    },
+    {
+      "repo": "whatwg/html",
+      "number": 13303,
+      "kind": "PR",
+      "event": "opened",
+      "title": "Let \"get the popover stack position\" take null",
+      "url": "https://github.com/whatwg/html/pull/13303",
+      "user": "josepharhar",
+      "labels": [],
+      "comments": 0,
+      "created_at": "2026-11-20T16:03:05Z",
+      "updated_at": "2026-11-22T19:01:34Z",
+      "body": "\"Topmost clicked popover\" passes the results of \"nearest inclusive open popover\" and \"nearest inclusive target popover\" to \"get the popover stack position\". Either can be null, for example when the click is outside every popover, but \"get the popover stack position\" only accepted an HTML element. Make it accept null and return 0, which is lower than the position of any showing auto or hint popover…",
+      "group": "WHATWG"
+    },
+    {
+      "repo": "whatwg/html",
+      "number": 13298,
+      "kind": "Issue",
+      "event": "opened",
+      "title": "\"nearest inclusive target popover\" is missing a final return step",
+      "url": "https://github.com/whatwg/html/issues/13298",
+      "user": "skyz1",
+      "labels": [],
+      "comments": 0,
+      "created_at": "2026-11-20T10:55:36Z",
+      "updated_at": "2026-11-20T10:55:36Z",
+      "body": "### What is the issue with the HTML Standard? While implementing servo/servo#50044, I noticed that [nearest inclusive target popover](https://html.spec.whatwg.org/multipage/#nearest-inclusive-target-popover) has no return value for the case where no node has a matching target popover. The algorithm walks up the flat tree and only return early when it finds a node with an open target popover in the…",
+      "group": "WHATWG"
+    },
+    {
+      "repo": "whatwg/html",
+      "number": 13283,
+      "kind": "Issue",
+      "event": "opened",
+      "title": "Focus order ambiguous after opening popover from trigger with negative tabindex",
+      "url": "https://github.com/whatwg/html/issues/13283",
+      "user": "jamesnw",
+      "labels": [
+        "topic: focus",
+        "topic: popover"
+      ],
+      "comments": 0,
+      "created_at": "2026-11-18T15:56:54Z",
+      "updated_at": "2026-11-18T19:49:08Z",
+      "body": "### What is the issue with the HTML Standard? The [tabindex-ordered focus navigation scope](https://html.spec.whatwg.org/multipage/interaction.html#tabindex-ordered-focus-navigation-scope) step seems to explicitly exclude [focus navigation scope owners](https://html.spec.whatwg.org/multipage/interaction.html#focus-navigation-scope-owner) with a negative tabindex. My read of this is that opening a …",
+      "group": "WHATWG"
+    },
+    {
+      "repo": "whatwg/html",
+      "number": 13280,
+      "kind": "Issue",
+      "event": "opened",
+      "title": "Focusing steps: the \"already focused\" check never matches without system focus",
+      "url": "https://github.com/whatwg/html/issues/13280",
+      "user": "mrego",
+      "labels": [
+        "topic: focus"
+      ],
+      "comments": 0,
+      "created_at": "2026-11-18T10:58:00Z",
+      "updated_at": "2026-11-18T10:58:00Z",
+      "body": "### What is the issue with the HTML Standard? Step 5 of the [focusing steps](https://html.spec.whatwg.org/multipage/interaction.html#focusing-steps) returns early when \"new focus target is the [currently focused area of a top-level traversable](https://html.spec.whatwg.org/multipage/interaction.html#currently-focused-area-of-a-top-level-traversable)\". But that algorithm starts with \"If *traversabl…",
+      "group": "WHATWG"
+    },
+    {
+      "repo": "whatwg/html",
+      "number": 13279,
+      "kind": "Issue",
+      "event": "opened",
+      "title": "`focus()` scrolls its target into view even if a focus event handler moved the focus elsewhere",
+      "url": "https://github.com/whatwg/html/issues/13279",
+      "user": "mrego",
+      "labels": [
+        "topic: focus"
+      ],
+      "comments": 0,
+      "created_at": "2026-11-18T09:55:08Z",
+      "updated_at": "2026-11-18T10:21:13Z",
+      "body": "### What is the issue with the HTML Standard? If a `focus` event handler moves the focus to another element while `focus()` is running, the spec scrolls the original target into view at the end, so the element that actually ends up focused is scrolled out of view: ```html <div id=\"a\" tabindex=\"-1\" style=\"margin-top: 200vh\"></div> <div id=\"b\" tabindex=\"-1\" style=\"margin-top: 200vh\"></div> <script> …",
+      "group": "WHATWG"
+    },
+    {
+      "repo": "whatwg/html",
+      "number": 13276,
+      "kind": "Issue",
+      "event": "opened",
+      "title": "Sequential focus navigation order for manually assigned slottables",
+      "url": "https://github.com/whatwg/html/issues/13276",
+      "user": "frehner",
+      "labels": [
+        "topic: shadow",
+        "topic: focus"
+      ],
+      "comments": 0,
+      "created_at": "2026-11-17T17:02:16Z",
+      "updated_at": "2026-11-18T09:39:01Z",
+      "body": "### What is the issue with the HTML Standard? With `slotAssignment: \"manual\"`, `slot.assign()` sets assigned nodes in dev-assigned order, so rendering and the accessibility tree follow that order. Sequential focus navigation orders a slot's scope in \"shadow-including tree order\" ([tabindex](https://html.spec.whatwg.org/multipage/interaction.html#attr-tabindex)), which is the host's child order. Wh…",
+      "group": "WHATWG"
+    },
+    {
+      "repo": "whatwg/html",
+      "number": 4180,
+      "kind": "Issue",
+      "event": "closed",
+      "title": "<input type=checkbox switch>",
+      "url": "https://github.com/whatwg/html/issues/4180",
+      "user": "atishay",
+      "labels": [
+        "addition/proposal",
+        "topic: rendering",
+        "accessibility",
+        "topic: forms",
+        "i18n-tracker",
+        "a11y-tracker"
+      ],
+      "comments": 77,
+      "created_at": "2018-11-19T14:59:03Z",
+      "updated_at": "2026-11-20T02:03:16Z",
+      "body": "",
+      "group": "WHATWG"
+    },
+    {
+      "repo": "whatwg/html",
+      "number": 11970,
+      "kind": "PR",
+      "event": "closed",
+      "title": "Remove the inert document from the HTML fragment parsing algorithm",
+      "url": "https://github.com/whatwg/html/pull/11970",
+      "user": "foolip",
+      "labels": [],
+      "comments": 2,
+      "created_at": "2025-11-28T18:55:20Z",
+      "updated_at": "2026-11-16T20:49:52Z",
+      "body": "",
+      "group": "WHATWG"
+    },
+    {
+      "repo": "whatwg/html",
+      "number": 4219,
+      "kind": "Issue",
+      "event": "updated",
+      "title": "Syntax for <template> variables",
+      "url": "https://github.com/whatwg/html/issues/4219",
+      "user": "indolering",
+      "labels": [
+        "addition/proposal",
+        "needs implementer interest",
+        "needs incubation"
+      ],
+      "comments": 14,
+      "created_at": "2018-11-29T07:15:18Z",
+      "updated_at": "2026-11-17T13:54:57Z",
+      "body": "",
+      "group": "WHATWG"
+    },
+    {
+      "repo": "whatwg/html",
+      "number": 11839,
+      "kind": "Issue",
+      "event": "updated",
+      "title": "[focus-without-user-activation] Clarify focus behavior across browsing contexts when policy is denied",
+      "url": "https://github.com/whatwg/html/issues/11839",
+      "user": "ffiori",
+      "labels": [
+        "topic: focus"
+      ],
+      "comments": 12,
+      "created_at": "2025-10-27T23:52:49Z",
+      "updated_at": "2026-11-17T13:58:12Z",
+      "body": "",
+      "group": "WHATWG"
+    },
+    {
+      "repo": "whatwg/html",
+      "number": 6077,
+      "kind": "Issue",
+      "event": "updated",
+      "title": "Add option to Element.focus() to specify async application",
+      "url": "https://github.com/whatwg/html/issues/6077",
+      "user": "chrishtr",
+      "labels": [
+        "topic: focus"
+      ],
+      "comments": 10,
+      "created_at": "2020-10-17T00:02:49Z",
+      "updated_at": "2026-11-17T13:58:04Z",
+      "body": "",
+      "group": "WHATWG"
+    },
+    {
+      "repo": "whatwg/html",
+      "number": 4512,
+      "kind": "Issue",
+      "event": "updated",
+      "title": "The behaviour for repeated calls to `focus({ preventScroll })` should be clarified",
+      "url": "https://github.com/whatwg/html/issues/4512",
+      "user": "mbrodesser",
+      "labels": [
+        "interop",
+        "topic: focus"
+      ],
+      "comments": 8,
+      "created_at": "2019-04-08T14:47:39Z",
+      "updated_at": "2026-11-18T14:07:52Z",
+      "body": "",
+      "group": "WHATWG"
+    },
+    {
+      "repo": "whatwg/html",
+      "number": 4151,
+      "kind": "Issue",
+      "event": "updated",
+      "title": "WebDriver extension for sequential focus navigation",
+      "url": "https://github.com/whatwg/html/issues/4151",
+      "user": "foolip",
+      "labels": [
+        "topic: focus"
+      ],
+      "comments": 6,
+      "created_at": "2018-10-31T10:32:01Z",
+      "updated_at": "2026-11-19T19:49:07Z",
+      "body": "",
+      "group": "WHATWG"
+    },
+    {
+      "repo": "whatwg/html",
+      "number": 11505,
+      "kind": "Issue",
+      "event": "updated",
+      "title": "Focusing of dead <area>s is wonky and non-compliant in browsers.",
+      "url": "https://github.com/whatwg/html/issues/11505",
+      "user": "Psychpsyo",
+      "labels": [
+        "needs tests",
+        "topic: focus"
+      ],
+      "comments": 6,
+      "created_at": "2025-07-30T09:41:17Z",
+      "updated_at": "2026-11-18T14:41:18Z",
+      "body": "",
+      "group": "WHATWG"
+    },
+    {
+      "repo": "whatwg/html",
+      "number": 6694,
+      "kind": "Issue",
+      "event": "updated",
+      "title": "Specify scroll into view for find-in-page and sequential focus navigation",
+      "url": "https://github.com/whatwg/html/issues/6694",
+      "user": "zcorpan",
+      "labels": [
+        "topic: navigation"
+      ],
+      "comments": 5,
+      "created_at": "2021-05-19T13:18:38Z",
+      "updated_at": "2026-11-17T13:54:28Z",
+      "body": "",
+      "group": "WHATWG"
+    },
+    {
+      "repo": "whatwg/html",
+      "number": 12132,
+      "kind": "Issue",
+      "event": "updated",
+      "title": "Simplify inset styles for dialog",
+      "url": "https://github.com/whatwg/html/issues/12132",
+      "user": "Loirooriol",
+      "labels": [
+        "topic: style",
+        "topic: dialog"
+      ],
+      "comments": 3,
+      "created_at": "2026-02-04T14:52:26Z",
+      "updated_at": "2026-11-18T11:05:46Z",
+      "body": "",
+      "group": "WHATWG"
+    },
+    {
+      "repo": "whatwg/html",
+      "number": 11211,
+      "kind": "Issue",
+      "event": "updated",
+      "title": "Should focus fixup be its own \"update the rendering\" phase",
+      "url": "https://github.com/whatwg/html/issues/11211",
+      "user": "emilio",
+      "labels": [
+        "topic: focus"
+      ],
+      "comments": 3,
+      "created_at": "2025-04-11T17:09:33Z",
+      "updated_at": "2026-11-17T13:58:10Z",
+      "body": "",
+      "group": "WHATWG"
+    },
+    {
+      "repo": "whatwg/html",
+      "number": 11873,
+      "kind": "Issue",
+      "event": "updated",
+      "title": "Focus chain algorithm and firing focus events",
+      "url": "https://github.com/whatwg/html/issues/11873",
+      "user": "dSalieri",
+      "labels": [
+        "topic: focus"
+      ],
+      "comments": 3,
+      "created_at": "2025-11-03T17:05:59Z",
+      "updated_at": "2026-11-17T13:55:19Z",
+      "body": "",
+      "group": "WHATWG"
+    },
+    {
+      "repo": "whatwg/html",
+      "number": 8663,
+      "kind": "Issue",
+      "event": "updated",
+      "title": "Proposal: a concise syntax offering a more general, less brittle alternative to Markdown and its variants",
+      "url": "https://github.com/whatwg/html/issues/8663",
+      "user": "bford",
+      "labels": [
+        "addition/proposal",
+        "needs incubation"
+      ],
+      "comments": 1,
+      "created_at": "2023-01-02T06:00:08Z",
+      "updated_at": "2026-11-18T19:52:02Z",
+      "body": "",
+      "group": "WHATWG"
+    },
+    {
+      "repo": "whatwg/html",
+      "number": 13116,
+      "kind": "Issue",
+      "event": "updated",
+      "title": "Can a focusable element match `:active` if it has no activation behavior?",
+      "url": "https://github.com/whatwg/html/issues/13116",
+      "user": "cdoublev",
+      "labels": [
+        "topic: focus"
+      ],
+      "comments": 1,
+      "created_at": "2026-10-23T09:53:38Z",
+      "updated_at": "2026-11-17T13:58:29Z",
+      "body": "",
+      "group": "WHATWG"
+    },
+    {
+      "repo": "whatwg/html",
+      "number": 12329,
+      "kind": "Issue",
+      "event": "updated",
+      "title": "Focus update steps do not match browser behavior when Element#focus() is called in a blur event handler",
+      "url": "https://github.com/whatwg/html/issues/12329",
+      "user": "mrobinson",
+      "labels": [
+        "topic: focus"
+      ],
+      "comments": 1,
+      "created_at": "2026-04-03T09:15:18Z",
+      "updated_at": "2026-11-17T13:58:18Z",
+      "body": "",
+      "group": "WHATWG"
+    },
+    {
+      "repo": "whatwg/html",
+      "number": 12131,
+      "kind": "Issue",
+      "event": "updated",
+      "title": "What's about accessible semantics of a popover?",
+      "url": "https://github.com/whatwg/html/issues/12131",
+      "user": "kantoche",
+      "labels": [
+        "accessibility",
+        "topic: popover"
+      ],
+      "comments": 1,
+      "created_at": "2026-02-04T11:31:25Z",
+      "updated_at": "2026-11-17T13:54:52Z",
+      "body": "",
+      "group": "WHATWG"
+    },
+    {
+      "repo": "whatwg/html",
+      "number": 11268,
+      "kind": "Issue",
+      "event": "updated",
+      "title": "Should \"nearest inclusive open popover\" check that `currentNode` is a `HTMLElement`?",
+      "url": "https://github.com/whatwg/html/issues/11268",
+      "user": "Gingeh",
+      "labels": [
+        "topic: popover"
+      ],
+      "comments": 1,
+      "created_at": "2025-04-29T00:04:20Z",
+      "updated_at": "2026-11-17T13:54:42Z",
+      "body": "",
+      "group": "WHATWG"
+    },
+    {
+      "repo": "whatwg/html",
+      "number": 8680,
+      "kind": "Issue",
+      "event": "updated",
+      "title": "Should the `dialog` element be considered interactive content?",
+      "url": "https://github.com/whatwg/html/issues/8680",
+      "user": "gnpivo",
+      "labels": [
+        "topic: dialog"
+      ],
+      "comments": 0,
+      "created_at": "2023-01-05T18:24:04Z",
+      "updated_at": "2026-11-18T20:22:30Z",
+      "body": "",
+      "group": "WHATWG"
+    },
+    {
+      "repo": "whatwg/html",
+      "number": 6061,
+      "kind": "Issue",
+      "event": "updated",
+      "title": "Proposal: HTML use of remote alt text; matching extension/formalization for HTTP Content-Disposition & MIME [xpost html-aam]",
+      "url": "https://github.com/whatwg/html/issues/6061",
+      "user": "saizai",
+      "labels": [
+        "addition/proposal",
+        "accessibility"
+      ],
+      "comments": 0,
+      "created_at": "2020-10-14T18:09:37Z",
+      "updated_at": "2026-11-18T19:58:47Z",
+      "body": "",
+      "group": "WHATWG"
+    },
+    {
+      "repo": "whatwg/html",
+      "number": 10885,
+      "kind": "Issue",
+      "event": "updated",
+      "title": "ARIA and Accessibility API in HTML specification",
+      "url": "https://github.com/whatwg/html/issues/10885",
+      "user": "dSalieri",
+      "labels": [
+        "accessibility"
+      ],
+      "comments": 0,
+      "created_at": "2024-12-28T23:45:58Z",
+      "updated_at": "2026-11-18T09:43:19Z",
+      "body": "",
+      "group": "WHATWG"
+    },
+    {
+      "repo": "whatwg/html",
+      "number": 12125,
+      "kind": "Issue",
+      "event": "updated",
+      "title": "Editorial anomaly re \"blocked by a modal dialog\"",
+      "url": "https://github.com/whatwg/html/issues/12125",
+      "user": "jmdyck",
+      "labels": [
+        "editorial",
+        "topic: dialog"
+      ],
+      "comments": 0,
+      "created_at": "2026-02-03T02:02:53Z",
+      "updated_at": "2026-11-18T09:41:12Z",
+      "body": "",
+      "group": "WHATWG"
+    },
+    {
+      "repo": "whatwg/html",
+      "number": 12287,
+      "kind": "Issue",
+      "event": "updated",
+      "title": "Behavior of showModal on dialog within a hidden container",
+      "url": "https://github.com/whatwg/html/issues/12287",
+      "user": "Nettsentrisk",
+      "labels": [
+        "topic: dialog"
+      ],
+      "comments": 0,
+      "created_at": "2026-03-19T11:12:27Z",
+      "updated_at": "2026-11-17T14:52:11Z",
+      "body": "",
+      "group": "WHATWG"
+    },
+    {
+      "repo": "whatwg/html",
+      "number": 13105,
+      "kind": "Issue",
+      "event": "updated",
+      "title": "Should `focus-without-user-activation` be able to allow cross-origin autofocus?",
+      "url": "https://github.com/whatwg/html/issues/13105",
+      "user": "ffiori",
+      "labels": [
+        "topic: focus"
+      ],
+      "comments": 0,
+      "created_at": "2026-10-20T21:34:49Z",
+      "updated_at": "2026-11-17T13:58:26Z",
+      "body": "",
+      "group": "WHATWG"
+    },
+    {
+      "repo": "whatwg/html",
+      "number": 12470,
+      "kind": "Issue",
+      "event": "updated",
+      "title": "[focus-without-user-activation] Restricted frames should not be authorized by the target frame's user activation",
+      "url": "https://github.com/whatwg/html/issues/12470",
+      "user": "ffiori",
+      "labels": [
+        "topic: focus"
+      ],
+      "comments": 0,
+      "created_at": "2026-05-20T00:03:48Z",
+      "updated_at": "2026-11-17T13:58:23Z",
+      "body": "",
+      "group": "WHATWG"
+    },
+    {
+      "repo": "whatwg/html",
+      "number": 12343,
+      "kind": "Issue",
+      "event": "updated",
+      "title": "Allow multiple elements with the same nearest ancestor `autofocus` scoping root element to have `autofocus`",
+      "url": "https://github.com/whatwg/html/issues/12343",
+      "user": "andyearnshaw",
+      "labels": [
+        "topic: focus"
+      ],
+      "comments": 0,
+      "created_at": "2026-04-07T23:47:16Z",
+      "updated_at": "2026-11-17T13:58:21Z",
+      "body": "",
+      "group": "WHATWG"
+    },
+    {
+      "repo": "whatwg/html",
+      "number": 12032,
+      "kind": "Issue",
+      "event": "updated",
+      "title": "[focus-without-user-activation] Parent frame should be able to focus a child with policy denied",
+      "url": "https://github.com/whatwg/html/issues/12032",
+      "user": "ffiori",
+      "labels": [
+        "topic: focus"
+      ],
+      "comments": 0,
+      "created_at": "2025-12-17T21:40:41Z",
+      "updated_at": "2026-11-17T13:58:16Z",
+      "body": "",
+      "group": "WHATWG"
+    },
+    {
+      "repo": "whatwg/html",
+      "number": 9973,
+      "kind": "Issue",
+      "event": "updated",
+      "title": "Should the \"focus update steps\" consider an `input` element's \"input activation steps\" rather than just its \"activation steps\"?",
+      "url": "https://github.com/whatwg/html/issues/9973",
+      "user": "trflynn89",
+      "labels": [
+        "topic: focus"
+      ],
+      "comments": 0,
+      "created_at": "2023-12-03T03:56:55Z",
+      "updated_at": "2026-11-17T13:58:07Z",
+      "body": "",
+      "group": "WHATWG"
+    },
+    {
+      "repo": "whatwg/html",
+      "number": 12799,
+      "kind": "Issue",
+      "event": "updated",
+      "title": "`autofocus` can be flaky on a custom element that’s defined asynchronously",
+      "url": "https://github.com/whatwg/html/issues/12799",
+      "user": "marchbox",
+      "labels": [
+        "topic: focus"
+      ],
+      "comments": 0,
+      "created_at": "2026-08-19T17:27:27Z",
+      "updated_at": "2026-11-17T13:56:47Z",
+      "body": "",
+      "group": "WHATWG"
+    },
+    {
+      "repo": "whatwg/html",
+      "number": 12469,
+      "kind": "Issue",
+      "event": "updated",
+      "title": "Missing null check in potentially-reset-the-focus",
+      "url": "https://github.com/whatwg/html/issues/12469",
+      "user": "ltenmoz",
+      "labels": [
+        "topic: focus"
+      ],
+      "comments": 0,
+      "created_at": "2026-05-19T13:22:41Z",
+      "updated_at": "2026-11-17T13:56:30Z",
+      "body": "",
+      "group": "WHATWG"
+    },
+    {
+      "repo": "whatwg/html",
+      "number": 12386,
+      "kind": "Issue",
+      "event": "updated",
+      "title": "Native Popover API: Esc key causes focus loss with nested popovers",
+      "url": "https://github.com/whatwg/html/issues/12386",
+      "user": "shanthambi",
+      "labels": [
+        "topic: popover"
+      ],
+      "comments": 0,
+      "created_at": "2026-04-17T03:11:45Z",
+      "updated_at": "2026-11-17T13:54:20Z",
+      "body": "",
+      "group": "WHATWG"
+    },
+    {
+      "repo": "whatwg/html",
+      "number": 11886,
+      "kind": "Issue",
+      "event": "updated",
+      "title": "Changing of the focus chain algorithm",
+      "url": "https://github.com/whatwg/html/issues/11886",
+      "user": "dSalieri",
+      "labels": [
+        "topic: focus"
+      ],
+      "comments": 0,
+      "created_at": "2025-11-04T22:49:19Z",
+      "updated_at": "2026-11-17T13:52:30Z",
+      "body": "",
+      "group": "WHATWG"
+    },
+    {
+      "repo": "whatwg/html",
+      "number": 13118,
+      "kind": "Issue",
+      "event": "updated",
+      "title": "Reset focus when closing a dialog with no previously focused element",
+      "url": "https://github.com/whatwg/html/issues/13118",
+      "user": "hjanuschka",
+      "labels": [
+        "topic: focus",
+        "topic: dialog"
+      ],
+      "comments": 0,
+      "created_at": "2026-10-24T07:30:30Z",
+      "updated_at": "2026-11-17T13:51:54Z",
+      "body": "",
+      "group": "WHATWG"
+    },
+    {
+      "repo": "whatwg/html",
+      "number": 13206,
+      "kind": "Issue",
+      "event": "updated",
+      "title": "\"Respond to base URL changes\" uses undefined variable element",
+      "url": "https://github.com/whatwg/html/issues/13206",
+      "user": "zcorpan",
+      "labels": [
+        "topic: url"
+      ],
+      "comments": 0,
+      "created_at": "2026-11-06T08:35:07Z",
+      "updated_at": "2026-11-17T13:46:29Z",
+      "body": "",
+      "group": "WHATWG"
+    },
+    {
+      "repo": "web-platform-tests/interop-accessibility",
+      "number": 265,
+      "kind": "Issue",
+      "event": "opened",
+      "title": "Meeting: December 2, 2026, @ 9 AM PST",
+      "url": "https://github.com/web-platform-tests/interop-accessibility/issues/265",
+      "user": "zcorpan",
+      "labels": [
+        "Agenda+"
+      ],
+      "comments": 0,
+      "created_at": "2026-11-19T16:43:12Z",
+      "updated_at": "2026-11-19T16:43:12Z",
+      "body": "Previous meeting: - #249 This meeting will be December 2, 2026 @ 9AM Pacific. The meeting is usually recurring the first Wednesday of the month. Please let @zcorpan know (or comment below) if you'd like to participate in the meeting and he can add you to the calendar invitation (or anyone who is invited can edit). Use the [Agenda+ label](https://github.com/web-platform-tests/interop-accessibility/…",
+      "group": "ブラウザ / AT"
+    },
+    {
+      "repo": "web-platform-tests/interop-accessibility",
+      "number": 264,
+      "kind": "Issue",
+      "event": "opened",
+      "title": "[Accessibility] Required accessibility parent role with multiple role tokens",
+      "url": "https://github.com/web-platform-tests/interop-accessibility/issues/264",
+      "user": "giacomo-petri",
+      "labels": [],
+      "comments": 0,
+      "created_at": "2026-11-18T09:13:56Z",
+      "updated_at": "2026-11-18T09:13:56Z",
+      "body": "Following up on [my comment on #2237](https://github.com/w3c/aria/pull/2237/changes#r4610770087), there seems to be an inconsistency in how user agents expose accessibility children when the required accessibility parent has multiple role tokens. For example: ``` <ul role=\"list none\"> <li tabindex=\"0\">a</li> </ul> ``` In this case, list is the first supported role and should be selected, while non…",
+      "group": "ブラウザ / AT"
+    },
+    {
+      "repo": "web-platform-tests/interop-accessibility",
+      "number": 249,
+      "kind": "Issue",
+      "event": "closed",
+      "title": "Meeting: November 4, 2026, @ 9 AM PST",
+      "url": "https://github.com/web-platform-tests/interop-accessibility/issues/249",
+      "user": "cookiecrook",
+      "labels": [
+        "Agenda+"
+      ],
+      "comments": 0,
+      "created_at": "2026-10-09T03:41:41Z",
+      "updated_at": "2026-11-19T16:43:32Z",
+      "body": "",
+      "group": "ブラウザ / AT"
+    },
+    {
+      "repo": "web-platform-tests/interop-accessibility",
+      "number": 259,
+      "kind": "Issue",
+      "event": "updated",
+      "title": "Discuss whether ReferenceTarget Focus Area proposal needs the new test types",
+      "url": "https://github.com/web-platform-tests/interop-accessibility/issues/259",
+      "user": "cookiecrook",
+      "labels": [
+        "Agenda+"
+      ],
+      "comments": 4,
+      "created_at": "2026-11-04T15:23:00Z",
+      "updated_at": "2026-11-20T22:49:36Z",
+      "body": "",
+      "group": "ブラウザ / AT"
+    }
+  ],
+  "minutes": [
+    {
+      "group": "COGA TF",
+      "date": "2026-11-16",
+      "url": "https://www.w3.org/2026/11/16-coga-minutes.html"
+    },
+    {
+      "group": "AGWG",
+      "date": "2026-11-17",
+      "url": "https://www.w3.org/2026/11/17-ag-minutes.html"
+    },
+    {
+      "group": "WAI-Adapt TF",
+      "date": "2026-11-17",
+      "url": "https://www.w3.org/2026/11/17-adapt-minutes.html"
+    },
+    {
+      "group": "APA WG",
+      "date": "2026-11-18",
+      "url": "https://www.w3.org/2026/11/18-apa-minutes.html"
+    },
+    {
+      "group": "ARIA-AT CG",
+      "date": "2026-11-18",
+      "url": "https://www.w3.org/2026/11/18-aria-at-minutes.html"
+    },
+    {
+      "group": "ARIA WG",
+      "date": "2026-11-19",
+      "url": "https://www.w3.org/2026/11/19-aria-minutes.html"
+    }
+  ],
+  "feeds": [
+    {
+      "feed": "WebKit Blog",
+      "group": "ブラウザ / AT",
+      "title": "Introducing spatial CSS: A developer preview",
+      "url": "https://webkit.org/blog/18621/introducing-spatial-css-a-developer-preview/",
+      "date": "2026-11-16T23:45:44Z",
+      "summary": "Safari on visionOS 27.3 comes with an important update: a limited feature preview of the proposed spatial CSS API, with an initial focus on working with 3D objects through the &#60;model&#62; element."
+    }
+  ],
+  "releases": [
+    {
+      "repo": "dequelabs/axe-core",
+      "tag": "v4.14.1",
+      "name": "Release 4.14.1",
+      "url": "https://github.com/dequelabs/axe-core/releases/tag/v4.14.1",
+      "published_at": "2026-11-16T11:52:32Z",
+      "prerelease": false,
+      "body": "This patch release contains only bug fixes. Most of them remove false positives, so issue counts will mostly go down: empty-table-header, link-in-text-block, target-size and aria-valid-attr-value (fewer \"needs review\" results for aria-controls). Two changes can add new issues: - meta-viewport-scale now reports invalid `user-scalable` and `maximum-scale` values. - Elements with `position: absolute` and `fixed` are now placed correctly when axe works out what is on top of what. This can change color-contrast and target-size results in either direction. heading-order now lists the previous heading as a related node; issue counts don't change. If you use `axe.runVirtualRule`, the `after` steps of checks now run, so those results now match `axe.run`. ### Bug Fixes - **aria-valid-attr-value:** d…"
+    },
+    {
+      "repo": "oxc-project/oxc",
+      "tag": "oxlint_v1.94.0",
+      "name": "oxlint v1.94.0",
+      "url": "https://github.com/oxc-project/oxc/releases/tag/oxlint_v1.94.0",
+      "published_at": "2026-11-16T12:26:24Z",
+      "prerelease": false,
+      "body": "- dcb465f linter/jsx-a11y/prefer-tag-over-role: Allow role=\"img\" on svg (#29440) (Nadir Ali) - dc5add7 linter/jsx-a11y/lang: Don't report a missing lang attribute (#29441) (Nadir Ali) - 9abb941 linter/jsx-a11y/scope: Preserve effectful attribute values in safe fixes (#29507) (oxc-captain[bot]) - a1664a9 linter/jsx-a11y/no-redundant-roles: Use the first valid ARIA role token (#29497) (oxc-captain[bot]) - 69be73e linter/jsx-a11y: Match event handler props case-insensitively (#29570) (Nadir Ali) - 1ae09b9 linter/jsx-a11y/aria-unsupported-elements: Preserve effectful attribute values (#29506) (oxc-captain[bot]) - 4092e2f linter/jsx-a11y/no-aria-hidden-on-focusable: Suggest removing aria-hidden (#29505) (oxc-captain[bot]) - db80510 linter/jsx-a11y/no-redundant-roles: Preserve link roles without…"
+    },
+    {
+      "repo": "GoogleChrome/modern-web-guidance",
+      "tag": "v1.0.1",
+      "name": "v1.0.1",
+      "url": "https://github.com/GoogleChrome/modern-web-guidance/releases/tag/v1.0.1",
+      "published_at": "2026-11-16T14:59:10Z",
+      "prerelease": false,
+      "body": "* Updated the **[slider](https://github.com/GoogleChrome/modern-web-guidance/blob/v1.0.1/skills/modern-web-guidance/guides/forms/slider.md)** guide to specify minimum 3:1 non-text contrast requirements for custom range tracks and keyboard focus indicators against adjacent colors. * Updated the **[switch](https://github.com/GoogleChrome/modern-web-guidance/blob/v1.0.1/skills/modern-web-guidance/guides/forms/switch.md)** guide to require at least a 3:1 contrast ratio for visible focus styling per WCAG 2.1 Non-text Contrast and updated the sample focus outline color. * Updated the **[custom-elements](https://github.com/GoogleChrome/modern-web-guidance/blob/v1.0.1/skills/modern-web-guidance/guides/html/custom-elements.md)** guide to expand accessibility and lifecycle rules, including using `vi…"
+    }
+  ],
+  "discovered": [
+    {
+      "repo": "pierridotite/mobile-agent-testers",
+      "url": "https://github.com/pierridotite/mobile-agent-testers",
+      "stars": 503,
+      "description": "20 AI testers on 20 different phones, in parallel, on GitHub's free runners: Claude Code agents on iOS Simulators and Android emulators that find broken flows, translation, layout and accessibility bu…",
+      "topics": [
+        "accessibility-testing",
+        "ai-agents",
+        "ai-testing",
+        "android",
+        "android-emulator",
+        "claude",
+        "claude-code",
+        "e2e-testing",
+        "exploratory-testing",
+        "expo",
+        "flutter",
+        "github-actions",
+        "ios",
+        "ios-simulator",
+        "llm",
+        "mobile-testing",
+        "qa",
+        "react-native",
+        "test-automation",
+        "ui-testing"
+      ],
+      "language": "Python",
+      "created_at": "2026-11-16T19:11:44Z",
+      "pushed_at": "2026-11-22T16:45:21Z"
+    },
+    {
+      "repo": "nimraabid-hub/gta-6-controller-layout-presets",
+      "url": "https://github.com/nimraabid-hub/gta-6-controller-layout-presets",
+      "stars": 145,
+      "description": "Controller layouts for GTA 6, ready to drop in and play.",
+      "topics": [
+        "accessibility",
+        "configuration",
+        "controller",
+        "ergonomics",
+        "gamepad",
+        "input-mapping",
+        "keybindings",
+        "presets",
+        "settings"
+      ],
+      "language": "TypeScript",
+      "created_at": "2026-11-19T23:15:53Z",
+      "pushed_at": "2026-11-22T18:08:06Z"
+    },
+    {
+      "repo": "championkazekagemold/wallpaper-engine-free",
+      "url": "https://github.com/championkazekagemold/wallpaper-engine-free",
+      "stars": 101,
+      "description": "Wallpaper Engine Free is a free desktop wallpaper project designed to bring your screen to life. Discover beautiful animated wallpapers, customize your desktop environment, and create a unique visual …",
+      "topics": [
+        "free-theme",
+        "open-source-wallpaper",
+        "theme-customization",
+        "theme-customizer",
+        "wallpaper-crack",
+        "wallpaper-customization",
+        "wallpaper-engine-community",
+        "wallpaper-free-tools",
+        "wallpaper-switcher",
+        "wallpaper-theme",
+        "wallpapersenginefree",
+        "workshop-downloader"
+      ],
+      "language": "JavaScript",
+      "created_at": "2026-11-16T18:59:33Z",
+      "pushed_at": "2026-11-17T00:45:10Z"
+    },
+    {
+      "repo": "detailedinc/FREE-AI-AGENT-CODER",
+      "url": "https://github.com/detailedinc/FREE-AI-AGENT-CODER",
+      "stars": 64,
+      "description": "FREE AI AGENT CODER – Free Cloud-Based AI Programmer for Windows FREE AI AGENT CODER is a free, cloud-based AI programming assistant designed to make software development easier, faster, and more acce…",
+      "topics": [],
+      "language": null,
+      "created_at": "2026-11-21T16:03:04Z",
+      "pushed_at": "2026-11-22T18:55:02Z"
+    },
+    {
+      "repo": "asimawdah/material-expressive-skill",
+      "url": "https://github.com/asimawdah/material-expressive-skill",
+      "stars": 47,
+      "description": "An AI Agent Skill for designing, implementing, and reviewing production-ready interfaces with Material 3 Expressive across Android, Flutter, Web, and other platforms. Covers expressive design principl…",
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "flutter",
+        "jetpack-compose",
+        "kotlin",
+        "material-3-expressive",
+        "material-3-expressive-design",
+        "material-design",
+        "material-design-3",
+        "material-you",
+        "swiftui",
+        "ui-design",
+        "ux-design"
+      ],
+      "language": "Python",
+      "created_at": "2026-11-16T02:45:38Z",
+      "pushed_at": "2026-11-16T05:39:24Z"
+    },
+    {
+      "repo": "Mudb0y/linda",
+      "url": "https://github.com/Mudb0y/linda",
+      "stars": 37,
+      "description": "Linda Is Non-visual Desktop Access: the NVDA screen reader brought to the Linux desktop. Independent of NV Access.",
+      "topics": [
+        "a11y",
+        "accessibility",
+        "at-spi",
+        "linux",
+        "nvda",
+        "screen-reader"
+      ],
+      "language": "Python",
+      "created_at": "2026-11-17T22:02:51Z",
+      "pushed_at": "2026-11-22T21:03:46Z"
+    },
+    {
+      "repo": "Phz-06/agent-frontdesk",
+      "url": "https://github.com/Phz-06/agent-frontdesk",
+      "stars": 30,
+      "description": "One web page for every desktop AI on your computer. Send a new AI one prompt and it connects itself. Works with Codex, Claude and Antigravity today.",
+      "topics": [
+        "accessibility",
+        "agent-ui",
+        "ai-agents",
+        "antigravity",
+        "chatgpt",
+        "claude",
+        "claude-code",
+        "codex",
+        "coding-agents",
+        "developer-tools",
+        "gemini",
+        "local-first",
+        "macos",
+        "multi-agent",
+        "self-hosted",
+        "typescript",
+        "web-ui"
+      ],
+      "language": "TypeScript",
+      "created_at": "2026-11-16T18:44:16Z",
+      "pushed_at": "2026-11-22T23:26:46Z"
+    },
+    {
+      "repo": "jakob-meyer/unaverage",
+      "url": "https://github.com/jakob-meyer/unaverage",
+      "stars": 28,
+      "description": "Design skill for Claude, Claude Code and Codex that aims for studio-level results instead of the generic AI look: websites, product UI, decks, social posts, ads and brand. Asks about your world first,…",
+      "topics": [
+        "accessibility",
+        "agent-skills",
+        "ai-design",
+        "branding",
+        "claude-code",
+        "claude-code-plugin",
+        "claude-skills",
+        "codex",
+        "codex-skills",
+        "design",
+        "design-system",
+        "landing-page",
+        "pitch-deck",
+        "presentation",
+        "social-media",
+        "ui-design",
+        "wcag",
+        "web-design"
+      ],
+      "language": "JavaScript",
+      "created_at": "2026-11-17T11:01:42Z",
+      "pushed_at": "2026-11-20T20:48:50Z"
+    },
+    {
+      "repo": "TheVicky1/HandsFree",
+      "url": "https://github.com/TheVicky1/HandsFree",
+      "stars": 18,
+      "description": "Turn natural speech into instant, deterministic macOS actions. Voice-driven desktop assistant with sub-2ms matching, clipboard isolation, and an in-browser virtual macOS simulator.",
+      "topics": [
+        "accessibility",
+        "desktop-automation",
+        "hactoberfest",
+        "macos",
+        "open-source",
+        "react",
+        "swift",
+        "tailwindcss",
+        "typerscript",
+        "vite",
+        "voice-control",
+        "wisperflow"
+      ],
+      "language": "TypeScript",
+      "created_at": "2026-11-16T13:21:03Z",
+      "pushed_at": "2026-11-16T17:33:31Z"
+    },
+    {
+      "repo": "ahmedgourmat/Frontend-roadmap",
+      "url": "https://github.com/ahmedgourmat/Frontend-roadmap",
+      "stars": 15,
+      "description": "73 frontend interview questions, junior to senior. Each starts with a real bug running live in your browser: break it, think, then reveal the fix. Learning map with progress, English and French.",
+      "topics": [
+        "accessibility",
+        "coding-interviews",
+        "css",
+        "frontend",
+        "frontend-interview",
+        "frontend-roadmap",
+        "interview-preparation",
+        "interview-questions",
+        "javascript",
+        "learning-roadmap",
+        "nextjs",
+        "react",
+        "typescript",
+        "web-performance",
+        "web-security"
+      ],
+      "language": "TypeScript",
+      "created_at": "2026-11-16T00:04:33Z",
+      "pushed_at": "2026-11-18T01:12:17Z"
+    },
+    {
+      "repo": "ViviBeri/webcraft-pro",
+      "url": "https://github.com/ViviBeri/webcraft-pro",
+      "stars": 9,
+      "description": "A framework-agnostic engineering toolkit for AI agents — 44 skills, 8 stages, and verifiable quality workflows.",
+      "topics": [
+        "accessibility",
+        "agent-skills",
+        "ai-agents",
+        "automation",
+        "developer-tools",
+        "framework-agnostic",
+        "frontend",
+        "performance",
+        "playwright",
+        "web-development",
+        "web-engineering",
+        "web-security",
+        "website"
+      ],
+      "language": "JavaScript",
+      "created_at": "2026-11-15T19:34:49Z",
+      "pushed_at": "2026-11-22T20:10:35Z"
+    },
+    {
+      "repo": "mizchi/veriss",
+      "url": "https://github.com/mizchi/veriss",
+      "stars": 7,
+      "description": "verified accessible style sheet and prover",
+      "topics": [],
+      "language": "JavaScript",
+      "created_at": "2026-11-19T07:08:45Z",
+      "pushed_at": "2026-11-22T16:58:16Z"
+    },
+    {
+      "repo": "gsel001/one-meal-forward",
+      "url": "https://github.com/gsel001/one-meal-forward",
+      "stars": 6,
+      "description": "SDG 2: Zero Hunger. Free, open-source volunteer collaboration: meaningful tasks for writers, translators, researchers, designers, and developers.",
+      "topics": [
+        "accessibility",
+        "hunger",
+        "open-source",
+        "sdg-2",
+        "social-good",
+        "volunteering"
+      ],
+      "language": "Python",
+      "created_at": "2026-11-18T05:04:56Z",
+      "pushed_at": "2026-11-22T09:53:45Z"
+    },
+    {
+      "repo": "DavidMolina001/swap",
+      "url": "https://github.com/DavidMolina001/swap",
+      "stars": 5,
+      "description": "Swap window switcher: hold Option, tap Tab, pick any window from a last-used list, one page per desktop. macOS (Accessibility only) and Windows. MIT.",
+      "topics": [
+        "accessibility",
+        "alt-tab",
+        "macos",
+        "productivity",
+        "swift",
+        "window-switcher",
+        "windows"
+      ],
+      "language": "Swift",
+      "created_at": "2026-11-16T22:56:12Z",
+      "pushed_at": "2026-11-17T15:33:15Z"
+    },
+    {
+      "repo": "Muratuzun0/qa-guardian",
+      "url": "https://github.com/Muratuzun0/qa-guardian",
+      "stars": 5,
+      "description": "Open-source CLI for website testing, accessibility checks, API smoke tests, and regression detection.",
+      "topics": [],
+      "language": "TypeScript",
+      "created_at": "2026-11-21T00:20:29Z",
+      "pushed_at": "2026-11-21T14:15:07Z"
+    },
+    {
+      "repo": "qualixar/brief2motion",
+      "url": "https://github.com/qualixar/brief2motion",
+      "stars": 4,
+      "description": "Website animation skill for Claude Code and Codex. Write a plain brief, get a site or landing page with GSAP ScrollTrigger scroll animation, three.js 3D, kinetic type and page transitions, in 32 visua…",
+      "topics": [
+        "3d-website",
+        "accessibility",
+        "agent-skills",
+        "claude-code",
+        "claude-skills",
+        "codex",
+        "design-systems",
+        "framer-motion",
+        "gsap",
+        "kinetic-typography",
+        "landing-page",
+        "react-three-fiber",
+        "scroll-animation",
+        "scrolltrigger",
+        "scrollytelling",
+        "threejs",
+        "view-transitions",
+        "web-animation",
+        "web-design",
+        "website-animation"
+      ],
+      "language": "JavaScript",
+      "created_at": "2026-11-16T18:05:11Z",
+      "pushed_at": "2026-11-22T12:09:00Z"
+    },
+    {
+      "repo": "nkzw-tech/typeahead",
+      "url": "https://github.com/nkzw-tech/typeahead",
+      "stars": 4,
+      "description": "An accessible, customizable React typeahead with Unicode-aware search.",
+      "topics": [],
+      "language": "TypeScript",
+      "created_at": "2026-11-17T01:59:14Z",
+      "pushed_at": "2026-11-19T01:11:13Z"
+    },
+    {
+      "repo": "tobi/shopify-storefront-ux-sdk",
+      "url": "https://github.com/tobi/shopify-storefront-ux-sdk",
+      "stars": 4,
+      "description": "Accessible, agent-ready storefront components for Shopify's Storefront API, built on ui-sdk",
+      "topics": [],
+      "language": "TypeScript",
+      "created_at": "2026-11-20T17:13:14Z",
+      "pushed_at": "2026-11-20T21:59:42Z"
+    },
+    {
+      "repo": "moisesaguiarjunior/handcrafted_flutter",
+      "url": "https://github.com/moisesaguiarjunior/handcrafted_flutter",
+      "stars": 3,
+      "description": "Handmade surfaces for Flutter: seeded paper, cloth, leather and EVA textures, contour stitching, watercolor, relief and accessible finite animation around native widgets.",
+      "topics": [
+        "accessibility",
+        "animation",
+        "creative-coding",
+        "custom-paint",
+        "dart",
+        "embroidery",
+        "fabric",
+        "flutter",
+        "flutter-package",
+        "flutter-ui",
+        "handmade",
+        "leather",
+        "paper",
+        "procedural-textures",
+        "skeuomorphism",
+        "stitching",
+        "textures",
+        "watercolor"
+      ],
+      "language": "Dart",
+      "created_at": "2026-11-15T19:04:43Z",
+      "pushed_at": "2026-11-21T23:42:12Z"
+    },
+    {
+      "repo": "mohamadkhoshnava/scroll-wheel-fix",
+      "url": "https://github.com/mohamadkhoshnava/scroll-wheel-fix",
+      "stars": 3,
+      "description": "Fix mouse scroll wheel jumping, bouncing and random reverse scrolling on macOS, Windows and Linux. Brand-independent input filter with automatic builds.",
+      "topics": [
+        "accessibility",
+        "cpp",
+        "linux",
+        "logitech",
+        "macos",
+        "menubar",
+        "mouse",
+        "mouse-wheel",
+        "reverse-scrolling",
+        "scroll-bounce",
+        "scroll-jumping",
+        "scroll-wheel",
+        "swift",
+        "wayland",
+        "windows",
+        "x11"
+      ],
+      "language": "C++",
+      "created_at": "2026-11-19T21:16:24Z",
+      "pushed_at": "2026-11-19T21:41:53Z"
+    },
+    {
+      "repo": "layer8labs8/EYRA",
+      "url": "https://github.com/layer8labs8/EYRA",
+      "stars": 3,
+      "description": "Eye + Ear + Action for AI agents on Windows. Single-binary Rust MCP server: sees any app as compact text (UI Automation + OCR) - Chrome, Edge, File Explorer, Office, Electron apps, games - hears syste…",
+      "topics": [
+        "accessibility",
+        "ai-agents",
+        "claude",
+        "computer-use",
+        "desktop-automation",
+        "gemini",
+        "gemini-cli-extension",
+        "mcp",
+        "mcp-server",
+        "model-context-protocol",
+        "ocr",
+        "rust",
+        "ui-automation",
+        "wasapi",
+        "windows"
+      ],
+      "language": "Rust",
+      "created_at": "2026-11-21T10:47:18Z",
+      "pushed_at": "2026-11-21T14:42:52Z"
+    },
+    {
+      "repo": "VladislavKorzh/trayui",
+      "url": "https://github.com/VladislavKorzh/trayui",
+      "stars": 3,
+      "description": "A design system in plain HTML and CSS: 108 components, 64 blocks, 10 themes. Three files, no build step.",
+      "topics": [
+        "accessibility",
+        "agent-skill",
+        "agent-skills",
+        "claude-plugins",
+        "claude-skill",
+        "claude-skills",
+        "component-library",
+        "css",
+        "dark-mode",
+        "design-system",
+        "figma",
+        "html",
+        "no-build",
+        "react",
+        "shadcn-registry",
+        "tailwind",
+        "ui-components"
+      ],
+      "language": "HTML",
+      "created_at": "2026-11-18T15:47:36Z",
+      "pushed_at": "2026-11-22T16:25:29Z"
+    },
+    {
+      "repo": "racheleasen/iris_vision",
+      "url": "https://github.com/racheleasen/iris_vision",
+      "stars": 3,
+      "description": "Experimental webcam-based gaze tracking for accessible communication. Explore real-time eye tracking, single-point calibration, and gaze interaction using consumer hardware.",
+      "topics": [
+        "accessibility",
+        "accessibility-testing",
+        "accessibility-tools",
+        "assistive-technology",
+        "augmentative-communication",
+        "computer-vision",
+        "computer-vision-opencv",
+        "eye-tracking",
+        "eye-tracking-calibration",
+        "eye-tracking-mediapipe-webcam-camera"
+      ],
+      "language": "Python",
+      "created_at": "2026-11-16T00:30:33Z",
+      "pushed_at": "2026-11-21T21:34:37Z"
+    },
+    {
+      "repo": "fanyzp/unofficial-instagram-mcp",
+      "url": "https://github.com/fanyzp/unofficial-instagram-mcp",
+      "stars": 3,
+      "description": "Instagram, now accessible to your AI agent.",
+      "topics": [
+        "ai-agent",
+        "automation",
+        "instagram",
+        "mcp",
+        "mcp-server",
+        "model-context-protocol",
+        "playwright"
+      ],
+      "language": "JavaScript",
+      "created_at": "2026-11-16T06:17:08Z",
+      "pushed_at": "2026-11-19T01:59:18Z"
+    },
+    {
+      "repo": "ayushcmd/iitp-cet-mock",
+      "url": "https://github.com/ayushcmd/iitp-cet-mock",
+      "stars": 3,
+      "description": "Unofficial IIT Patna CET website replica built with HTML5, CSS3 and vanilla JavaScript for frontend learning, responsive UI design and accessibility practice.",
+      "topics": [
+        "css3",
+        "educational-project",
+        "html5",
+        "iit-patna",
+        "javascript",
+        "static-site",
+        "vanilla-javascript"
+      ],
+      "language": "HTML",
+      "created_at": "2026-11-16T14:32:58Z",
+      "pushed_at": "2026-11-17T07:03:47Z"
+    },
+    {
+      "repo": "1999luyi/mayoi-plus",
+      "url": "https://github.com/1999luyi/mayoi-plus",
+      "stars": 3,
+      "description": "Accessibility Mod for Phoenix Wright: Ace Attorney Trilogy | 为《逆转裁判123 成步堂精选集》制作的无障碍 Mod",
+      "topics": [],
+      "language": "C#",
+      "created_at": "2026-11-20T01:08:46Z",
+      "pushed_at": "2026-11-22T03:30:19Z"
+    },
+    {
+      "repo": "deecalov/tourkit",
+      "url": "https://github.com/deecalov/tourkit",
+      "stars": 3,
+      "description": "Lightweight, dependency-free product tours, onboarding walkthroughs and contextual hints. MIT-licensed, accessible, framework-agnostic.",
+      "topics": [],
+      "language": "TypeScript",
+      "created_at": "2026-11-16T10:12:35Z",
+      "pushed_at": "2026-11-17T20:28:19Z"
+    },
+    {
+      "repo": "HGCollier/Blazix",
+      "url": "https://github.com/HGCollier/Blazix",
+      "stars": 3,
+      "description": "Headless, accessible Blazor primitives on NuGet, plus a .NET CLI that copies styled Tailwind components into your project as source you own. Supports Server, WebAssembly and Auto render modes. No Node…",
+      "topics": [],
+      "language": "C#",
+      "created_at": "2026-11-21T21:23:04Z",
+      "pushed_at": "2026-11-22T22:22:09Z"
+    }
+  ],
+  "rising": [
+    {
+      "repo": "opendataloader-project/opendataloader-pdf",
+      "url": "https://github.com/opendataloader-project/opendataloader-pdf",
+      "stars": 30359,
+      "description": "PDF Parser for AI-ready data. Automate PDF accessibility. Open-source.",
+      "topics": [
+        "a11y",
+        "accessibility",
+        "ai",
+        "bounding-box",
+        "document-parsing",
+        "eaa",
+        "html",
+        "json",
+        "markdown",
+        "ocr",
+        "ocr-recognition",
+        "pdf",
+        "pdf-accessibility",
+        "pdf-converter",
+        "pdf-extraction",
+        "pdf-parser",
+        "pdf-ua",
+        "rag",
+        "tables",
+        "tagged-pdf"
+      ],
+      "language": "Java",
+      "created_at": "2025-05-13T05:48:02Z",
+      "pushed_at": "2026-11-22T23:49:40Z"
+    },
+    {
+      "repo": "shipshapecode/shepherd",
+      "url": "https://github.com/shipshapecode/shepherd",
+      "stars": 13838,
+      "description": "Guide your users through a tour of your app",
+      "topics": [
+        "accessibility",
+        "guided-tour",
+        "hacktoberfest",
+        "javascript",
+        "onboarding",
+        "product-tour",
+        "react",
+        "shepherd",
+        "tooltip",
+        "tour",
+        "typescript",
+        "user-onboarding",
+        "walkthrough"
+      ],
+      "language": "JavaScript",
+      "created_at": "2013-12-17T06:30:27Z",
+      "pushed_at": "2026-11-22T21:26:24Z"
+    },
+    {
+      "repo": "wangzan101/Mika",
+      "url": "https://github.com/wangzan101/Mika",
+      "stars": 9631,
+      "description": "An on-device AI agent for Android that operates apps and the web to get things done for you.",
+      "topics": [
+        "accessibility",
+        "ai-agent",
+        "android",
+        "automation",
+        "jetpack-compose",
+        "kotlin",
+        "llm",
+        "mobile-agent"
+      ],
+      "language": "Kotlin",
+      "created_at": "2026-10-29T14:34:07Z",
+      "pushed_at": "2026-11-22T18:21:21Z"
+    },
+    {
+      "repo": "ariakit/ariakit",
+      "url": "https://github.com/ariakit/ariakit",
+      "stars": 8645,
+      "description": "Toolkit with accessible components, styles, and examples for your next web app",
+      "topics": [
+        "a11y",
+        "accessibility",
+        "accessible",
+        "aria",
+        "ariakit",
+        "components",
+        "css",
+        "react",
+        "reactjs",
+        "tailwindcss",
+        "wai-aria"
+      ],
+      "language": "TypeScript",
+      "created_at": "2017-09-19T22:00:42Z",
+      "pushed_at": "2026-11-22T23:44:49Z"
+    },
+    {
+      "repo": "grommet/grommet",
+      "url": "https://github.com/grommet/grommet",
+      "stars": 8351,
+      "description": "a react-based framework that provides accessibility, modularity, responsiveness, and theming in a tidy package",
+      "topics": [
+        "a11y",
+        "babel",
+        "design-system",
+        "grommet",
+        "javascript",
+        "react",
+        "ux-framework"
+      ],
+      "language": "JavaScript",
+      "created_at": "2015-03-24T08:54:10Z",
+      "pushed_at": "2026-11-20T23:20:44Z"
+    },
+    {
+      "repo": "vercel-labs/ui",
+      "url": "https://github.com/vercel-labs/ui",
+      "stars": 6551,
+      "description": "A library of behaviors for agents to build the next generation of user interfaces.",
+      "topics": [
+        "accessibility",
+        "agent",
+        "agents",
+        "ai",
+        "aria",
+        "behaviors",
+        "component",
+        "component-library",
+        "headless",
+        "mcp",
+        "react",
+        "solid",
+        "svelte",
+        "vue",
+        "web-components",
+        "webmcp"
+      ],
+      "language": "TypeScript",
+      "created_at": "2026-10-26T17:39:27Z",
+      "pushed_at": "2026-11-22T19:13:51Z"
+    },
+    {
+      "repo": "chakra-ui/zag",
+      "url": "https://github.com/chakra-ui/zag",
+      "stars": 5290,
+      "description": "Build your design system in React, Solid, Vue, Svelte or Vanilla. Powered by finite state machines",
+      "topics": [
+        "a11y",
+        "accessibility",
+        "agnostic",
+        "component",
+        "design-systems",
+        "headless",
+        "headlessui",
+        "library",
+        "primitives",
+        "react",
+        "solid",
+        "state-machines",
+        "svelte",
+        "sveltejs",
+        "ui",
+        "ui-components",
+        "ui-kit",
+        "universal",
+        "vue",
+        "xstate"
+      ],
+      "language": "TypeScript",
+      "created_at": "2021-07-07T11:38:07Z",
+      "pushed_at": "2026-11-22T20:13:05Z"
+    },
+    {
+      "repo": "satnaing/astro-paper",
+      "url": "https://github.com/satnaing/astro-paper",
+      "stars": 5226,
+      "description": "A minimal, accessible and SEO-friendly Astro blog theme.",
+      "topics": [
+        "a11y",
+        "accessibility",
+        "astro",
+        "astro-theme",
+        "astro-themes",
+        "blog",
+        "jamstack",
+        "markdown",
+        "ssg",
+        "static-site",
+        "static-site-generator",
+        "tailwindcss",
+        "template",
+        "theme",
+        "typescript"
+      ],
+      "language": "Astro",
+      "created_at": "2022-09-08T12:46:37Z",
+      "pushed_at": "2026-11-21T08:47:39Z"
+    },
+    {
+      "repo": "britecharts/britecharts",
+      "url": "https://github.com/britecharts/britecharts",
+      "stars": 3722,
+      "description": "Finished, accessible charts that any page, and any agent, can add with one script tag or one validated JSON config.",
+      "topics": [
+        "a11y",
+        "accessibility",
+        "britecharts",
+        "chart",
+        "charting-library",
+        "charts",
+        "d3",
+        "d3js",
+        "dark-mode",
+        "data-visualization",
+        "dataviz",
+        "javascript",
+        "json-schema",
+        "react",
+        "react-charts",
+        "svg",
+        "typescript",
+        "visualization"
+      ],
+      "language": "TypeScript",
+      "created_at": "2015-05-19T22:42:39Z",
+      "pushed_at": "2026-11-22T19:56:55Z"
+    },
+    {
+      "repo": "omgovich/react-colorful",
+      "url": "https://github.com/omgovich/react-colorful",
+      "stars": 3565,
+      "description": "🎨 A tiny (3,1 KB) color picker component for React and Preact apps",
+      "topics": [
+        "a11y",
+        "color",
+        "color-picker",
+        "hacktoberfest",
+        "hex",
+        "hooks",
+        "picker",
+        "preact",
+        "react",
+        "react-component",
+        "tiny",
+        "typescript-support",
+        "zero-dependency"
+      ],
+      "language": "JavaScript",
+      "created_at": "2020-07-23T10:25:57Z",
+      "pushed_at": "2026-11-20T18:36:57Z"
+    },
+    {
+      "repo": "nvaccess/nvda",
+      "url": "https://github.com/nvaccess/nvda",
+      "stars": 2692,
+      "description": "NVDA, the free and open source Screen Reader for Microsoft Windows",
+      "topics": [
+        "accessibility",
+        "blind",
+        "screen-reader"
+      ],
+      "language": "Python",
+      "created_at": "2015-11-10T03:47:11Z",
+      "pushed_at": "2026-11-22T23:03:47Z"
+    },
+    {
+      "repo": "Fate-Grand-Automata/FGA",
+      "url": "https://github.com/Fate-Grand-Automata/FGA",
+      "stars": 2445,
+      "description": "Auto-battle app for F/GO Android",
+      "topics": [
+        "accessibility",
+        "android",
+        "fate",
+        "fgo",
+        "kotlin",
+        "mediaprojection",
+        "opencv"
+      ],
+      "language": "Kotlin",
+      "created_at": "2020-03-06T10:28:35Z",
+      "pushed_at": "2026-11-22T19:58:18Z"
+    },
+    {
+      "repo": "peteonrails/voxtype",
+      "url": "https://github.com/peteonrails/voxtype",
+      "stars": 1816,
+      "description": "Voice-to-text with push-to-talk for Wayland compositors",
+      "topics": [
+        "accessibility",
+        "dictation",
+        "gnome",
+        "hyprland",
+        "kde",
+        "linux",
+        "offline",
+        "push-to-talk",
+        "rust",
+        "speech-recognition",
+        "speech-to-text",
+        "sway",
+        "voice-to-text",
+        "voice-typing",
+        "wayland",
+        "whisper",
+        "whisper-cpp"
+      ],
+      "language": "Rust",
+      "created_at": "2025-11-28T12:54:32Z",
+      "pushed_at": "2026-11-22T23:29:16Z"
+    },
+    {
+      "repo": "ankit/stylebot",
+      "url": "https://github.com/ankit/stylebot",
+      "stars": 1718,
+      "description": "Restyle any website",
+      "topics": [
+        "accessibility",
+        "chrome",
+        "chrome-extension",
+        "css",
+        "custom-css",
+        "dark-mode",
+        "design",
+        "javascript",
+        "readability",
+        "remove-ads",
+        "stylebot"
+      ],
+      "language": "TypeScript",
+      "created_at": "2010-05-01T18:03:02Z",
+      "pushed_at": "2026-11-22T18:38:55Z"
+    },
+    {
+      "repo": "incluud/accessible-astro-starter",
+      "url": "https://github.com/incluud/accessible-astro-starter",
+      "stars": 1196,
+      "description": "An Accessible, WCAG compliant Starter Theme for Astro 6+ including several accessibility features such as, better focus-outline, landmarks, semantics, interactive components and skip-link navigation. …",
+      "topics": [
+        "a11y",
+        "accessibility",
+        "astro",
+        "blog",
+        "darkmode",
+        "dynamic-routes",
+        "eslint",
+        "javascript",
+        "prettier",
+        "sass",
+        "skip-links",
+        "tailwindcss",
+        "template",
+        "theme",
+        "typescript",
+        "utility-classes",
+        "wcag"
+      ],
+      "language": "Astro",
+      "created_at": "2021-08-01T07:37:35Z",
+      "pushed_at": "2026-11-21T09:28:26Z"
+    },
+    {
+      "repo": "houmain/keymapper",
+      "url": "https://github.com/houmain/keymapper",
+      "stars": 1187,
+      "description": "A cross-platform context-aware key remapper.",
+      "topics": [
+        "accessibility",
+        "automation",
+        "context-awareness",
+        "cross-platform",
+        "keyboard-layout",
+        "keyboard-shortcuts",
+        "keymapper",
+        "productivity",
+        "wayland"
+      ],
+      "language": "C++",
+      "created_at": "2019-03-24T09:57:51Z",
+      "pushed_at": "2026-11-22T20:27:02Z"
+    },
+    {
+      "repo": "cypress-io/cypress-documentation",
+      "url": "https://github.com/cypress-io/cypress-documentation",
+      "stars": 1050,
+      "description": "Cypress Documentation for the Cypress App, API, Cypress Cloud, UI Coverage and Cypress Accessibility.",
+      "topics": [
+        "accessibility",
+        "accessibility-testing",
+        "api",
+        "cypress",
+        "documentation",
+        "examples",
+        "faq",
+        "guides",
+        "how-to",
+        "integrations",
+        "plugins",
+        "ui",
+        "ui-coverage"
+      ],
+      "language": "TypeScript",
+      "created_at": "2016-01-11T04:40:50Z",
+      "pushed_at": "2026-11-22T23:20:00Z"
+    },
+    {
+      "repo": "yamada-ui/yamada-ui",
+      "url": "https://github.com/yamada-ui/yamada-ui",
+      "stars": 1033,
+      "description": "React UI components of the Yamada, by the Yamada, for the Yamada built with React and Emotion.",
+      "topics": [
+        "a11y",
+        "animation",
+        "animation-css",
+        "dark-mode",
+        "emotion",
+        "framer-motion",
+        "react",
+        "responsive-design",
+        "ui",
+        "ui-components",
+        "ui-design",
+        "ui-library",
+        "uikit",
+        "yamada-ui"
+      ],
+      "language": "TypeScript",
+      "created_at": "2022-10-06T13:31:56Z",
+      "pushed_at": "2026-11-22T19:14:06Z"
+    },
+    {
+      "repo": "ooade/NextSimpleStarter",
+      "url": "https://github.com/ooade/NextSimpleStarter",
+      "stars": 949,
+      "description": ":whale: Simple and Accessible PWA boilerplate with Nextjs 15 and MUI",
+      "topics": [
+        "a11y",
+        "accessibility",
+        "material-ui",
+        "nextjs",
+        "pwa-boilerplate",
+        "react-hooks"
+      ],
+      "language": "JavaScript",
+      "created_at": "2017-01-24T15:15:43Z",
+      "pushed_at": "2026-11-22T21:20:21Z"
+    },
+    {
+      "repo": "agent-sh/computer-use-linux",
+      "url": "https://github.com/agent-sh/computer-use-linux",
+      "stars": 920,
+      "description": "Native Linux desktop control for AI agents (MCP, Pi, CLI): semantic AT-SPI trees, screenshots, window targeting, and input across GNOME, KDE, Hyprland, niri, COSMIC, i3, Sway, labwc and other wlroots …",
+      "topics": [
+        "accessibility",
+        "agent",
+        "ai",
+        "at-spi",
+        "claude",
+        "codex",
+        "computer-use",
+        "gnome",
+        "hermes-agent",
+        "hyprland",
+        "kde",
+        "linux",
+        "llm",
+        "mcp",
+        "rust",
+        "skill",
+        "sway",
+        "wayland",
+        "x11",
+        "ydotool"
+      ],
+      "language": "Rust",
+      "created_at": "2026-05-13T20:56:23Z",
+      "pushed_at": "2026-11-22T20:56:13Z"
+    },
+    {
+      "repo": "qwikifiers/qwik-ui",
+      "url": "https://github.com/qwikifiers/qwik-ui",
+      "stars": 694,
+      "description": "Qwik's Headless and styled component library",
+      "topics": [
+        "a11y",
+        "headless",
+        "qwik",
+        "qwik-city",
+        "qwik-framework",
+        "styled",
+        "tailwind",
+        "ui"
+      ],
+      "language": "TypeScript",
+      "created_at": "2022-10-03T22:17:10Z",
+      "pushed_at": "2026-11-22T20:21:27Z"
+    },
+    {
+      "repo": "focus-trap/tabbable",
+      "url": "https://github.com/focus-trap/tabbable",
+      "stars": 628,
+      "description": "Find descendants of a DOM node that are in the tab order",
+      "topics": [
+        "a11y",
+        "dependabot",
+        "focus-trap",
+        "focusable"
+      ],
+      "language": "JavaScript",
+      "created_at": "2015-08-02T20:37:22Z",
+      "pushed_at": "2026-11-22T14:52:13Z"
+    },
+    {
+      "repo": "incluud/accessible-astro-components",
+      "url": "https://github.com/incluud/accessible-astro-components",
+      "stars": 581,
+      "description": "A collection of accessible components for Astro projects with built-in ARIA attributes, keyboard navigation and interactive elements. Easy to implement and customize to your needs.",
+      "topics": [
+        "a11y",
+        "accessibility",
+        "astro",
+        "components",
+        "css",
+        "html",
+        "library",
+        "typescript",
+        "wcag"
+      ],
+      "language": "Astro",
+      "created_at": "2021-08-15T07:19:26Z",
+      "pushed_at": "2026-11-22T13:43:45Z"
+    },
+    {
+      "repo": "appica-dev/appica-ui",
+      "url": "https://github.com/appica-dev/appica-ui",
+      "stars": 504,
+      "description": "A beautifully styled UI component library for building accessible, modern web applications and scalable design systems.",
+      "topics": [
+        "a11y",
+        "accessibility",
+        "base-ui",
+        "component-library",
+        "dark-mode",
+        "design-system",
+        "react",
+        "react-components",
+        "rtl",
+        "tailwindcss",
+        "typescript",
+        "ui-components",
+        "ui-library",
+        "wai-aria"
+      ],
+      "language": "TypeScript",
+      "created_at": "2026-07-09T18:58:55Z",
+      "pushed_at": "2026-11-21T13:58:43Z"
+    },
+    {
+      "repo": "DresdenGman/AIGlasses_for_navigation",
+      "url": "https://github.com/DresdenGman/AIGlasses_for_navigation",
+      "stars": 486,
+      "description": "Open-source, sub-$35 AI glasses and Lifelog, an all-day memory app — built on one rule: stay silent or say 'uncertain' instead of guessing. Printable enclosure, community build kit.",
+      "topics": [
+        "3d-printing",
+        "a11y",
+        "accessibility",
+        "ai-for-good",
+        "assistive-technology",
+        "blind",
+        "computer-vision",
+        "fastapi",
+        "open-hardware",
+        "smart-glasses",
+        "visually-impaired",
+        "wearable"
+      ],
+      "language": "TypeScript",
+      "created_at": "2025-12-09T07:10:57Z",
+      "pushed_at": "2026-11-21T13:34:14Z"
+    },
+    {
+      "repo": "toyota-connected/ivi-homescreen",
+      "url": "https://github.com/toyota-connected/ivi-homescreen",
+      "stars": 404,
+      "description": "Flutter Linux C++ embedder for desktop and embedded/automotive displays — Wayland, DRM/KMS, EGL, Vulkan (incl. zero-copy dma-buf), and software backends",
+      "topics": [
+        "accessibility",
+        "automotive",
+        "cpp",
+        "dart",
+        "dma-buf",
+        "drm-kms-egl",
+        "drm-kms-vulkan",
+        "embedded-flutter",
+        "embedded-linux",
+        "flutter",
+        "flutter-embedder",
+        "impeller",
+        "ivi",
+        "raspberry-pi",
+        "steam-deck",
+        "vulkan",
+        "wayland",
+        "wayland-egl",
+        "wayland-vulkan",
+        "yocto"
+      ],
+      "language": "C++",
+      "created_at": "2021-08-31T22:16:24Z",
+      "pushed_at": "2026-11-22T22:14:07Z"
+    },
+    {
+      "repo": "CMSgov/design-system",
+      "url": "https://github.com/CMSgov/design-system",
+      "stars": 375,
+      "description": "Open source design and front-end development resources for creating Section 508 compliant, responsive, and consistent websites.",
+      "topics": [
+        "a11y",
+        "civic-tech",
+        "css",
+        "design-system",
+        "dotgov",
+        "government",
+        "government-tech",
+        "guidelines",
+        "react",
+        "sass",
+        "section-508",
+        "utility-classes"
+      ],
+      "language": "TypeScript",
+      "created_at": "2017-02-07T03:13:01Z",
+      "pushed_at": "2026-11-20T21:55:28Z"
+    },
+    {
+      "repo": "nuxt/hints",
+      "url": "https://github.com/nuxt/hints",
+      "stars": 348,
+      "description": "Nuxt module that shows hints for aspects of your application such as Performance, A11Y, Security, and more!",
+      "topics": [
+        "a11y",
+        "nuxt",
+        "nuxt-module",
+        "performance",
+        "web-vitals"
+      ],
+      "language": "TypeScript",
+      "created_at": "2023-09-07T08:04:34Z",
+      "pushed_at": "2026-11-22T16:27:35Z"
+    },
+    {
+      "repo": "squirrelscan/squirrelscan",
+      "url": "https://github.com/squirrelscan/squirrelscan",
+      "stars": 332,
+      "description": "The website QA tool for your coding agent. 350+ audit rules across SEO, performance, security, accessibility and agent experience.",
+      "topics": [
+        "accessibility",
+        "agent",
+        "agent-skills",
+        "ai-agents",
+        "audit",
+        "claude-code",
+        "cli",
+        "geo",
+        "llm",
+        "mcp",
+        "mcp-server",
+        "performance",
+        "security",
+        "seo",
+        "seo-audit",
+        "technical-seo",
+        "web-performance",
+        "websecurity",
+        "website",
+        "website-audit"
+      ],
+      "language": "TypeScript",
+      "created_at": "2026-01-02T21:24:50Z",
+      "pushed_at": "2026-11-22T23:12:55Z"
+    },
+    {
+      "repo": "ghorbelhamdi/buddy-android",
+      "url": "https://github.com/ghorbelhamdi/buddy-android",
+      "stars": 318,
+      "description": "Android AI assistant in a floating bubble: Claude Code, Codex, OpenCode, Gemini (Antigravity CLI) or Grok use your phone for you — read the screen, tap, type. Runs on your own plan, open source, no ro…",
+      "topics": [
+        "accessibility",
+        "ai-agent",
+        "ai-assistant",
+        "android",
+        "android-app",
+        "android-automation",
+        "antigravity",
+        "chatgpt",
+        "claude",
+        "claude-code",
+        "codex",
+        "computer-use",
+        "gemini",
+        "grok",
+        "llm",
+        "mcp",
+        "mcp-server",
+        "no-root",
+        "opencode",
+        "phone-automation"
+      ],
+      "language": "Java",
+      "created_at": "2026-10-07T12:12:13Z",
+      "pushed_at": "2026-11-22T18:15:54Z"
+    },
+    {
+      "repo": "nuxt/a11y",
+      "url": "https://github.com/nuxt/a11y",
+      "stars": 234,
+      "description": "Nuxt module to provide accessibility hinting and utilities.",
+      "topics": [
+        "a11y",
+        "accessibility",
+        "nuxt",
+        "nuxt-module"
+      ],
+      "language": "TypeScript",
+      "created_at": "2023-09-17T20:53:28Z",
+      "pushed_at": "2026-11-22T14:23:54Z"
+    },
+    {
+      "repo": "felix-berlin/astro-breadcrumbs",
+      "url": "https://github.com/felix-berlin/astro-breadcrumbs",
+      "stars": 231,
+      "description": "Well configurable breadcrumb component for Astro.js. Create breadcrumbs completely dynamically or specify exactly how they should look.",
+      "topics": [
+        "a11y",
+        "astrojs",
+        "breadcrumbs",
+        "breadcrumbs-generator",
+        "css",
+        "navigation",
+        "sass",
+        "scss",
+        "structured-data",
+        "ui",
+        "webcomponent",
+        "withastro",
+        "zero-config"
+      ],
+      "language": "TypeScript",
+      "created_at": "2022-11-25T16:23:18Z",
+      "pushed_at": "2026-11-20T18:11:42Z"
+    },
+    {
+      "repo": "saurabhav88/EnviousWispr",
+      "url": "https://github.com/saurabhav88/EnviousWispr",
+      "stars": 228,
+      "description": "Free, on-device AI dictation and meeting notes for macOS. Sub-second dictation with Parakeet and Whisper on Apple Silicon, plus optional AI polish. EnviousMeet (Beta): record calls with no bot, get wh…",
+      "topics": [
+        "accessibility",
+        "ai-notetaker",
+        "apple-silicon",
+        "coreml",
+        "dictation",
+        "macos",
+        "meeting-notes",
+        "meeting-transcription",
+        "on-device-ai",
+        "open-source",
+        "parakeet",
+        "privacy",
+        "productivity",
+        "speaker-diarization",
+        "speech-to-text",
+        "swift",
+        "voice-typing",
+        "whisper"
+      ],
+      "language": "Swift",
+      "created_at": "2026-02-18T23:28:05Z",
+      "pushed_at": "2026-11-22T23:39:47Z"
+    },
+    {
+      "repo": "zetxek/adritian-free-hugo-theme",
+      "url": "https://github.com/zetxek/adritian-free-hugo-theme",
+      "stars": 228,
+      "description": "Adritian - High performance Hugo Theme for Personal Websites. With job experience, portfolio, dark/light theme, blog, multi-language and best frontend practices out of the box.",
+      "topics": [
+        "accessibility",
+        "blog",
+        "bootstrap",
+        "dark-mode",
+        "hacktoberfest",
+        "hugo",
+        "hugo-theme",
+        "i18n",
+        "landing-page",
+        "multilingual",
+        "personal-website",
+        "portfolio",
+        "responsive",
+        "rtl",
+        "seo",
+        "static-site-generator",
+        "theme",
+        "website-template"
+      ],
+      "language": "TypeScript",
+      "created_at": "2020-05-05T13:25:13Z",
+      "pushed_at": "2026-11-22T20:23:46Z"
+    },
+    {
+      "repo": "nuxt-modules/html-validator",
+      "url": "https://github.com/nuxt-modules/html-validator",
+      "stars": 205,
+      "description": "HTML validation for Nuxt",
+      "topics": [
+        "a11y",
+        "hacktoberfest",
+        "html",
+        "html-validate",
+        "module",
+        "nuxt",
+        "validation"
+      ],
+      "language": "TypeScript",
+      "created_at": "2020-10-28T15:35:49Z",
+      "pushed_at": "2026-11-22T14:25:33Z"
+    }
+  ],
+  "awesome": [],
+  "failures": []
+}
