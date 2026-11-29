@@ -149,3 +149,20 @@ type: repo
 | 2026-11-22 | [tobi/shopify-storefront-ux-sdk](https://github.com/tobi/shopify-storefront-ux-sdk) | 4 | TypeScript | UI ライブラリ | accessible・agent-ready な Shopify storefront コンポーネント |
 | 2026-11-22 | [HGCollier/Blazix](https://github.com/HGCollier/Blazix) | 3 | C# | UI ライブラリ | headless・accessible な Blazor primitives |
 | 2026-11-22 | [Muratuzun0/qa-guardian](https://github.com/Muratuzun0/qa-guardian) | 5 | TypeScript | テスト | web テスト・a11y チェック・API smoke test の CLI |
+| 2026-11-29 | [Niruthiya04/echomind-voice-assistant](https://github.com/Niruthiya04/echomind-voice-assistant) | 210 | HTML | 支援技術 | ローカル完結の音声メモ assistant (聴覚支援を topic に挙げる) |
+| 2026-11-29 | [Godswill1234-ux/pursr-qa-tool](https://github.com/Godswill1234-ux/pursr-qa-tool) | 212 | HTML | テスト | 視覚 QA・a11y 監査・MCP ツール |
+| 2026-11-29 | [matheusmongarde/chicote](https://github.com/matheusmongarde/chicote) | 40 | JavaScript | AI / skill | サイト制作の agent skill (a11y を含む) |
+| 2026-11-29 | [DejavuMoe/hugo-theme-icy](https://github.com/DejavuMoe/hugo-theme-icy) | 34 | JavaScript | テーマ | Hugo テーマ |
+| 2026-11-29 | [neverresetbr/iconicpink-blue](https://github.com/neverresetbr/iconicpink-blue) | 32 | Python | ゲーム | Xbox のアイコンを PC のキー表示に置き換える |
+| 2026-11-29 | [AgriciDaniel/on-page-vision-pro](https://github.com/AgriciDaniel/on-page-vision-pro) | 22 | TypeScript | テスト | CRO・a11y・SEO の page 監査 |
+| 2026-11-29 | [ydj515/ui-pattern-atlas](https://github.com/ydj515/ui-pattern-atlas) | 16 | TypeScript | UI ライブラリ | UI パターン集 (React / Tailwind) |
+| 2026-11-29 | [Ali-Aref/AfghanistanProvinceChart](https://github.com/Ali-Aref/AfghanistanProvinceChart) | 8 | TypeScript | UI ライブラリ | アクセシブルな地図・choropleth |
+| 2026-11-29 | [devvinish/vin-ui](https://github.com/devvinish/vin-ui) | 6 | TypeScript | UI ライブラリ | 63 コンポーネントの UI ライブラリ |
+| 2026-11-29 | [Kaspler/wavescribe](https://github.com/Kaspler/wavescribe) | 6 | Python | 支援技術 | ラジオの音声を offline で文字起こし・翻訳 |
+| 2026-11-29 | [Flameborn/basil](https://github.com/Flameborn/basil) | 5 | Swift | 支援技術 | macOS 用の accessible な dual-pane ファイルマネージャ |
+| 2026-11-29 | [devinprater/VoxDeck](https://github.com/devinprater/VoxDeck) | 4 | Kotlin | 支援技術 | 音声ゲーム向けの screen-reader-first Android launcher |
+| 2026-11-29 | [egoist/solid-base](https://github.com/egoist/solid-base) | 4 | TypeScript | UI ライブラリ | SolidJS 2 の unstyled accessible components |
+| 2026-11-29 | [xhacker5000/macos-ax-mcp](https://github.com/xhacker5000/macos-ax-mcp) | 4 | Swift | AI / アクセシビリティツリー | 手元の Chrome を agent に使わせる macOS 用 MCP サーバー |
+| 2026-11-29 | [konstantinosbotonakis/agent-computer-use](https://github.com/konstantinosbotonakis/agent-computer-use) | 3 | JavaScript | AI / アクセシビリティツリー | Chrome 拡張と macOS Accessibility API で agent に実アプリを使わせる |
+| 2026-11-29 | [jankammerath/AgenticAndroid](https://github.com/jankammerath/AgenticAndroid) | 3 | Rust | AI / アクセシビリティツリー | Android の Accessibility Services で操作する agent |
+| 2026-11-29 | [diasgarcia/audile](https://github.com/diasgarcia/audile) | 3 | TypeScript | 支援技術 | TTS と OCR による読み上げ |

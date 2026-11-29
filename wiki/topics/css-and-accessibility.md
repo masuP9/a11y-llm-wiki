@@ -1,8 +1,8 @@
 ---
 title: CSS とアクセシビリティ
 type: topic
-updated: 2026-11-01
-sources: [raw/2026-09-30, raw/2026-10-04, raw/2026-10-11, raw/2026-10-18, raw/2026-10-25, raw/2026-11-01]
+updated: 2026-11-29
+sources: [raw/2026-09-30, raw/2026-10-04, raw/2026-10-11, raw/2026-10-18, raw/2026-10-25, raw/2026-11-01, raw/2026-11-29]
 ---
 # CSS とアクセシビリティ
 
@@ -16,6 +16,8 @@ CSSWG の提案のうち、アクセシビリティに関わるもの (`a11y-tra
 - **css-overflow-5 の scroll marker**: APA の PaulG は、ARIA が必要な本格的な作り方と並んで CSS だけの簡易な道ができることを懸念している。アクセシビリティ上の注意の節を後で見直す ([APA 2026-09-23](https://www.w3.org/2026/09/23-apa-minutes.html)、[w3c/a11y-tracking#353](https://github.com/w3c/a11y-tracking/issues/353)、[#354](https://github.com/w3c/a11y-tracking/issues/354))。
 
 ## 最近の動き
+
+- 2026-11-25 APA WG ([議事録](https://www.w3.org/2026/11/25-apa-minutes.html)): CSS color-adjust の backplate について、author がヒントを出し user agent が上書きできる形でよいかを議論。matatk と PaulG が担当で、forced colors mode での既定値に関する Sarah Higley らのコメントの確認が残る。RESOLUTION なし。
 
 - 2026-10-26 Safari 27.2 の Customizable Select: `::field-content` 疑似要素の追加と `appearance: base-select` の既定スタイルの調整 ([WebKit Blog](https://webkit.org/blog/18515/webkit-features-for-safari-27-2/))。
 - 2026-11 CSSWG の a11y-tracker 付き Issue: `prefers-bold-text` が 14 コメントで更新 ([w3c/csswg-drafts#14477](https://github.com/w3c/csswg-drafts/issues/14477))、`content` の alt と画像の読み込み失敗 ([#218](https://github.com/w3c/csswg-drafts/issues/218))、css-image-animation の role / state の AAPI への伝達 ([#13784](https://github.com/w3c/csswg-drafts/issues/13784))、broken image の表示 ([#2832](https://github.com/w3c/csswg-drafts/issues/2832) は close)。

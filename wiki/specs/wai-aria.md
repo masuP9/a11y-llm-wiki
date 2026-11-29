@@ -2,8 +2,8 @@
 title: WAI-ARIA と AAM
 type: spec
 status: ED
-updated: 2026-11-22
-sources: [raw/2026-09-30, raw/2026-10-04, raw/2026-10-11, raw/2026-10-18, raw/2026-10-25, raw/2026-11-01, raw/2026-11-08, raw/2026-11-15, raw/2026-11-22]
+updated: 2026-11-29
+sources: [raw/2026-09-30, raw/2026-10-04, raw/2026-10-11, raw/2026-10-18, raw/2026-10-25, raw/2026-11-01, raw/2026-11-08, raw/2026-11-15, raw/2026-11-22, raw/2026-11-29]
 ---
 # WAI-ARIA と AAM
 
@@ -15,6 +15,8 @@ WAI-ARIA 1.3 と、HTML-AAM などのマッピング仕様。ARIA WG が担当�
 - ARIA WG の新しい charter 案が出ており、APA が水平レビューした ([APA 2026-09-23](https://www.w3.org/2026/09/23-apa-minutes.html)、[w3c/strategy#571](https://github.com/w3c/strategy/issues/571))。
 
 ## 最近の動き
+
+- 2026-11-23〜11-29: ARIA role の大文字小文字の扱いを明確にする PR が merge ([w3c/aria#2838](https://github.com/w3c/aria/pull/2838)、[#2548](https://github.com/w3c/aria/issues/2548) を close)。ACT-Rules 側は反映を検討する Issue を起票 ([act-rules#2477](https://github.com/act-rules/act-rules.github.io/issues/2477))。editorial の merge: role image の文言 ([#2994](https://github.com/w3c/aria/pull/2994))、main/banner/contentinfo の note ([#2948](https://github.com/w3c/aria/pull/2948))。新規: image role は名前が必須という clarification ([#2995](https://github.com/w3c/aria/pull/2995))、暗黙の combobox role で必須の `aria-expanded` を満たせない問題 ([#2996](https://github.com/w3c/aria/issues/2996))、date / datetime-local の ATK mapping を DATE_EDITOR にする PR ([#2991](https://github.com/w3c/aria/pull/2991))、`datalist` mapping の対象が要素かポップアップか ([w3c/html-aam#622](https://github.com/w3c/html-aam/issues/622))、aria-hidden の変更イベントの誤り ([w3c/core-aam#275](https://github.com/w3c/core-aam/issues/275))。ACT-Rules の ARIA 1.3 移行をまとめる PR が出た ([act-rules#2478](https://github.com/act-rules/act-rules.github.io/pull/2478)。全体が揃うまで merge しない)。APG: PR 作成を Netlify に移す PR ([w3c/aria-practices#3493](https://github.com/w3c/aria-practices/pull/3493))。この週の ARIA WG 議事録は収集結果に無い。
 
 - 2026-11-19 ARIA WG ([議事録](https://www.w3.org/2026/11/19-aria-minutes.html)): RESOLUTION 行なし。`a` に新しいウィンドウで開くことを示す手段を求める PR について、jcraig は ARIA に相当するものが無く author は target 属性が必要になると述べた。href の無い `a` の link role mapping ([w3c/aria#2863](https://github.com/w3c/aria/pull/2863)) は deep dive でなく議論として扱い、提案が出るまで agenda に残す。deep dive は radiogroup の posinset/setsize を 12-03 に予定。Section 7 (Accessibility Tree) の記述を DOM node 以外に広げる件 ([#2938](https://github.com/w3c/aria/issues/2938)) は pkra が担当。text node と allowed accessibility child roles ([#2836](https://github.com/w3c/aria/issues/2836)) では、listbox / group 下の text node が重複読み上げを起こしうるという指摘があり、caption role 案や、group を label する text node のみ許可する案が出たが、author の負担への懸念から結論は出ていない。jamesn が実害の有無を調査する。
 - 2026-11-16〜11-22 (w3c/aria): [#2929](https://github.com/w3c/aria/pull/2929) (text node と allowed accessibility child roles、16 コメント) が close。[#2990](https://github.com/w3c/aria/pull/2990) で role none が global ARIA 属性を禁止することの clarification を pkra が提案。editorial 修正が複数 merge ([#2986](https://github.com/w3c/aria/pull/2986)、[#2979](https://github.com/w3c/aria/pull/2979)、[#2974](https://github.com/w3c/aria/pull/2974)、[#2977](https://github.com/w3c/aria/pull/2977)、[#2978](https://github.com/w3c/aria/pull/2978))。menu の allowed accessibility children の見直し ([#2989](https://github.com/w3c/aria/issues/2989))、listbox 内 group の扱い ([#2987](https://github.com/w3c/aria/issues/2987)) が起票。[[people/scottaohara]] の role=link を author 向けでない機能とする案 ([#2985](https://github.com/w3c/aria/issues/2985)) は継続。html-aam は `<output>` の AXRoleDescription mapping の Issue ([w3c/html-aam#620](https://github.com/w3c/html-aam/issues/620)) が close。

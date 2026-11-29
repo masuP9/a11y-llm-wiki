@@ -1,8 +1,8 @@
 ---
 title: AI エージェントとアクセシビリティツリー
 type: topic
-updated: 2026-11-22
-sources: [raw/2026-09-30, raw/2026-10-04, raw/2026-10-11, raw/2026-10-18, raw/2026-10-25, raw/2026-11-01, raw/2026-11-15, raw/2026-11-22]
+updated: 2026-11-29
+sources: [raw/2026-09-30, raw/2026-10-04, raw/2026-10-11, raw/2026-10-18, raw/2026-10-25, raw/2026-11-01, raw/2026-11-15, raw/2026-11-22, raw/2026-11-29]
 ---
 # AI エージェントとアクセシビリティツリー
 
@@ -18,6 +18,8 @@ AI エージェント (computer use、ブラウザ操作) が画面を読む手�
 - AI 向けに WCAG に沿ったルールを渡す: [fecarrico/A11Y.md](https://github.com/fecarrico/A11Y.md) (★415、既存リポジトリ)
 
 ## 最近の動き
+
+- 2026-11-23〜11-29: ACT-Rules で ACT 実装を AI ベースのツールに適応させる議論が継続 ([act-rules#2473](https://github.com/act-rules/act-rules.github.io/issues/2473)、3 コメント)。APA は TPAC の議事録の下書きに AI を使い、members がレビューして投稿していると記録した ([APA 議事録](https://www.w3.org/2026/11/25-apa-minutes.html))。新規リポジトリでは macOS の Accessibility API を使う agent 向けツールが複数 ([[repos/discovered]])。
 
 - 2026-11-18 APA WG ([議事録](https://www.w3.org/2026/11/18-apa-minutes.html)): WebMCP グループは safeguards について良好に連携しており、Agentic AI も順調とのこと。提案中の Agentic Web Group Charter (WebMCP を agent identity と delegation に拡張) を APA が review した。RESOLUTION 行なし。
 - 2026-11-17 (w3c/adapt): agentic AI の explainer と Note の整理 PR が merge ([#338](https://github.com/w3c/adapt/pull/338))、agent に必要になりうる Discoverable Destinations として account-settings / accessibility-preferences の Issue が起票 ([#340](https://github.com/w3c/adapt/issues/340)、[#341](https://github.com/w3c/adapt/issues/341))。WAI-Adapt TF の議事録 11-17 は未確認。

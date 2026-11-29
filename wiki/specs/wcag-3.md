@@ -2,8 +2,8 @@
 title: WCAG 3.0
 type: spec
 status: WD
-updated: 2026-11-22
-sources: [raw/2026-09-30, raw/2026-10-04, raw/2026-10-11, raw/2026-10-18, raw/2026-10-25, raw/2026-11-01, raw/2026-11-08, raw/2026-11-15, raw/2026-11-22]
+updated: 2026-11-29
+sources: [raw/2026-09-30, raw/2026-10-04, raw/2026-10-11, raw/2026-10-18, raw/2026-10-25, raw/2026-11-01, raw/2026-11-08, raw/2026-11-15, raw/2026-11-22, raw/2026-11-29]
 ---
 # WCAG 3.0
 
@@ -17,6 +17,9 @@ W3C Accessibility Guidelines 3.0。AGWG が策定中の次世代ガイドライ�
 - 進捗: 要件 198、成熟度ステップ 765 のうち約 28%。最初の snapshot の見込みは 2028-08-31。WCAG 2 にあるものを WCAG 3 の下限とする ([AGWG 2026-09-29 IRC](https://www.w3.org/2026/09/29-ag-irc))。
 
 ## 最近の動き
+
+- 2026-11-23〜11-29 (w3c/wcag3): [[people/rachaelbradley]] が core requirement の基準案の編集 PR を出した ([#983](https://github.com/w3c/wcag3/pull/983)。"Blocker" を "Barrier" に改める編集、実装の難しさに関する要件の削除、文言の明確化。onramp を WCAG 1.0 に倣って整える意向を本文に記載)。alastc の基準 PR ([#980](https://github.com/w3c/wcag3/pull/980)) と reporting tier の PR ([#939](https://github.com/w3c/wcag3/pull/939))、Virtual cursor supported 削除 PR ([#969](https://github.com/w3c/wcag3/pull/969)、"Approved for Merge" ラベル) も更新。外部からの新規 Issue: readable text の既定特性 (text size・typeface・weight・色/contrast) について i18n の観点で意見募集 ([#987](https://github.com/w3c/wcag3/issues/987))、focus indicator を置換なしで除去しても core requirement をすべて満たしてしまう点は意図か ([#984](https://github.com/w3c/wcag3/issues/984))、Focus relevant が static/read-only content を focus order から除く理由 ([#985](https://github.com/w3c/wcag3/issues/985))、captions の誤記が task-critical な指示を変える例 ([#989](https://github.com/w3c/wcag3/issues/989))。"Keyboard operable/accessible" の更新 PR ([#986](https://github.com/w3c/wcag3/pull/986))、ACT rule ページの editorial 修正 ([#988](https://github.com/w3c/wcag3/pull/988))。multi-step process の Issue 6 件 ([#957](https://github.com/w3c/wcag3/issues/957)、[#958](https://github.com/w3c/wcag3/issues/958)、[#959](https://github.com/w3c/wcag3/issues/959)、[#961](https://github.com/w3c/wcag3/issues/961)、[#962](https://github.com/w3c/wcag3/issues/962)、[#963](https://github.com/w3c/wcag3/issues/963)) が close。close の理由は未確認。いずれも議論中で決定ではない。
+- 2026-11-23 COGA TF ([議事録](https://www.w3.org/2026/11/23-coga-minutes.html)): core requirements の基準 survey (Rachael の草案 7.1 節) で、Julie が「現在のツールの有無に基準を結びつけること」に疑問を示した。Rachael が survey の文言を明確にして再送する。Image and Media Alternatives subgroup の MakotoUeki が "Visual non-verbal cues identified in captions" の user needs を COGA に求めた ([w3c/coga#394](https://github.com/w3c/coga/issues/394))。
 
 - 2026-11-17 AGWG ([議事録](https://www.w3.org/2026/11/17-ag-minutes.html)): RESOLUTION 行なし。進捗は残り約 291 ステップ (約 31%)、月次で確認を続け、velocity の評価は 2 月から。Conforming alternative version (CAV) の [w3c/wcag3#950](https://github.com/w3c/wcag3/pull/950) を検討し、CAV がすべての provision を満たす必要があるか、発見方法、equivalence の意味で議論が割れ、合意は記録されていない。reporting level の割り当てでは alastairc が "risk" と "physical harm" の統合と "barrier" / "obstacle" の "blocker" への改名を提案したが、"blocker" に異論が出た。core requirement の基準は explainer に置く方向で、[w3c/wcag3#980](https://github.com/w3c/wcag3/pull/980) が起票された。決議は未採択。
 - 2026-11-16〜11-22 (w3c/wcag3): [w3c/wcag3#978](https://github.com/w3c/wcag3/pull/978) (成熟度ステータスを ACT rules に拡張) と [#982](https://github.com/w3c/wcag3/pull/982) (Matt King による bypass blocks の提案、WIP) が merge。[w3c/wcag3#979](https://github.com/w3c/wcag3/pull/979) は "no or low background audio" を含む「images and media presentation」節の新設案、[#977](https://github.com/w3c/wcag3/issues/977) は "Captions unobstructed" という名称が内容と合わないという指摘 ([[people/scottaohara]])。[#976](https://github.com/w3c/wcag3/issues/976) は errors preventable の assertion を requirement にできるかを問う。いずれも議論中で決定ではない。

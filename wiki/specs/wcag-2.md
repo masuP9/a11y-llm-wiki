@@ -2,8 +2,8 @@
 title: WCAG 2.x
 type: spec
 status: REC
-updated: 2026-11-22
-sources: [raw/2026-09-30, raw/2026-10-04, raw/2026-10-11, raw/2026-10-18, raw/2026-10-25, raw/2026-11-01, raw/2026-11-08, raw/2026-11-15, raw/2026-11-22]
+updated: 2026-11-29
+sources: [raw/2026-09-30, raw/2026-10-04, raw/2026-10-11, raw/2026-10-18, raw/2026-10-25, raw/2026-11-01, raw/2026-11-08, raw/2026-11-15, raw/2026-11-22, raw/2026-11-29]
 ---
 # WCAG 2.x
 
@@ -14,6 +14,8 @@ Web Content Accessibility Guidelines 2.0 / 2.1 / 2.2。リポジトリは [w3c/w
 - backlog task force が WCAG 2 の変更案を出しており、2026-09-29 時点でコメント期間は残り 1 週間。変更案の 1 つは「best practice」という語をやめるもの ([AGWG 2026-09-29 IRC](https://www.w3.org/2026/09/29-ag-irc))。
 
 ## 最近の動き
+
+- 2026-11-23〜11-29: 2.2.2 Pause, Stop, Hide が会議システムの話者表示などの animated real-time indicator に適用されるか、EN 301 549 6.5.5 との関係で問う Issue ([w3c/wcag#5474](https://github.com/w3c/wcag/issues/5474)、4 コメント)。リンク先が消えた場合に 2.4.4 を満たすか ([#5477](https://github.com/w3c/wcag/issues/5477)、close)。1.4.11 の boundary 例の PR ([#5362](https://github.com/w3c/wcag/pull/5362))、音声解説の normative 案 ([#5432](https://github.com/w3c/wcag/pull/5432))、定義の note ([#5465](https://github.com/w3c/wcag/pull/5465)) が更新。スパム Issue 2 件は close。
 
 - 2026-11-16〜11-22 (w3c/wcag): WCAG 2.3 向けの normative PR が継続: 2.2.1 Timing Adjustable の "extend" 句の書き換え ([#5448](https://github.com/w3c/wcag/pull/5448)、14 コメント)、音声解説の余地の問題 ([#5432](https://github.com/w3c/wcag/pull/5432))、定義への note 追加 ([#5465](https://github.com/w3c/wcag/pull/5465))、1.4.9 の名称を "(Enhanced)" に変更 ([#5445](https://github.com/w3c/wcag/pull/5445))。いずれも open で決定ではない。2.5.3 Label in Name の placeholder の扱いを明確化する PR が出た ([#5471](https://github.com/w3c/wcag/pull/5471)、[#855](https://github.com/w3c/wcag/issues/855) を close 予定)。Understanding の "Key Terms" の改名は [#5409](https://github.com/w3c/wcag/issues/5409) で議論。editorial の修正 3 件が merge ([#5457](https://github.com/w3c/wcag/pull/5457)、[#5437](https://github.com/w3c/wcag/pull/5437)、[#5436](https://github.com/w3c/wcag/pull/5436))。AGWG は WCAG 2 の backlog のレビューを呼びかけた ([議事録](https://www.w3.org/2026/11/17-ag-minutes.html))。
 
