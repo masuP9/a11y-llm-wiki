@@ -2,8 +2,8 @@
 title: WCAG 2.x
 type: spec
 status: REC
-updated: 2026-11-29
-sources: [raw/2026-09-30, raw/2026-10-04, raw/2026-10-11, raw/2026-10-18, raw/2026-10-25, raw/2026-11-01, raw/2026-11-08, raw/2026-11-15, raw/2026-11-22, raw/2026-11-29]
+updated: 2026-12-06
+sources: [raw/2026-09-30, raw/2026-10-04, raw/2026-10-11, raw/2026-10-18, raw/2026-10-25, raw/2026-11-01, raw/2026-11-08, raw/2026-11-15, raw/2026-11-22, raw/2026-11-29, raw/2026-12-06]
 ---
 # WCAG 2.x
 
@@ -14,6 +14,8 @@ Web Content Accessibility Guidelines 2.0 / 2.1 / 2.2。リポジトリは [w3c/w
 - backlog task force が WCAG 2 の変更案を出しており、2026-09-29 時点でコメント期間は残り 1 週間。変更案の 1 つは「best practice」という語をやめるもの ([AGWG 2026-09-29 IRC](https://www.w3.org/2026/09/29-ag-irc))。
 
 ## 最近の動き
+
+- 2026-11-30〜12-06 (w3c/wcag): 1.4.5 Understanding の "images of text" の定義の文言を言い換える editorial PR が merge ([#5451](https://github.com/w3c/wcag/pull/5451)。WCAG 2.x Backlog TF での議論に基づく)。zaccesss が techniques の小修正 PR を 4 件出した (F72 / F99 / F49 ([#5486](https://github.com/w3c/wcag/pull/5486))、H2 の矛盾した test procedure ([#5485](https://github.com/w3c/wcag/pull/5485))、"path-dependent" の綴り ([#5484](https://github.com/w3c/wcag/pull/5484))、ARIA27 の存在しない id への `aria-describedby` ([#5483](https://github.com/w3c/wcag/pull/5483)))。[[people/patrickhlauke]] の normative PR が更新: 音声解説 ([#5432](https://github.com/w3c/wcag/pull/5432)、11 コメント)、definition の note ([#5465](https://github.com/w3c/wcag/pull/5465))、contrast の SC に画像内の text を含める ([#5446](https://github.com/w3c/wcag/pull/5446)、Issue [#5447](https://github.com/w3c/wcag/issues/5447))。iOS の three finger zoom が「支援技術」か ([#4717](https://github.com/w3c/wcag/issues/4717)、20 コメント、Response-Only) は close。2.2.2 と real-time indicator ([#5474](https://github.com/w3c/wcag/issues/5474))、2.4.11 と status message ([#5442](https://github.com/w3c/wcag/issues/5442))、Target Size の inline link ([#5384](https://github.com/w3c/wcag/issues/5384)) は議論が継続。いずれも決定は未確認。
 
 - 2026-11-23〜11-29: 2.2.2 Pause, Stop, Hide が会議システムの話者表示などの animated real-time indicator に適用されるか、EN 301 549 6.5.5 との関係で問う Issue ([w3c/wcag#5474](https://github.com/w3c/wcag/issues/5474)、4 コメント)。リンク先が消えた場合に 2.4.4 を満たすか ([#5477](https://github.com/w3c/wcag/issues/5477)、close)。1.4.11 の boundary 例の PR ([#5362](https://github.com/w3c/wcag/pull/5362))、音声解説の normative 案 ([#5432](https://github.com/w3c/wcag/pull/5432))、定義の note ([#5465](https://github.com/w3c/wcag/pull/5465)) が更新。スパム Issue 2 件は close。
 

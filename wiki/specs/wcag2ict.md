@@ -2,8 +2,8 @@
 title: WCAG2ICT
 type: spec
 status: Note
-updated: 2026-11-22
-sources: [raw/2026-09-30, raw/2026-10-04, raw/2026-10-11, raw/2026-10-18, raw/2026-10-25, raw/2026-11-08, raw/2026-11-15, raw/2026-11-22]
+updated: 2026-12-06
+sources: [raw/2026-09-30, raw/2026-10-04, raw/2026-10-11, raw/2026-10-18, raw/2026-10-25, raw/2026-11-08, raw/2026-11-15, raw/2026-11-22, raw/2026-12-06]
 ---
 # WCAG2ICT
 
@@ -15,6 +15,8 @@ WCAG 2 を Web 以外の ICT (文書・ソフトウェア) に当てはめるた
 - AAA を別の節に分ける文書構成の変更も AG WG レビュー中 ([w3c/wcag2ict#900](https://github.com/w3c/wcag2ict/issues/900))。
 
 ## 最近の動き
+
+- 2026-11-30〜12-06: AG WG レビューへの対応として、AAA を別節にした構成に合わせる editorial PR 2 件が merge ([w3c/wcag2ict#1012](https://github.com/w3c/wcag2ict/pull/1012)、[#1013](https://github.com/w3c/wcag2ict/pull/1013))、[#900](https://github.com/w3c/wcag2ict/issues/900) が close。pday1 が AG WG に送る変更点一覧の作成タスクを起票 ([#1014](https://github.com/w3c/wcag2ict/issues/1014))。accessible authentication と他の法的要件の記述 ([#918](https://github.com/w3c/wcag2ict/issues/918)) は議論が継続。
 
 - 2026-11-16〜11-22: AAA 達成基準の WCAG2ICT ガイダンスに関する AG WG Review Issue (約 40 件、例 [#892](https://github.com/w3c/wcag2ict/issues/892)、[#909](https://github.com/w3c/wcag2ict/issues/909)) と、コメント対応の Issue ([#988](https://github.com/w3c/wcag2ict/issues/988)、[#989](https://github.com/w3c/wcag2ict/issues/989)、[#993](https://github.com/w3c/wcag2ict/issues/993)) が一括で close された。editorial 修正 [#1011](https://github.com/w3c/wcag2ict/pull/1011) が merge。close の理由は収集結果からは未確認（推測: AAA 追加版のレビュー完了に伴う整理）。
 

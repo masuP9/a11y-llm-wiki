@@ -166,3 +166,20 @@ type: repo
 | 2026-11-29 | [konstantinosbotonakis/agent-computer-use](https://github.com/konstantinosbotonakis/agent-computer-use) | 3 | JavaScript | AI / アクセシビリティツリー | Chrome 拡張と macOS Accessibility API で agent に実アプリを使わせる |
 | 2026-11-29 | [jankammerath/AgenticAndroid](https://github.com/jankammerath/AgenticAndroid) | 3 | Rust | AI / アクセシビリティツリー | Android の Accessibility Services で操作する agent |
 | 2026-11-29 | [diasgarcia/audile](https://github.com/diasgarcia/audile) | 3 | TypeScript | 支援技術 | TTS と OCR による読み上げ |
+| 2026-12-06 | [mocasus/unprompted](https://github.com/mocasus/unprompted) | 700 | JavaScript | AI / デザイン | AI coding agent 向け web design engine。WCAG を確認する 7 archetype、67 check、MCP サーバー |
+| 2026-12-06 | [aha-duoduoduo/UCU](https://github.com/aha-duoduoduo/UCU) | 20 | Go | AI / アクセシビリティツリー | macOS の background computer use。agent 共通の MCP サーバー |
+| 2026-12-06 | [TaH00R/chromatic](https://github.com/TaH00R/chromatic) | 19 | TypeScript | 色 / テーマ | OKLCH の colour engine による VS Code テーマ |
+| 2026-12-06 | [landie3310-bot/Design-master](https://github.com/landie3310-bot/Design-master) | 17 | HTML | AI / デザイン | 設計 skill 集と orchestrator (anti-slop) |
+| 2026-12-06 | [joroizin/call-recorder](https://github.com/joroizin/call-recorder) | 16 | Kotlin | モバイル | Accessibility service を使う root 不要の通話録音 (a11y 支援ではない) |
+| 2026-12-06 | [Shpik-code/ai-screen](https://github.com/Shpik-code/ai-screen) | 7 | Python | AI / アクセシビリティツリー | window を text として読み label で操作させる Claude Code skill / MCP |
+| 2026-12-06 | [jmmana/WarUI](https://github.com/jmmana/WarUI) | 7 | TypeScript | UI ライブラリ | 137 components の UI スイート (Web Components / React / Angular / Vue / Blazor) |
+| 2026-12-06 | [itzzhazzy/design-lint](https://github.com/itzzhazzy/design-lint) | 5 | JavaScript | テスト | Next.js / React / Tailwind 用の design QA CLI と agent skill |
+| 2026-12-06 | [vxxqv/readme-media-check](https://github.com/vxxqv/readme-media-check) | 4 | JavaScript | テスト | README の画像パス・alt 欠落・dark mode の壊れを検出 |
+| 2026-12-06 | [RetroBunn/libdtusb](https://github.com/RetroBunn/libdtusb) | 4 | C | 支援技術 | DECtalk USB 音声合成の emulator。NVDA add-on 付き |
+| 2026-12-06 | [BetaNYC/civic-display](https://github.com/BetaNYC/civic-display) | 4 | Python | 支援技術 | Atkinson Hyperlegible を使う e-ink の市民情報表示 |
+| 2026-12-06 | [ali-berrehali/prism](https://github.com/ali-berrehali/prism) | 4 | TypeScript | UI ライブラリ | WCAG 2.2 AA を掲げる design system |
+| 2026-12-06 | [AliRazaSaqib/blockquilt](https://github.com/AliRazaSaqib/blockquilt) | 3 | TypeScript | AI / UI | LLM の JSON から accessible な React 部品を描画する generative UI |
+| 2026-12-06 | [varun-r-mallya/xbox-claude-plugin](https://github.com/varun-r-mallya/xbox-claude-plugin) | 3 | Python | 支援技術 | Xbox コントローラで Claude Code を操作 |
+| 2026-12-06 | [Layfate/saiki](https://github.com/Layfate/saiki) | 3 | TypeScript | 色 / テーマ | 色名検索 CLI。WCAG/APCA contrast、OKLCH |
+| 2026-12-06 | [gvendony/resident-evil-4-remake-access](https://github.com/gvendony/resident-evil-4-remake-access) | 3 | Lua | 支援技術 | Resident Evil 4 Remake の screen reader 対応 mod |
+| 2026-12-06 | [krzyywyy/sims2-castaway-windows](https://github.com/krzyywyy/sims2-castaway-windows) | 3 | Python | 支援技術 | The Sims 2: Castaway の NVDA 対応 |

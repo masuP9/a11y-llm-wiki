@@ -1,8 +1,8 @@
 ---
 title: Interop と ARIA-AT (支援技術の相互運用テスト)
 type: topic
-updated: 2026-11-22
-sources: [raw/2026-09-30, raw/2026-10-04, raw/2026-10-11, raw/2026-10-18, raw/2026-10-25, raw/2026-11-01, raw/2026-11-08, raw/2026-11-15, raw/2026-11-22]
+updated: 2026-12-06
+sources: [raw/2026-09-30, raw/2026-10-04, raw/2026-10-11, raw/2026-10-18, raw/2026-10-25, raw/2026-11-01, raw/2026-11-08, raw/2026-11-15, raw/2026-11-22, raw/2026-12-06]
 ---
 # Interop と ARIA-AT
 
@@ -16,6 +16,9 @@ sources: [raw/2026-09-30, raw/2026-10-04, raw/2026-10-11, raw/2026-10-18, raw/20
 - **ACD**: WPT と ARIA-AT の結果から、Baseline / BCD にアクセシビリティのサポート情報を載せる計画。「supported」をどう判定し、どう見せるかを ARIA WG に問うている ([w3c/aria#2916](https://github.com/w3c/aria/issues/2916))。
 
 ## 最近の動き
+
+- 2026-12-02 ARIA-AT CG ([議事録](https://www.w3.org/2026/12/02-aria-at-minutes.html)): RESOLUTION 行なし。会合時刻を 1 時間早めて非米国圏の参加者に配慮する案 (Matt が poll を作成)。draft の plan は 2、CR は 26。HTML anchor (href) の test plan ([w3c-cg/aria-at#1419](https://github.com/w3c-cg/aria-at/pull/1419)) は merge 済みで、JAWS bot のエラーを調査中、VoiceOver のテスターが不足。テスト plan のディレクトリ命名規則の提案 ([#1425](https://github.com/w3c-cg/aria-at/issues/1425)) は妥当とされ、レビュー後に決める。[#1423](https://github.com/w3c-cg/aria-at/issues/1423) は good first issue に。Web-Features Catalogue の採用 ([#1414](https://github.com/w3c-cg/aria-at/issues/1414)) は次回に延期。VoiceOver bot ([w3c/aria-at-app#1671](https://github.com/w3c/aria-at-app/issues/1671)) は、最新の GitHub イメージで macOS の AT Driver が動く可能性があるが、macOS での音声取得が課題で、修正は経験者で約 1 日の見積もり。続く AT Driver 月次会合で、ユーザー意図の優先度づけ ([w3c/at-driver#103](https://github.com/w3c/at-driver/issues/103)、Mike が一覧を提案) と、screen reader と音声操作の違い ([#104](https://github.com/w3c/at-driver/issues/104)) を議論した。次回は 12-16。disabled button のテストで、setup が disabled な button に focus できず NVDA の結果が無効になる問題 ([#1426](https://github.com/w3c-cg/aria-at/issues/1426)) が起票。
+- 2026-12-02 interop-accessibility 会合 ([#265](https://github.com/web-platform-tests/interop-accessibility/issues/265)): HTML-AAM に web-feature ID が無い件から、ARIA と AAM に web-feature ID を付ける Issue が起票された ([#267](https://github.com/web-platform-tests/interop-accessibility/issues/267))。generic mapping のテスト ([#266](https://github.com/web-platform-tests/interop-accessibility/issues/266))、ReferenceTarget の focus area が新しい test type を要するか ([#259](https://github.com/web-platform-tests/interop-accessibility/issues/259))、CSS generated content の alt text のテスト ([#250](https://github.com/web-platform-tests/interop-accessibility/issues/250)) が更新。会合の結論は未確認。
 
 - 2026-11-18 ARIA-AT CG ([議事録](https://www.w3.org/2026/11/18-aria-at-minutes.html)): RESOLUTION 行なし。button の test plan が candidate review に入り、Disabled HTML button の test plan は conflict が解消して finalize 可能。Tri-State Checkbox は VoiceOver の run で 4 件の conflict があり再実行予定。TPAC の breakout に Microsoft (Narrator の参加、AT Driver の実装支援が必要) と Web DX CG から関心が寄せられた。次回 CG は 12-02。ARIA-AT の Issue: VoiceOver の conflict 解消 ([w3c-cg/aria-at#1422](https://github.com/w3c-cg/aria-at/issues/1422))、レポートの percentage pill の見た目が誤解を招く指摘 ([#1423](https://github.com/w3c-cg/aria-at/issues/1423))。
 - 2026-11-16〜11-22 (interop-accessibility): 次回会合は 12-02 ([#265](https://github.com/web-platform-tests/interop-accessibility/issues/265))。複数 role token を持つ required accessibility parent の挙動の不一致を giacomo-petri が起票 ([#264](https://github.com/web-platform-tests/interop-accessibility/issues/264))。ReferenceTarget focus area に新しい test type が要るかの議論が継続 ([#259](https://github.com/web-platform-tests/interop-accessibility/issues/259))。

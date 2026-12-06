@@ -1,8 +1,8 @@
 ---
 title: CSS とアクセシビリティ
 type: topic
-updated: 2026-11-29
-sources: [raw/2026-09-30, raw/2026-10-04, raw/2026-10-11, raw/2026-10-18, raw/2026-10-25, raw/2026-11-01, raw/2026-11-29]
+updated: 2026-12-06
+sources: [raw/2026-09-30, raw/2026-10-04, raw/2026-10-11, raw/2026-10-18, raw/2026-10-25, raw/2026-11-01, raw/2026-11-29, raw/2026-12-06]
 ---
 # CSS とアクセシビリティ
 
@@ -16,6 +16,9 @@ CSSWG の提案のうち、アクセシビリティに関わるもの (`a11y-tra
 - **css-overflow-5 の scroll marker**: APA の PaulG は、ARIA が必要な本格的な作り方と並んで CSS だけの簡易な道ができることを懸念している。アクセシビリティ上の注意の節を後で見直す ([APA 2026-09-23](https://www.w3.org/2026/09/23-apa-minutes.html)、[w3c/a11y-tracking#353](https://github.com/w3c/a11y-tracking/issues/353)、[#354](https://github.com/w3c/a11y-tracking/issues/354))。
 
 ## 最近の動き
+
+- 2026-12-02 APA WG ([議事録](https://www.w3.org/2026/12/02-apa-minutes.html)): RESOLUTION なし。水平レビュー依頼は SHACL (一般) が懸念なし、SHACL UI は data 駆動のフォーム UI で semantics とグループ化に影響があるため matatk が提案者に質問、CSS Color 4 は追跡 Issue が無く過去のレビューを確認する。a11y-request では CSS Color 4 ([w3c/a11y-request#190](https://github.com/w3c/a11y-request/issues/190)、期限 12-09) と css-color-5 ([#193](https://github.com/w3c/a11y-request/issues/193)、期限 12-20) が更新、Semantic Sensor Network Ontology の新規依頼 ([#203](https://github.com/w3c/a11y-request/issues/203))。Pronunciation の作業は Web Speech や spell check と合流しうる (bkardell が確認)。
+- 2026-11-30〜12-06 (CSSWG): `<meta text-scale>` が端末のフォントサイズを site ごとに変える必要を生むという懸念 ([w3c/csswg-drafts#14727](https://github.com/w3c/csswg-drafts/issues/14727)、cookiecrook)、switch input に state indicator が必要か ([#11873](https://github.com/w3c/csswg-drafts/issues/11873)) が更新。WHATWG: spell check の custom dictionary ([whatwg/html#12590](https://github.com/whatwg/html/pull/12590))、`focusreset` event ([#13050](https://github.com/whatwg/html/pull/13050))、focus() で scroll しない PR ([#13281](https://github.com/whatwg/html/pull/13281)) が更新。
 
 - 2026-11-25 APA WG ([議事録](https://www.w3.org/2026/11/25-apa-minutes.html)): CSS color-adjust の backplate について、author がヒントを出し user agent が上書きできる形でよいかを議論。matatk と PaulG が担当で、forced colors mode での既定値に関する Sarah Higley らのコメントの確認が残る。RESOLUTION なし。
 

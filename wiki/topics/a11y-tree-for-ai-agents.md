@@ -1,8 +1,8 @@
 ---
 title: AI エージェントとアクセシビリティツリー
 type: topic
-updated: 2026-11-29
-sources: [raw/2026-09-30, raw/2026-10-04, raw/2026-10-11, raw/2026-10-18, raw/2026-10-25, raw/2026-11-01, raw/2026-11-15, raw/2026-11-22, raw/2026-11-29]
+updated: 2026-12-06
+sources: [raw/2026-09-30, raw/2026-10-04, raw/2026-10-11, raw/2026-10-18, raw/2026-10-25, raw/2026-11-01, raw/2026-11-15, raw/2026-11-22, raw/2026-11-29, raw/2026-12-06]
 ---
 # AI エージェントとアクセシビリティツリー
 
@@ -18,6 +18,8 @@ AI エージェント (computer use、ブラウザ操作) が画面を読む手�
 - AI 向けに WCAG に沿ったルールを渡す: [fecarrico/A11Y.md](https://github.com/fecarrico/A11Y.md) (★415、既存リポジトリ)
 
 ## 最近の動き
+
+- 2026-11-30〜12-06 新規リポジトリ: Accessibility API で macOS のアプリを agent に使わせる MCP サーバー [aha-duoduoduo/UCU](https://github.com/aha-duoduoduo/UCU) (★20)、Windows / Linux の window を text として読み label でクリックさせる [Shpik-code/ai-screen](https://github.com/Shpik-code/ai-screen) (★7)、STALE_REF の hard-stop などを持つ agent 用 kit [wasabihu/zero-focus-kit](https://github.com/wasabihu/zero-focus-kit) (★4)。既存の活発なリポジトリでは [amontlabs/lcu](https://github.com/amontlabs/lcu) (★2615)、[lycorp-jp/sim-use](https://github.com/lycorp-jp/sim-use) (★1571)。逆方向 (agent 向けの a11y 品質ガイド) では、ACT 実装を AI ツール向けに適応する議論 ([act-rules#2473](https://github.com/act-rules/act-rules.github.io/issues/2473)) と AI contribution policy の PR ([#2474](https://github.com/act-rules/act-rules.github.io/pull/2474))、WCAG を確認する色 archetype と MCP サーバーを持つ agent 向け web design engine の [[repos/mocasus__unprompted]] がある。
 
 - 2026-11-23〜11-29: ACT-Rules で ACT 実装を AI ベースのツールに適応させる議論が継続 ([act-rules#2473](https://github.com/act-rules/act-rules.github.io/issues/2473)、3 コメント)。APA は TPAC の議事録の下書きに AI を使い、members がレビューして投稿していると記録した ([APA 議事録](https://www.w3.org/2026/11/25-apa-minutes.html))。新規リポジトリでは macOS の Accessibility API を使う agent 向けツールが複数 ([[repos/discovered]])。
 
