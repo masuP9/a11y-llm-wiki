@@ -1,8 +1,8 @@
 ---
 title: AI エージェントとアクセシビリティツリー
 type: topic
-updated: 2026-12-06
-sources: [raw/2026-09-30, raw/2026-10-04, raw/2026-10-11, raw/2026-10-18, raw/2026-10-25, raw/2026-11-01, raw/2026-11-15, raw/2026-11-22, raw/2026-11-29, raw/2026-12-06]
+updated: 2026-12-13
+sources: [raw/2026-09-30, raw/2026-10-04, raw/2026-10-11, raw/2026-10-18, raw/2026-10-25, raw/2026-11-01, raw/2026-11-15, raw/2026-11-22, raw/2026-11-29, raw/2026-12-06, raw/2026-12-13]
 ---
 # AI エージェントとアクセシビリティツリー
 
@@ -18,6 +18,8 @@ AI エージェント (computer use、ブラウザ操作) が画面を読む手�
 - AI 向けに WCAG に沿ったルールを渡す: [fecarrico/A11Y.md](https://github.com/fecarrico/A11Y.md) (★415、既存リポジトリ)
 
 ## 最近の動き
+
+- 2026-12-06〜12-13 新規リポジトリ: Accessibility tree を持つ Android 用 Remote MCP サーバー [HyunSeob/droidpod](https://github.com/HyunSeob/droidpod) (★156、[[repos/HyunSeob__droidpod]])、iOS Simulator と実機を VoiceOver / TalkBack 込みで AI agent に操作させる [ailtonvivaz/trail](https://github.com/ailtonvivaz/trail) (★23)、Mac の notch に常駐し AX tree で任意のアプリを操作する [DefensiveSniper/Waisland](https://github.com/DefensiveSniper/Waisland) (★6)、Android の accessibility companion app と暗号化 relay の [rootremon/RekanBridge](https://github.com/rootremon/RekanBridge) (★6)、画面上で point / box / drag を行う小型 VLM の [EschatiaLabs/Deixis](https://github.com/EschatiaLabs/Deixis) (★3)。[[repos/pierridotite__mobile-agent-testers]] の作者による web 版 [pierridotite/web-agent-testers](https://github.com/pierridotite/web-agent-testers) (★36) も登場。ACT Rules 側では「AI ベースのツールへの ACT 実装の適応」の Issue ([act-rules/act-rules.github.io#2473](https://github.com/act-rules/act-rules.github.io/issues/2473)) と AI contribution policy の PR ([#2474](https://github.com/act-rules/act-rules.github.io/pull/2474)) が更新された。
 
 - 2026-11-30〜12-06 新規リポジトリ: Accessibility API で macOS のアプリを agent に使わせる MCP サーバー [aha-duoduoduo/UCU](https://github.com/aha-duoduoduo/UCU) (★20)、Windows / Linux の window を text として読み label でクリックさせる [Shpik-code/ai-screen](https://github.com/Shpik-code/ai-screen) (★7)、STALE_REF の hard-stop などを持つ agent 用 kit [wasabihu/zero-focus-kit](https://github.com/wasabihu/zero-focus-kit) (★4)。既存の活発なリポジトリでは [amontlabs/lcu](https://github.com/amontlabs/lcu) (★2615)、[lycorp-jp/sim-use](https://github.com/lycorp-jp/sim-use) (★1571)。逆方向 (agent 向けの a11y 品質ガイド) では、ACT 実装を AI ツール向けに適応する議論 ([act-rules#2473](https://github.com/act-rules/act-rules.github.io/issues/2473)) と AI contribution policy の PR ([#2474](https://github.com/act-rules/act-rules.github.io/pull/2474))、WCAG を確認する色 archetype と MCP サーバーを持つ agent 向け web design engine の [[repos/mocasus__unprompted]] がある。
 

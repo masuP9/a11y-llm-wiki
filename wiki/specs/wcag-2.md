@@ -2,8 +2,8 @@
 title: WCAG 2.x
 type: spec
 status: REC
-updated: 2026-12-06
-sources: [raw/2026-09-30, raw/2026-10-04, raw/2026-10-11, raw/2026-10-18, raw/2026-10-25, raw/2026-11-01, raw/2026-11-08, raw/2026-11-15, raw/2026-11-22, raw/2026-11-29, raw/2026-12-06]
+updated: 2026-12-13
+sources: [raw/2026-09-30, raw/2026-10-04, raw/2026-10-11, raw/2026-10-18, raw/2026-10-25, raw/2026-11-01, raw/2026-11-08, raw/2026-11-15, raw/2026-11-22, raw/2026-11-29, raw/2026-12-06, raw/2026-12-13]
 ---
 # WCAG 2.x
 
@@ -14,6 +14,8 @@ Web Content Accessibility Guidelines 2.0 / 2.1 / 2.2。リポジトリは [w3c/w
 - backlog task force が WCAG 2 の変更案を出しており、2026-09-29 時点でコメント期間は残り 1 週間。変更案の 1 つは「best practice」という語をやめるもの ([AGWG 2026-09-29 IRC](https://www.w3.org/2026/09/29-ag-irc))。
 
 ## 最近の動き
+
+- 2026-12-06〜12-13 (w3c/wcag): "image of text" の定義を、画像内の重要な text が contrast SC の対象外になる隙間を埋める形に改める WCAG 2.3 向け normative PR が open ([#5489](https://github.com/w3c/wcag/pull/5489)、[[people/patrickhlauke]])。同趣旨の先行 PR [#5446](https://github.com/w3c/wcag/pull/5446) は merge されずに close (理由は未確認)。音声解説 ([#5432](https://github.com/w3c/wcag/pull/5432)) の議論から、WCAG 2.2 の Understanding に反映できる部分を切り出した PR が open ([#5504](https://github.com/w3c/wcag/pull/5504))。relative-luminance.html の stylesheet 更新が merge ([#5450](https://github.com/w3c/wcag/pull/5450)、2.1 への backport は [#5487](https://github.com/w3c/wcag/pull/5487))。F103 の手順から実装依存の手順を除く PR ([#5500](https://github.com/w3c/wcag/pull/5500))。2.2.2 のリアルタイム indicator への適用 ([#5474](https://github.com/w3c/wcag/issues/5474)、12 コメント) と ARIA11 / ARIA13 / H101 を advisory にする提案 ([#4574](https://github.com/w3c/wcag/issues/4574)、30 コメント) の議論が続く。スパム Issue 9 件が close。いずれも議論中で決定ではない。
 
 - 2026-11-30〜12-06 (w3c/wcag): 1.4.5 Understanding の "images of text" の定義の文言を言い換える editorial PR が merge ([#5451](https://github.com/w3c/wcag/pull/5451)。WCAG 2.x Backlog TF での議論に基づく)。zaccesss が techniques の小修正 PR を 4 件出した (F72 / F99 / F49 ([#5486](https://github.com/w3c/wcag/pull/5486))、H2 の矛盾した test procedure ([#5485](https://github.com/w3c/wcag/pull/5485))、"path-dependent" の綴り ([#5484](https://github.com/w3c/wcag/pull/5484))、ARIA27 の存在しない id への `aria-describedby` ([#5483](https://github.com/w3c/wcag/pull/5483)))。[[people/patrickhlauke]] の normative PR が更新: 音声解説 ([#5432](https://github.com/w3c/wcag/pull/5432)、11 コメント)、definition の note ([#5465](https://github.com/w3c/wcag/pull/5465))、contrast の SC に画像内の text を含める ([#5446](https://github.com/w3c/wcag/pull/5446)、Issue [#5447](https://github.com/w3c/wcag/issues/5447))。iOS の three finger zoom が「支援技術」か ([#4717](https://github.com/w3c/wcag/issues/4717)、20 コメント、Response-Only) は close。2.2.2 と real-time indicator ([#5474](https://github.com/w3c/wcag/issues/5474))、2.4.11 と status message ([#5442](https://github.com/w3c/wcag/issues/5442))、Target Size の inline link ([#5384](https://github.com/w3c/wcag/issues/5384)) は議論が継続。いずれも決定は未確認。
 

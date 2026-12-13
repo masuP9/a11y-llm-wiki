@@ -1,6 +1,6 @@
 ---
 title: Index
-updated: 2026-12-06
+updated: 2026-12-13
 ---
 # a11y-llm-wiki
 
@@ -18,6 +18,7 @@ Web アクセシビリティの標準化動向と GitHub エコシステムの L
 - [[weekly/2026-W47]] — 2026-11-15 〜 2026-11-22
 - [[weekly/2026-W48]] — 2026-11-22 〜 2026-11-29
 - [[weekly/2026-W49]] — 2026-11-29 〜 2026-12-06
+- [[weekly/2026-W50]] — 2026-12-06 〜 2026-12-13
 
 ## 仕様 (specs)
 
@@ -49,4 +50,5 @@ Web アクセシビリティの標準化動向と GitHub エコシステムの L
 - [[repos/wangzan101__Mika]] — 端末内で動く Android 用 AI agent (★3803)
 - [[repos/pierridotite__mobile-agent-testers]] — 20 台の端末で Claude Code agent を並列に走らせる QA (★503)
 - [[repos/Mudb0y__linda]] — NVDA を Linux デスクトップに持ち込む試み (★37)
+- [[repos/HyunSeob__droidpod]] — Accessibility tree を使う Android 用 Remote MCP サーバー (★156)
 - [[repos/mocasus__unprompted]] — AI agent 向け web design engine、WCAG check と MCP (★700)

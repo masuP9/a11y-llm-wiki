@@ -183,3 +183,20 @@ type: repo
 | 2026-12-06 | [Layfate/saiki](https://github.com/Layfate/saiki) | 3 | TypeScript | 色 / テーマ | 色名検索 CLI。WCAG/APCA contrast、OKLCH |
 | 2026-12-06 | [gvendony/resident-evil-4-remake-access](https://github.com/gvendony/resident-evil-4-remake-access) | 3 | Lua | 支援技術 | Resident Evil 4 Remake の screen reader 対応 mod |
 | 2026-12-06 | [krzyywyy/sims2-castaway-windows](https://github.com/krzyywyy/sims2-castaway-windows) | 3 | Python | 支援技術 | The Sims 2: Castaway の NVDA 対応 |
+| 2026-12-13 | [htsecurity/movil-abuelos](https://github.com/htsecurity/movil-abuelos) | 176 | Java | 支援技術 | Android を写真ダイヤラーにする高齢者向け launcher。家族が連絡先を更新できる |
+| 2026-12-13 | [HyunSeob/droidpod](https://github.com/HyunSeob/droidpod) | 156 | Java | AI / アクセシビリティツリー | Accessibility tree を使う Android 用 Remote MCP サーバー ([[repos/HyunSeob__droidpod]]) |
+| 2026-12-13 | [pierridotite/web-agent-testers](https://github.com/pierridotite/web-agent-testers) | 36 | TypeScript | AI / テスト | AI tester が web を人のように使い、Playwright テストにする |
+| 2026-12-13 | [ailtonvivaz/trail](https://github.com/ailtonvivaz/trail) | 23 | Swift | AI / モバイル | iOS / Android の端末を agent に操作させる Mac アプリ・CLI・MCP。VoiceOver / TalkBack 対応 |
+| 2026-12-13 | [springmagecairn/Screen-Color-Picker-Palette-Lab](https://github.com/springmagecairn/Screen-Color-Picker-Palette-Lab) | 20 | - | 色 / テーマ | Windows の色ピッカー。WCAG contrast 確認付き |
+| 2026-12-13 | [m1kasaz/anypath](https://github.com/m1kasaz/anypath) | 11 | Python | その他 | macOS のパスコピー用ショートカット (a11y との関係は薄い) |
+| 2026-12-13 | [FoldingSpaceIntelligence/pointa](https://github.com/FoldingSpaceIntelligence/pointa) | 8 | Swift | 支援技術 | 家族が携帯の操作箇所を遠隔で指し示す Android 用ツール |
+| 2026-12-13 | [himanshu5trpth/keyboard-warrior](https://github.com/himanshu5trpth/keyboard-warrior) | 7 | Python | AI / テスト | keyboard trap・accessible name 欠落・focus ring 抑制・contrast を検査し修正する agent skill |
+| 2026-12-13 | [rootremon/RekanBridge](https://github.com/rootremon/RekanBridge) | 6 | Python | AI / モバイル | accessibility companion app 経由で AI agent が Android を操作 |
+| 2026-12-13 | [DefensiveSniper/Waisland](https://github.com/DefensiveSniper/Waisland) | 6 | Rust | AI / アクセシビリティツリー | Mac の notch に常駐し AX tree でアプリを操作する agent |
+| 2026-12-13 | [Yaltopia/EGDS](https://github.com/Yaltopia/EGDS) | 5 | HTML | UI ライブラリ | エチオピア政府の design system。Amharic など 6 言語 |
+| 2026-12-13 | [Cindyhui22/uiuc-thesis-skills](https://github.com/Cindyhui22/uiuc-thesis-skills) | 4 | Python | AI / 文書 | 学位論文の LaTeX・accessibility・PDF 検査用 Codex skill |
+| 2026-12-13 | [mattcurtis1912/wrapper-offline-accessible](https://github.com/mattcurtis1912/wrapper-offline-accessible) | 4 | TypeScript | 支援技術 | NVDA / JAWS / Narrator で使える動画エディタ (非公式) |
+| 2026-12-13 | [Harshul23/taptic-braille](https://github.com/Harshul23/taptic-braille) | 4 | Swift | 支援技術 | MacBook の trackpad を触覚の点字リーダーにする試作 |
+| 2026-12-13 | [tonygeb23/access-for-tiktok](https://github.com/tonygeb23/access-for-tiktok) | 3 | Python | 支援技術 | TikTok の web を NVDA で使えるようにする拡張 |
+| 2026-12-13 | [EschatiaLabs/Deixis](https://github.com/EschatiaLabs/Deixis) | 3 | Python | AI | 画面上で point / box / drag を行う小型 VLM と benchmark |
+| 2026-12-13 | [kingpinzero/DEADAGAIN](https://github.com/kingpinzero/DEADAGAIN) | 3 | C | 支援技術 | Pray for Death の再コンパイル版。accessibility 設定付き |

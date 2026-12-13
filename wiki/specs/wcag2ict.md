@@ -2,8 +2,8 @@
 title: WCAG2ICT
 type: spec
 status: Note
-updated: 2026-12-06
-sources: [raw/2026-09-30, raw/2026-10-04, raw/2026-10-11, raw/2026-10-18, raw/2026-10-25, raw/2026-11-08, raw/2026-11-15, raw/2026-11-22, raw/2026-12-06]
+updated: 2026-12-13
+sources: [raw/2026-09-30, raw/2026-10-04, raw/2026-10-11, raw/2026-10-18, raw/2026-10-25, raw/2026-11-08, raw/2026-11-15, raw/2026-11-22, raw/2026-12-06, raw/2026-12-13]
 ---
 # WCAG2ICT
 
@@ -15,6 +15,8 @@ WCAG 2 を Web 以外の ICT (文書・ソフトウェア) に当てはめるた
 - AAA を別の節に分ける文書構成の変更も AG WG レビュー中 ([w3c/wcag2ict#900](https://github.com/w3c/wcag2ict/issues/900))。
 
 ## 最近の動き
+
+- 2026-12-06〜12-13: editorial PR が merge ([w3c/wcag2ict#1022](https://github.com/w3c/wcag2ict/pull/1022)、[#1018](https://github.com/w3c/wcag2ict/pull/1018) で Level AAA コメントの editor's note を削除 (Project task [#577](https://github.com/w3c/wcag2ict/issues/577) も close)、[#1015](https://github.com/w3c/wcag2ict/pull/1015) で dark mode 対応)。3.3.8 Accessible Authentication の文言を「法的要件より優先されうる」から「衝突しうる」に改める PR が merge ([#1017](https://github.com/w3c/wcag2ict/pull/1017)、Issue [#918](https://github.com/w3c/wcag2ict/issues/918) を close)。「second publication の準備」のタスク ([#588](https://github.com/w3c/wcag2ict/issues/588)) が close。changelog 用に PR タイトルへ [Editorial] / [Chore] を付ける運用の Issue を起票 ([#1016](https://github.com/w3c/wcag2ict/issues/1016))。
 
 - 2026-11-30〜12-06: AG WG レビューへの対応として、AAA を別節にした構成に合わせる editorial PR 2 件が merge ([w3c/wcag2ict#1012](https://github.com/w3c/wcag2ict/pull/1012)、[#1013](https://github.com/w3c/wcag2ict/pull/1013))、[#900](https://github.com/w3c/wcag2ict/issues/900) が close。pday1 が AG WG に送る変更点一覧の作成タスクを起票 ([#1014](https://github.com/w3c/wcag2ict/issues/1014))。accessible authentication と他の法的要件の記述 ([#918](https://github.com/w3c/wcag2ict/issues/918)) は議論が継続。
 
