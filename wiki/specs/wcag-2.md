@@ -2,8 +2,8 @@
 title: WCAG 2.x
 type: spec
 status: REC
-updated: 2026-12-13
-sources: [raw/2026-09-30, raw/2026-10-04, raw/2026-10-11, raw/2026-10-18, raw/2026-10-25, raw/2026-11-01, raw/2026-11-08, raw/2026-11-15, raw/2026-11-22, raw/2026-11-29, raw/2026-12-06, raw/2026-12-13]
+updated: 2026-12-20
+sources: [raw/2026-09-30, raw/2026-10-04, raw/2026-10-11, raw/2026-10-18, raw/2026-10-25, raw/2026-11-01, raw/2026-11-08, raw/2026-11-15, raw/2026-11-22, raw/2026-11-29, raw/2026-12-06, raw/2026-12-13, raw/2026-12-20]
 ---
 # WCAG 2.x
 
@@ -14,6 +14,9 @@ Web Content Accessibility Guidelines 2.0 / 2.1 / 2.2。リポジトリは [w3c/w
 - backlog task force が WCAG 2 の変更案を出しており、2026-09-29 時点でコメント期間は残り 1 週間。変更案の 1 つは「best practice」という語をやめるもの ([AGWG 2026-09-29 IRC](https://www.w3.org/2026/09/29-ag-irc))。
 
 ## 最近の動き
+
+- 2026-12-13〜12-20 (w3c/wcag): 1.4.11 Understanding に境界の例を足す PR が merge ([#5362](https://github.com/w3c/wcag/pull/5362)、14 コメント)。dragging movements の Understanding に on-screen keyboard の記述を拡張する PR が merge ([#5464](https://github.com/w3c/wcag/pull/5464)、[[people/patrickhlauke]])。2.3 向けに、未定義の "clearly labeled" を 1.2.x の SC から除く normative PR が open ([#5505](https://github.com/w3c/wcag/pull/5505))。label-in-name で空白の差を許容するかの Issue ([#5507](https://github.com/w3c/wcag/issues/5507))。コードブロックの空白の正規化 ([#5513](https://github.com/w3c/wcag/pull/5513)) など tooling の PR。"image of text" の定義 ([#5489](https://github.com/w3c/wcag/pull/5489)) と 1.4.9 の改名 ([#5445](https://github.com/w3c/wcag/pull/5445)) は更新が続く。いずれも議論中で決定ではない。
+- 2026-12-15 AGWG ([議事録](https://www.w3.org/2026/12/15-ag-minutes.html)): WCAG 2 の変更案 (2.3 の SC の改名、2.2 の小修正) を review 中。レビュー期限は 2027-01-11 (議事録の要約。RESOLUTION 行なし)。
 
 - 2026-12-06〜12-13 (w3c/wcag): "image of text" の定義を、画像内の重要な text が contrast SC の対象外になる隙間を埋める形に改める WCAG 2.3 向け normative PR が open ([#5489](https://github.com/w3c/wcag/pull/5489)、[[people/patrickhlauke]])。同趣旨の先行 PR [#5446](https://github.com/w3c/wcag/pull/5446) は merge されずに close (理由は未確認)。音声解説 ([#5432](https://github.com/w3c/wcag/pull/5432)) の議論から、WCAG 2.2 の Understanding に反映できる部分を切り出した PR が open ([#5504](https://github.com/w3c/wcag/pull/5504))。relative-luminance.html の stylesheet 更新が merge ([#5450](https://github.com/w3c/wcag/pull/5450)、2.1 への backport は [#5487](https://github.com/w3c/wcag/pull/5487))。F103 の手順から実装依存の手順を除く PR ([#5500](https://github.com/w3c/wcag/pull/5500))。2.2.2 のリアルタイム indicator への適用 ([#5474](https://github.com/w3c/wcag/issues/5474)、12 コメント) と ARIA11 / ARIA13 / H101 を advisory にする提案 ([#4574](https://github.com/w3c/wcag/issues/4574)、30 コメント) の議論が続く。スパム Issue 9 件が close。いずれも議論中で決定ではない。
 

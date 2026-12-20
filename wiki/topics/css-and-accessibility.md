@@ -1,8 +1,8 @@
 ---
 title: CSS とアクセシビリティ
 type: topic
-updated: 2026-12-13
-sources: [raw/2026-09-30, raw/2026-10-04, raw/2026-10-11, raw/2026-10-18, raw/2026-10-25, raw/2026-11-01, raw/2026-11-29, raw/2026-12-06, raw/2026-12-13]
+updated: 2026-12-20
+sources: [raw/2026-09-30, raw/2026-10-04, raw/2026-10-11, raw/2026-10-18, raw/2026-10-25, raw/2026-11-01, raw/2026-11-29, raw/2026-12-06, raw/2026-12-13, raw/2026-12-20]
 ---
 # CSS とアクセシビリティ
 
@@ -16,6 +16,8 @@ CSSWG の提案のうち、アクセシビリティに関わるもの (`a11y-tra
 - **css-overflow-5 の scroll marker**: APA の PaulG は、ARIA が必要な本格的な作り方と並んで CSS だけの簡易な道ができることを懸念している。アクセシビリティ上の注意の節を後で見直す ([APA 2026-09-23](https://www.w3.org/2026/09/23-apa-minutes.html)、[w3c/a11y-tracking#353](https://github.com/w3c/a11y-tracking/issues/353)、[#354](https://github.com/w3c/a11y-tracking/issues/354))。
 
 ## 最近の動き
+
+- 2026-12-13〜12-20: APA WG が CSS Color 4 (CR 移行間近のため review が急務) と CSS Color 5 を確認。PaulG (議事録上の表記) は Color 4 の system colors (6.2) の contrast への配慮と、HDR に WCAG の指針が無い点を指摘し、Color 5 は contrast-color 関数が利点で WCAG の指針は変えないとした ([APA 2026-12-16](https://www.w3.org/2026/12/16-apa-minutes.html))。CSS-Spatial-1 (FPWD) の水平レビュー依頼 ([w3c/a11y-request#208](https://github.com/w3c/a11y-request/issues/208))。`display-visibility` の aamtest ([web-platform-tests/interop-accessibility#268](https://github.com/web-platform-tests/interop-accessibility/issues/268))。prefers-bold-text の議論が継続 ([w3c/csswg-drafts#14477](https://github.com/w3c/csswg-drafts/issues/14477))。
 
 - 2026-12-09 APA WG ([議事録](https://www.w3.org/2026/12/09-apa-minutes.html)): RESOLUTION なし。SHACL UI は、既存の質問と PaulG の指摘 (複数エラーの表示と各 field への関連づけ、form 全体のエラーの置き場所、save ボタンを無効にする代わりに理由を示すか、demo のテスト可能性) を APA のコメントに含めることに +1 で合意。CSS Color 4 は tracking issue ([w3c/a11y-tracking#378](https://github.com/w3c/a11y-tracking/issues/378)) を作成し Jen がレビュー中。CSS Color 5 は longitudinal review が未作成で、年内 CR が目標。Global Privacy Control は年末までにレビューが必要。
 - 2026-12-06〜12-13 (a11y-request / WHATWG): 水平レビュー依頼 Quantum-Resistant Cryptosuites v1.0 ([w3c/a11y-request#204](https://github.com/w3c/a11y-request/issues/204)、期限 2027-02-14)。WHATWG HTML: slot の assigned nodes の順で sequential focus navigation を並べる PR ([whatwg/html#13431](https://github.com/whatwg/html/pull/13431)、Issue [#13276](https://github.com/whatwg/html/issues/13276))、autofocus candidate 登録の editorial 変更が merge ([#13430](https://github.com/whatwg/html/pull/13430))。alt 文の由来を示す `alt-origin` 属性の提案 ([#11448](https://github.com/whatwg/html/issues/11448)、13 コメント) と、相対参照による element reference 属性 ([#10143](https://github.com/whatwg/html/issues/10143)、134 コメント) の議論が続く。

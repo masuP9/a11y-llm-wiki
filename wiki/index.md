@@ -1,6 +1,6 @@
 ---
 title: Index
-updated: 2026-12-13
+updated: 2026-12-20
 ---
 # a11y-llm-wiki
 
@@ -19,6 +19,7 @@ Web アクセシビリティの標準化動向と GitHub エコシステムの L
 - [[weekly/2026-W48]] — 2026-11-22 〜 2026-11-29
 - [[weekly/2026-W49]] — 2026-11-29 〜 2026-12-06
 - [[weekly/2026-W50]] — 2026-12-06 〜 2026-12-13
+- [[weekly/2026-W51]] — 2026-12-13 〜 2026-12-20
 
 ## 仕様 (specs)
 
@@ -43,6 +44,8 @@ Web アクセシビリティの標準化動向と GitHub エコシステムの L
 - [[people/giacomo-petri]]
 - [[people/pkra]]
 - [[people/mcking65]]
+- [[people/alastc]]
+- [[people/cookiecrook]]
 
 ## リポジトリ (repos)
 

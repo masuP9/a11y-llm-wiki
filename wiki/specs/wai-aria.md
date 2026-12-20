@@ -2,8 +2,8 @@
 title: WAI-ARIA と AAM
 type: spec
 status: ED
-updated: 2026-12-13
-sources: [raw/2026-09-30, raw/2026-10-04, raw/2026-10-11, raw/2026-10-18, raw/2026-10-25, raw/2026-11-01, raw/2026-11-08, raw/2026-11-15, raw/2026-11-22, raw/2026-11-29, raw/2026-12-06, raw/2026-12-13]
+updated: 2026-12-20
+sources: [raw/2026-09-30, raw/2026-10-04, raw/2026-10-11, raw/2026-10-18, raw/2026-10-25, raw/2026-11-01, raw/2026-11-08, raw/2026-11-15, raw/2026-11-22, raw/2026-11-29, raw/2026-12-06, raw/2026-12-13, raw/2026-12-20]
 ---
 # WAI-ARIA と AAM
 
@@ -15,6 +15,9 @@ WAI-ARIA 1.3 と、HTML-AAM などのマッピング仕様。ARIA WG が担当�
 - ARIA WG の新しい charter 案が出ており、APA が水平レビューした ([APA 2026-09-23](https://www.w3.org/2026/09/23-apa-minutes.html)、[w3c/strategy#571](https://github.com/w3c/strategy/issues/571))。
 
 ## 最近の動き
+
+- 2026-12-17 ARIA WG ([議事録](https://www.w3.org/2026/12/17-aria-minutes.html)): RESOLUTION なし。Triage: "global states and properties" の "global" の語が適切か ([w3c/aria#3004](https://github.com/w3c/aria/issues/3004)、[[people/pkra]]。代替語は後で bikeshed)。macOS の `<strong>` mapping は text 属性として公開されており、利用者の要望が無いため意味的な区別は急がない方向 ([w3c/core-aam#277](https://github.com/w3c/core-aam/issues/277))。`command` の Request Close の mapping は "not mapped" の節に足す ([w3c/html-aam#627](https://github.com/w3c/html-aam/issues/627)、katez が担当)。'descendant' は accessibility tree を指す方向 ([#626](https://github.com/w3c/html-aam/issues/626))。aria-expanded の nsAccessibility イベントは議事録上 jcraig が担当 (「エンジン側の修正の方が author に変更を求めるより容易」との見方。[w3c/core-aam#276](https://github.com/w3c/core-aam/issues/276))。presentational children の deprecate の deep dive は 2027-01-21 ([w3c/aria#2509](https://github.com/w3c/aria/issues/2509))。multi-select dropdown の mapping ([w3c/aria#2956](https://github.com/w3c/aria/issues/2956)) では、折りたたみ時に選択値を ax tree で個別に公開すべきとする Matt King と、author が表示を制御すべきとする意見で割れ、結論なし。第 2 週に Australia 向けの月次の会合時間 (16:00 PT) を設ける提案。
+- 2026-12-13〜12-20 (w3c/aria): `role=none` が global ARIA 属性を禁じる旨の clarification PR が merge ([#2990](https://github.com/w3c/aria/pull/2990)、[[people/pkra]])。フォローアップとして、`aria-hidden` を許すか ([#3003](https://github.com/w3c/aria/issues/3003))、属性の適用範囲の文言を改める editorial PR ([#3005](https://github.com/w3c/aria/pull/3005))。CSS `display` の mapping が merge ([#2818](https://github.com/w3c/aria/pull/2818)、jcsteh)。`display-visibility` の mapping は WIP ([#3002](https://github.com/w3c/aria/pull/3002))。Core-AAM に AXExpandedChanged 通知を足す PR ([#3007](https://github.com/w3c/aria/pull/3007)、cookiecrook)。JinDX の editorial PR が多数 ([#3006](https://github.com/w3c/aria/pull/3006)、[#3008](https://github.com/w3c/aria/pull/3008)〜[#3012](https://github.com/w3c/aria/pull/3012))。html-aria: select 要素に role を許すべきでない ([w3c/html-aria#619](https://github.com/w3c/html-aria/issues/619)、[[people/scottaohara]])。APG: accordion example の expand / collapse animation (`prefers-reduced-motion` 対応) が merge ([w3c/aria-practices#3473](https://github.com/w3c/aria-practices/pull/3473))。
 
 - 2026-12-10 ARIA WG ([議事録](https://www.w3.org/2026/12/10-aria-minutes.html)): RESOLUTION なし。HTMLButtonElement の declarative scroll commands の再レビュー ([w3c/html-aam#623](https://github.com/w3c/html-aam/issues/623)) では、explainer が ARIA notify でブラウザに announcement を生成させる点に、screen reader と利用者が制御すべきとの異論が出た。ARIA actions に結びつける案、scroll snapping と switch / 音声操作への影響、操作後の keyboard focus が未解決との指摘があり、結論なし。AT 開発者の意見を求める。aria-valuenow の中間値 fallback の WPT ([w3c/aria#2976](https://github.com/w3c/aria/pull/2976)) はブラウザ間で結果が異なり、tentative にする案。[[people/giacomo-petri]] の PR [#2483](https://github.com/w3c/aria/pull/2483) の deep dive は 2 月に延期。
 - 2026-12-09 APG TF ([議事録](https://www.w3.org/2026/12/09-aria-apg-minutes.html)): RESOLUTION なし。年内の publication に向けて、`aside` を complementary landmark とする PR ([w3c/aria-practices#3436](https://github.com/w3c/aria-practices/pull/3436)) を color 対応 PR ([#2991](https://github.com/w3c/aria-practices/pull/2991)) より優先する。`aside` が不要な landmark になる場合に `role="presentation"` を検討できるとする案には、断定的な表現への反対が出た。[[people/mcking65]] が publication branch を切る予定。次回は 2027-01-06。

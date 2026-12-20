@@ -200,3 +200,22 @@ type: repo
 | 2026-12-13 | [tonygeb23/access-for-tiktok](https://github.com/tonygeb23/access-for-tiktok) | 3 | Python | 支援技術 | TikTok の web を NVDA で使えるようにする拡張 |
 | 2026-12-13 | [EschatiaLabs/Deixis](https://github.com/EschatiaLabs/Deixis) | 3 | Python | AI | 画面上で point / box / drag を行う小型 VLM と benchmark |
 | 2026-12-13 | [kingpinzero/DEADAGAIN](https://github.com/kingpinzero/DEADAGAIN) | 3 | C | 支援技術 | Pray for Death の再コンパイル版。accessibility 設定付き |
+| 2026-12-20 | [AryaBandhu/jiwa](https://github.com/AryaBandhu/jiwa) | 358 | JavaScript | AI / 支援技術 | 声で操作する desktop agent (ヒンディー語・英語)。Skydive 代替をうたう |
+| 2026-12-20 | [JLSteenwyk/iris](https://github.com/JLSteenwyk/iris) | 191 | Python | AI / 色 | 科学図の agent skill 17 本。colorblind-friendly の検査を含む |
+| 2026-12-20 | [ozgurdesign/irogasane](https://github.com/ozgurdesign/irogasane) | 175 | - | 色 / テーマ | 1 色からパレットを作る Mac アプリ。APCA の contrast 確認付き |
+| 2026-12-20 | [kendrekaran/glide](https://github.com/kendrekaran/glide) | 172 | Swift | AI / アクセシビリティツリー | 声・文字で Mac を操作する agent |
+| 2026-12-20 | [notef-neighbor/musedive-android](https://github.com/notef-neighbor/musedive-android) | 141 | Kotlin | AI / モバイル | accessibility 経由で Android を操作させる |
+| 2026-12-20 | [OskarGroth/ZeroKit](https://github.com/OskarGroth/ZeroKit) | 121 | Swift | UI ライブラリ | Apple 向け direct-to-Metal UI の試み。accessibility 対応を含む |
+| 2026-12-20 | [OpenSkyDrive/openskydrive](https://github.com/OpenSkyDrive/openskydrive) | 106 | Rust | AI / アクセシビリティツリー | Rust 製の voice computer-use assistant |
+| 2026-12-20 | [UllrAI/OpenSkydive](https://github.com/UllrAI/OpenSkydive) | 64 | Swift | AI / アクセシビリティツリー | macOS 用の Skydive 代替 |
+| 2026-12-20 | [shreyvaughn/osmodive](https://github.com/shreyvaughn/osmodive) | 52 | C# | AI / アクセシビリティツリー | 声で操作する macOS 用 computer-use agent |
+| 2026-12-20 | [yang-yizhe/OpenDive](https://github.com/yang-yizhe/OpenDive) | 41 | Swift | AI / アクセシビリティツリー | Swift 製の voice-first macOS operator |
+| 2026-12-20 | [DollarAkshay/Windows-Skydive](https://github.com/DollarAkshay/Windows-Skydive) | 21 | Rust | AI / アクセシビリティツリー | accessibility controls で Windows を操作する MCP サーバー |
+| 2026-12-20 | [StarLight1212/open-skydive-mobile](https://github.com/StarLight1212/open-skydive-mobile) | 8 | JavaScript | AI / 支援技術 | 視覚障害・弱視向けの Android 音声アシスタント |
+| 2026-12-20 | [broimnothim/CaretVoice](https://github.com/broimnothim/CaretVoice) | 8 | C# | 支援技術 | Windows 11 用のオフライン音声入力 |
+| 2026-12-20 | [joshknnd1982/keynote-gold-c89](https://github.com/joshknnd1982/keynote-gold-c89) | 7 | C | 支援技術 | Keynote GOLD 音声合成の C89 再実装と NVDA add-on |
+| 2026-12-20 | [ahmed-sysy/viral-carousel-director](https://github.com/ahmed-sysy/viral-carousel-director) | 8 | Python | AI / テスト | WCAG 2.2 AA の QA を含むカルーセル生成 agent skill |
+| 2026-12-20 | [serrebidev/SerrebiOS](https://github.com/serrebidev/SerrebiOS) | 5 | Python | 支援技術 | screen reader 利用者向けの Fedora 系 Linux |
+| 2026-12-20 | [JadeViewDocs/JadeMarkdown](https://github.com/JadeViewDocs/JadeMarkdown) | 4 | Rust | UI ライブラリ | native accessibility を持つ Markdown 描画ライブラリ |
+| 2026-12-20 | [zersiax/GreyHaccess](https://github.com/zersiax/GreyHaccess) | 3 | C# | 支援技術 | Grey Hack の screen reader 用 mod |
+| 2026-12-20 | [OnjLouis/orbit-rooms](https://github.com/OnjLouis/orbit-rooms) | 3 | C++ | 支援技術 | DAW 向けの accessible な stereo 配置・room effect |
