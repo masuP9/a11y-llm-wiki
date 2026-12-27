@@ -219,3 +219,16 @@ type: repo
 | 2026-12-20 | [JadeViewDocs/JadeMarkdown](https://github.com/JadeViewDocs/JadeMarkdown) | 4 | Rust | UI ライブラリ | native accessibility を持つ Markdown 描画ライブラリ |
 | 2026-12-20 | [zersiax/GreyHaccess](https://github.com/zersiax/GreyHaccess) | 3 | C# | 支援技術 | Grey Hack の screen reader 用 mod |
 | 2026-12-20 | [OnjLouis/orbit-rooms](https://github.com/OnjLouis/orbit-rooms) | 3 | C++ | 支援技術 | DAW 向けの accessible な stereo 配置・room effect |
+| 2026-12-27 | [yyexee/android-unseen-remote](https://github.com/yyexee/android-unseen-remote) | 208 | Python | AI / セキュリティ | accessibility overlay を悪用する遠隔操作の防御向け研究と、adb で見る検出スクリプト |
+| 2026-12-27 | [ken-0819/GVoice-Air](https://github.com/ken-0819/GVoice-Air) | 264 | Java | モバイル | Android で AI 音声アシスタントを呼び出す。accessibility service でのキープアライブを含む |
+| 2026-12-27 | [robzilla1738/blood-computer-use](https://github.com/robzilla1738/blood-computer-use) | 49 | Objective-C | AI / アクセシビリティツリー | Mac のアプリをバックグラウンドで操作させる MCP サーバー・CLI |
+| 2026-12-27 | [FangKuaiAAA/DSDiveX](https://github.com/FangKuaiAAA/DSDiveX) | 64 | JavaScript | AI / computer-use | 声で操作する GUI computer-use agent |
+| 2026-12-27 | [krishbuilds01/skyglide](https://github.com/krishbuilds01/skyglide) | 36 | Swift | AI / アクセシビリティツリー | 声で Mac・Windows・Linux を操作 |
+| 2026-12-27 | [luizsdev/mindsurf](https://github.com/luizsdev/mindsurf) | 24 | Swift | AI / アクセシビリティツリー | macOS の voice assistant |
+| 2026-12-27 | [Eagalon/nvidiator](https://github.com/Eagalon/nvidiator) | 4 | Python | 支援技術 | NVDA の音声・add-on 対応を Android の accessibility service に移植する試み |
+| 2026-12-27 | [haider0072/Speck](https://github.com/haider0072/Speck) | 6 | C# | 支援技術 | Windows 11 用の画面拡大 |
+| 2026-12-27 | [npitre/mixlab](https://github.com/npitre/mixlab) | 3 | Python | 支援技術 | 端末で動く accessible な DAW |
+| 2026-12-27 | [caiovicentino/oculos-ia](https://github.com/caiovicentino/oculos-ia) | 14 | C++ | 支援技術 | 視覚障害者向け AI 眼鏡の ESP32 試作 |
+| 2026-12-27 | [Trueamin/QRSmith](https://github.com/Trueamin/QRSmith) | 4 | Python | テスト | WCAG contrast の audit を持つ QR Code 生成 |
+| 2026-12-27 | [snugui/snugui](https://github.com/snugui/snugui) | 16 | TypeScript | UI ライブラリ | Tailwind 向け React コンポーネント 140 個 |
+| 2026-12-27 | [Harrypatria/ui-medic-skill](https://github.com/Harrypatria/ui-medic-skill) | 5 | Python | AI / テスト | UI の問題 (accessibility 含む) を検出する agent skill |

@@ -1,8 +1,8 @@
 ---
 title: AI エージェントとアクセシビリティツリー
 type: topic
-updated: 2026-12-20
-sources: [raw/2026-09-30, raw/2026-10-04, raw/2026-10-11, raw/2026-10-18, raw/2026-10-25, raw/2026-11-01, raw/2026-11-15, raw/2026-11-22, raw/2026-11-29, raw/2026-12-06, raw/2026-12-13, raw/2026-12-20]
+updated: 2026-12-27
+sources: [raw/2026-09-30, raw/2026-10-04, raw/2026-10-11, raw/2026-10-18, raw/2026-10-25, raw/2026-11-01, raw/2026-11-15, raw/2026-11-22, raw/2026-11-29, raw/2026-12-06, raw/2026-12-13, raw/2026-12-20, raw/2026-12-27]
 ---
 # AI エージェントとアクセシビリティツリー
 
@@ -19,6 +19,7 @@ AI エージェント (computer use、ブラウザ操作) が画面を読む手�
 
 ## 最近の動き
 
+- 2026-12-20〜12-27 新規リポジトリ: computer-use / voice agent の流れが続く。macOS の Accessibility API を使うもの: [robzilla1738/blood-computer-use](https://github.com/robzilla1738/blood-computer-use) (★49、MCP サーバー・CLI)、[krishbuilds01/skyglide](https://github.com/krishbuilds01/skyglide) (★36)、[luizsdev/mindsurf](https://github.com/luizsdev/mindsurf) (★24)。Android 向け: [omarourrami0-droid/skypilot-android](https://github.com/omarourrami0-droid/skypilot-android) (★4)。防御側の研究として、accessibility overlay を使う遠隔操作の悪用の検出を扱う [yyexee/android-unseen-remote](https://github.com/yyexee/android-unseen-remote) (★208) が出た。いずれも README の記述に基づき、動作は未確認。
 - 2026-12-13〜12-20 新規リポジトリ: 「OpenAI Skydive」(名称は収集結果の記載。公式情報は未確認) の OSS 代替をうたう voice / computer-use agent が多数出た。Accessibility API を使うものが中心: [kendrekaran/glide](https://github.com/kendrekaran/glide) (★172、Swift)、[AryaBandhu/jiwa](https://github.com/AryaBandhu/jiwa) (★358、JavaScript)、[OpenSkyDrive/openskydrive](https://github.com/OpenSkyDrive/openskydrive) (★106、Rust)、[DollarAkshay/Windows-Skydive](https://github.com/DollarAkshay/Windows-Skydive) (★21、Windows 用 MCP サーバー)。Android 用は [notef-neighbor/musedive-android](https://github.com/notef-neighbor/musedive-android) (★141)。視覚障害者向けをうたう [StarLight1212/open-skydive-mobile](https://github.com/StarLight1212/open-skydive-mobile) (★8)。既存リポジトリでは [vercel-labs/agent-desktop](https://github.com/vercel-labs/agent-desktop) (★29341)、[agent-sh/computer-use-linux](https://github.com/agent-sh/computer-use-linux) (★1113、AT-SPI) が期間内に push。多くは a11y topic を付けているが、支援技術ではなく自動操作に Accessibility API を使うもの (推測)。ARIA-WG 側では ariaNotify の interop focus area 提案が更新 ([web-platform-tests/interop#1387](https://github.com/web-platform-tests/interop/issues/1387))。
 
 - 2026-12-06〜12-13 新規リポジトリ: Accessibility tree を持つ Android 用 Remote MCP サーバー [HyunSeob/droidpod](https://github.com/HyunSeob/droidpod) (★156、[[repos/HyunSeob__droidpod]])、iOS Simulator と実機を VoiceOver / TalkBack 込みで AI agent に操作させる [ailtonvivaz/trail](https://github.com/ailtonvivaz/trail) (★23)、Mac の notch に常駐し AX tree で任意のアプリを操作する [DefensiveSniper/Waisland](https://github.com/DefensiveSniper/Waisland) (★6)、Android の accessibility companion app と暗号化 relay の [rootremon/RekanBridge](https://github.com/rootremon/RekanBridge) (★6)、画面上で point / box / drag を行う小型 VLM の [EschatiaLabs/Deixis](https://github.com/EschatiaLabs/Deixis) (★3)。[[repos/pierridotite__mobile-agent-testers]] の作者による web 版 [pierridotite/web-agent-testers](https://github.com/pierridotite/web-agent-testers) (★36) も登場。ACT Rules 側では「AI ベースのツールへの ACT 実装の適応」の Issue ([act-rules/act-rules.github.io#2473](https://github.com/act-rules/act-rules.github.io/issues/2473)) と AI contribution policy の PR ([#2474](https://github.com/act-rules/act-rules.github.io/pull/2474)) が更新された。

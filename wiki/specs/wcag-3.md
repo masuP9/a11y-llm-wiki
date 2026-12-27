@@ -2,8 +2,8 @@
 title: WCAG 3.0
 type: spec
 status: WD
-updated: 2026-12-20
-sources: [raw/2026-09-30, raw/2026-10-04, raw/2026-10-11, raw/2026-10-18, raw/2026-10-25, raw/2026-11-01, raw/2026-11-08, raw/2026-11-15, raw/2026-11-22, raw/2026-11-29, raw/2026-12-06, raw/2026-12-13, raw/2026-12-20]
+updated: 2026-12-27
+sources: [raw/2026-09-30, raw/2026-10-04, raw/2026-10-11, raw/2026-10-18, raw/2026-10-25, raw/2026-11-01, raw/2026-11-08, raw/2026-11-15, raw/2026-11-22, raw/2026-11-29, raw/2026-12-06, raw/2026-12-13, raw/2026-12-20, raw/2026-12-27]
 ---
 # WCAG 3.0
 
@@ -18,6 +18,8 @@ W3C Accessibility Guidelines 3.0。AGWG が策定中の次世代ガイドライ�
 
 ## 最近の動き
 
+- 2026-12-20〜12-27 (w3c/wcag3): "text" の定義の更新 ([#744](https://github.com/w3c/wcag3/issues/744)、[[people/alastc]]、21 コメント) と Orientation requirements の目的 ([#1011](https://github.com/w3c/wcag3/issues/1011)) が更新。glossary を definition list から heading にする PR ([#923](https://github.com/w3c/wcag3/pull/923)) も更新。WCAG 2 側でも "text" の定義から "human language" を除く PR が出ている ([w3c/wcag#5523](https://github.com/w3c/wcag/pull/5523)、[[specs/wcag-2]])。決定は未確認。
+- 2026-12-21 COGA TF ([議事録](https://www.w3.org/2026/12/21-coga-minutes.html)): WCAG 3 の "Target size adjustable" の提案 (最小 target size 要件の代わり) のレビューは 2027-01-11 の会合に持ち越し。2027-01-07 は Theme 9 (Error Prevention and Task Support) をレビューする。
 - 2026-12-15 AGWG ([議事録](https://www.w3.org/2026/12/15-ag-minutes.html)): RESOLUTION 行なし (議事録の全文を確認)。core requirement の基準 PR ([#980](https://github.com/w3c/wcag3/pull/980)) の「テスト結果の一貫性」の bullet の差し替えを承認。severity タグ (Barrier / Harm / Risk) は、すべての failure が深刻とは限らないことを示すべきか ([[people/mcking65]] は「some failures」の文言を提案)、弱い表現は信頼性を損なうとの反対もあり、offline で継続。Friction を core に残すかも論点 (Jon Avila は、残さないと低優先度の項目が重大に見えると発言)。"supplemental" の呼称は、単一の conformance cutoff の下で適切か ([[people/rachaelbradley]] が提起)。AAA を連想させる、飛ばしてよい印象を与えるとの異論があり、core/advanced、primary/secondary、minimum/recommended など多数の案が出たが決定なし。Matt King が rank-choice survey を提案。conformance 節を testing / conformance / reporting に再構成する提案 (alastairc、要件は変えない) に対し、GreggVan は claim と conformance の分離を支持、testing 用の別文書が無い現状では本文に残す意見 (kevin)。survey は年末年始も開く。次回は 2027-01-05。
 - 2026-12-14 COGA TF ([議事録](https://www.w3.org/2026/12/14-coga-minutes.html)): RESOLUTION なし。WCAG 3 が COGA の user needs をどの程度満たすかのレビュー手順と日程 (12-17 に 2 テーマ・10 needs、1 月に error prevention と task support) を +1 で承認 (沈黙は同意とする扱い)。provision survey は 12-15 締切。AI paper はリスク節が未レビューで、公開手続きには進んでいない。
 - 2026-12-13〜12-20 (w3c/wcag3): [[people/alastc]] 起票の Orientation requirements の目的の整理 ([#1011](https://github.com/w3c/wcag3/issues/1011)、survey コメントの集約、8 コメント)。[[people/mcking65]] が core の範囲の記述を改める PR ([#1012](https://github.com/w3c/wcag3/pull/1012))。Keyboard Focus Visible の初期 PR (WCAG 2 の Focus Not Obscured に相当、[#1013](https://github.com/w3c/wcag3/pull/1013))。Summaries available に、中国語と英語が混在するページの例を求める公開コメント ([#1014](https://github.com/w3c/wcag3/issues/1014))。Heading structure available / Relationships detectable が supplemental のため、WCAG 2.2 の 1.3.1 (Level A) より後退するとの指摘 ([#1010](https://github.com/w3c/wcag3/issues/1010))。同一 id の form control ([#1009](https://github.com/w3c/wcag3/issues/1009)、17 コメント)、readable text の既定特性 ([#987](https://github.com/w3c/wcag3/issues/987)) の議論が継続。いずれも議論中で決定ではない。

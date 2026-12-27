@@ -2,8 +2,8 @@
 title: WCAG 2.x
 type: spec
 status: REC
-updated: 2026-12-20
-sources: [raw/2026-09-30, raw/2026-10-04, raw/2026-10-11, raw/2026-10-18, raw/2026-10-25, raw/2026-11-01, raw/2026-11-08, raw/2026-11-15, raw/2026-11-22, raw/2026-11-29, raw/2026-12-06, raw/2026-12-13, raw/2026-12-20]
+updated: 2026-12-27
+sources: [raw/2026-09-30, raw/2026-10-04, raw/2026-10-11, raw/2026-10-18, raw/2026-10-25, raw/2026-11-01, raw/2026-11-08, raw/2026-11-15, raw/2026-11-22, raw/2026-11-29, raw/2026-12-06, raw/2026-12-13, raw/2026-12-20, raw/2026-12-27]
 ---
 # WCAG 2.x
 
@@ -15,6 +15,7 @@ Web Content Accessibility Guidelines 2.0 / 2.1 / 2.2。リポジトリは [w3c/w
 
 ## 最近の動き
 
+- 2026-12-20〜12-27 (w3c/wcag): [[people/patrickhlauke]] の PR が複数 open。WCAG 2.3 向けに glossary の "text" から "human language" の限定を除く substantive PR ([#5523](https://github.com/w3c/wcag/pull/5523))。PR 本文によれば、code sample が contrast の SC の対象外に読めるのを避ける目的で、定義を広げるため後方互換とされる ([discussion #5368](https://github.com/w3c/wcag/discussions/5368))。flash threshold の用語の note を CSS pixel 換算に置き換える errata PR ([#5522](https://github.com/w3c/wcag/pull/5522)、[#4943](https://github.com/w3c/wcag/issues/4943) を close 予定)。2.5.3 Label in Name の Understanding では "contain" の説明を拡充する PR ([#5521](https://github.com/w3c/wcag/pull/5521)) と、空白の説明を足して節を並べ替える PR ([#5519](https://github.com/w3c/wcag/pull/5519)、[#5507](https://github.com/w3c/wcag/issues/5507) を close 予定)。3.2.4 Consistent Identification 関連の古い Issue が 5 件 close ([#4216](https://github.com/w3c/wcag/issues/4216) など。理由は未確認)。PDF22 の Example 2 が数字の日付内の文字を検出しない Issue ([#5524](https://github.com/w3c/wcag/issues/5524))。いずれも議論中で決定ではない。
 - 2026-12-13〜12-20 (w3c/wcag): 1.4.11 Understanding に境界の例を足す PR が merge ([#5362](https://github.com/w3c/wcag/pull/5362)、14 コメント)。dragging movements の Understanding に on-screen keyboard の記述を拡張する PR が merge ([#5464](https://github.com/w3c/wcag/pull/5464)、[[people/patrickhlauke]])。2.3 向けに、未定義の "clearly labeled" を 1.2.x の SC から除く normative PR が open ([#5505](https://github.com/w3c/wcag/pull/5505))。label-in-name で空白の差を許容するかの Issue ([#5507](https://github.com/w3c/wcag/issues/5507))。コードブロックの空白の正規化 ([#5513](https://github.com/w3c/wcag/pull/5513)) など tooling の PR。"image of text" の定義 ([#5489](https://github.com/w3c/wcag/pull/5489)) と 1.4.9 の改名 ([#5445](https://github.com/w3c/wcag/pull/5445)) は更新が続く。いずれも議論中で決定ではない。
 - 2026-12-15 AGWG ([議事録](https://www.w3.org/2026/12/15-ag-minutes.html)): WCAG 2 の変更案 (2.3 の SC の改名、2.2 の小修正) を review 中。レビュー期限は 2027-01-11 (議事録の要約。RESOLUTION 行なし)。
 
